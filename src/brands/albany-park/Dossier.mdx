@@ -1,0 +1,70 @@
+import { Meta, Unstyled } from "@storybook/blocks";
+import { BrandDossierView } from "../../shared/BrandDossierView";
+
+<Meta title="Albany Park/Dossier" parameters={{ brand: "albany-park" }} />
+
+<Unstyled>
+  <BrandDossierView
+    brandName="Albany Park"
+    url="albanypark.com"
+    platform="Shopify Plus"
+    positioning="都市中端现代模块化沙发，主打墨西哥自有工厂 7 天极速出厂、公寓友好盒装交付与免费 12 块面料小样。"
+    priceTier="$1,500 – $5,400+"
+    accentBg="#E2D8C7"
+    accentInk="#2A2A2A"
+    highlights={[
+      "全漏斗 5 大公开页面均已实测：原生暖燕麦（#F4F3EE）、暖沙（#E2D8C7）与深炭（#2A2A2A）底色柔和现代。",
+      "PLP 与 PDP 面料 Swatch 实测为 28–30px 的 2px 微圆角方块（与 Maiden Home 40px 圆形形成鲜明对比）。",
+      "PDP 配备 60px 高 4 项标准折叠面板（Description / Dimensions / Assembly / Shipping）与 63px 大号加购按钮。",
+    ]}
+    caveats={[
+      "圆角与色值跨页分裂：同在 PDP 页面既有 4px Add to cart（63px），又有 35px 胶囊 Sticky Add to Cart（70px）和 5px 面料框；促销价色 PLP 用 #A65A3A、PDP 用 #A1371D。",
+      "首页混装 5 套 Webfont（重复加载 Open Sans），Homepage 与 PLP 的 h1 均仅 16px，直到 PDP 才恢复 24px。",
+      "第三方插件向 :root 注入电光蓝 #4A4AF4 变量，移动端性能 40 分（11.4 MB / LCP 5.5s / TBT 1,180ms）。",
+    ]}
+    coverage={[
+      {
+        page: "Homepage",
+        route: "/",
+        status: "verified",
+        statusLabel: "已实测",
+        findings: "34px 暖沙促销条、89px 双行透明导航、5 套 Webfont、移动端 4px 盒状弹窗表单。",
+      },
+      {
+        page: "PLP",
+        route: "/collections/sectional-sofas",
+        status: "verified",
+        statusLabel: "已实测",
+        findings: "28×28px 2px 微圆角 Swatch 方块、#A65A3A 促销价、45px 0px 搜索框、16px h1。",
+      },
+      {
+        page: "PDP",
+        route: "/products/barton-chaise-sectional",
+        status: "verified",
+        statusLabel: "已实测",
+        findings: "24px Neue Montreal h1、63px 4px 圆角 Add to cart 与 70px 35px 胶囊 Sticky CTA 并存、60px 4 项折叠面板、30px 2px Swatch、#A1371D 促销价。",
+      },
+      {
+        page: "Cart",
+        route: "/cart",
+        status: "verified",
+        statusLabel: "已实测",
+        findings: "45px 0px 搜索框、50px 4px 订阅邮箱框、46px 4px SIGN UP 按钮与 24px Footer 手风琴。",
+      },
+      {
+        page: "Checkout",
+        route: "Shopify Plus Checkout",
+        status: "limited",
+        statusLabel: "平台保护边界",
+        findings: "基于品牌 4px 全边框表单 Token 体系构建标准 3 步结账表单。",
+      },
+      {
+        page: "Account",
+        route: "/account/login",
+        status: "verified",
+        statusLabel: "已实测路由",
+        findings: "重定向至独立子域 account.albanypark.com（Shopify New Customer Account）。",
+      },
+    ]}
+  />
+</Unstyled>

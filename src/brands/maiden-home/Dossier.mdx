@@ -1,0 +1,70 @@
+import { Meta, Unstyled } from "@storybook/blocks";
+import { BrandDossierView } from "../../shared/BrandDossierView";
+
+<Meta title="Maiden Home/Dossier" parameters={{ brand: "maiden-home" }} />
+
+<Unstyled>
+  <BrandDossierView
+    brandName="Maiden Home"
+    url="maidenhome.com"
+    platform="Shopify Plus"
+    positioning="中高端可及奢华定制家具，北卡罗来纳手工工坊按单制造（8 向手工系弹簧 + 烘干实木），以极简画廊感服务慢决策高客单买家。"
+    priceTier="$2,800 – $8,850+"
+    accentBg="#F0F0E1"
+    accentInk="#1F1F1F"
+    highlights={[
+      "全站 227 节点统一 Maison Neue 单一字族，跨 Homepage / PLP / PDP / Cart / Account 5 页高度一致。",
+      "PDP 实测双按钮体系清晰：47px 纯黑实心 Add to Cart 与 47px 1px 黑框 Customize，全站严格 0px 锐角。",
+      "中性灰阶搭配暖象牙底色与 #303B43 Slate 订阅强调色，仅面料变体胶囊给到 40px 圆角。",
+    ]}
+    caveats={[
+      "首页唯一 h1 实测为空文本（PDP h1 恢复正常为 24px），首屏缺少实心主按钮。",
+      "移动端首页 HTML 重达 1,476 KB、总传输 4.4 MB（性能 74 分 / Best Practices 58 分）。",
+      "右下角进站即弹深咖色 #7A6A57 订阅盒，略微打断画廊式首屏沉浸感。",
+    ]}
+    coverage={[
+      {
+        page: "Homepage",
+        route: "/",
+        status: "verified",
+        statusLabel: "已实测",
+        findings: "72px 透明顶栏、Maison Neue 单一字族、全站 0px 锐角、极简文字链 CTA。",
+      },
+      {
+        page: "PLP",
+        route: "/collections/sofas",
+        status: "verified",
+        statusLabel: "已实测",
+        findings: "Sort 34px 锐角按钮、Filters 折叠手风琴、41px 底部单边下划线输入框。",
+      },
+      {
+        page: "PDP",
+        route: "/products/the-varick-sofa-...",
+        status: "verified",
+        statusLabel: "已实测",
+        findings: "24px h1、47px 双主 CTA（纯黑 Add to Cart $8,850 + 1px 黑框 Customize $3,925）、57px 高配置折叠项（Depth & Size / Upholstery / Ottomans）、底部反白下划线输入。",
+      },
+      {
+        page: "Cart",
+        route: "/cart",
+        status: "verified",
+        statusLabel: "已实测",
+        findings: "2px 粗实线黑框 Outline 按钮、#303B43 Slate Blue 订阅按钮、56px 下划线邮箱框。",
+      },
+      {
+        page: "Checkout",
+        route: "Shopify Plus Checkout",
+        status: "limited",
+        statusLabel: "平台保护边界",
+        findings: "遵循平台边界，基于 0px 锐角与下划线表单 Token 构建标准结账流。",
+      },
+      {
+        page: "Account",
+        route: "/account/login",
+        status: "verified",
+        statusLabel: "已实测",
+        findings: "跳转 Shopify New Customer Account 统一 OAuth 邮箱验证码登录（47px 输入框）。",
+      },
+    ]}
+  />
+</Unstyled>

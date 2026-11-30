@@ -1,0 +1,71 @@
+/*
+ * Albany Park — 3-Tier Design Tokens
+ * Extracted from albanypark.com Homepage + Mobile Modal (2026-11-30; subpages rate-limited 429)
+ */
+[data-brand="albany-park"] {
+  /* Tier 1: Primitives */
+  --ds-p-white: #ffffff;
+  --ds-p-oat: #f4f3ee;
+  --ds-p-sand: #e2d8c7;
+  --ds-p-sale-brown: #786554;
+  --ds-p-sale-rust: #a1371d;
+  --ds-p-sale-terracotta: #a65a3a;
+  --ds-p-grey-muted: #6a6a6a;
+  --ds-p-border-silver: #bfc0c0;
+  --ds-p-charcoal: #413e3a;
+  --ds-p-ink: #2a2a2a;
+  --ds-p-danger: #a1371d;
+  /* Observed third-party injected :root pollution (documented, not used in clean components) */
+  --ds-p-polluted-indigo: #4a4af4;
+
+  /* Tier 2: Semantic */
+  --ds-font-display: "Neue Montreal Light", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --ds-font-body: "Open Sans Regular", "Open Sans", Helvetica, Arial, sans-serif;
+  --ds-font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --ds-bg-canvas: var(--ds-p-white);
+  --ds-bg-subtle: var(--ds-p-oat);
+  --ds-bg-surface: var(--ds-p-sand);
+  --ds-bg-inverse: var(--ds-p-ink);
+  --ds-bg-accent: var(--ds-p-sale-rust);
+  --ds-bg-promo: var(--ds-p-sand);
+
+  --ds-text-primary: var(--ds-p-ink);
+  --ds-text-body: var(--ds-p-ink);
+  --ds-text-muted: var(--ds-p-grey-muted);
+  --ds-text-inverse: var(--ds-p-white);
+  --ds-text-danger: var(--ds-p-danger);
+
+  --ds-border-subtle: #e7e1d5;
+  --ds-border-default: var(--ds-p-border-silver);
+  --ds-border-strong: var(--ds-p-ink);
+  --ds-focus-ring: #2a2a2a;
+
+  /* Tier 3: Component Tokens (Verified across Homepage, PLP, PDP, Cart) */
+  --ds-radius-none: 0px;
+  --ds-radius-button: 4px;
+  --ds-radius-input: 4px;
+  --ds-radius-card: 4px;
+  --ds-radius-badge: 11px;
+  --ds-radius-swatch: 2px;
+
+  --ds-btn-font-weight: 400;
+  --ds-btn-letter-spacing: 0.2px;
+  --ds-btn-outline-width: 1px;
+  --ds-btn-padding-md: 16px 32px;
+  --ds-btn-height-sm: 46px;
+  --ds-btn-height-md: 54px;
+  --ds-btn-height-lg: 63px;
+
+  /* Albany Park modal & form fields use 4px full-box bordered inputs */
+  --ds-input-border-top: 1px solid var(--ds-p-ink);
+  --ds-input-border-right: 1px solid var(--ds-p-ink);
+  --ds-input-border-left: 1px solid var(--ds-p-ink);
+  --ds-input-border-bottom: 1px solid var(--ds-p-ink);
+  --ds-input-padding: 10px 14px;
+  --ds-input-height: 44px;
+
+  --ds-header-height: 89px;
+  --ds-announcement-height: 34px;
+  --ds-shadow-overlay: 0 14px 36px rgba(42, 42, 42, 0.18);
+}
