@@ -1,34 +1,36 @@
-# DTC Design System Museum (v2)
+# DTC 设计系统博物馆（dtc-design-system）
 
-> 对标 **Chakra UI / Kiwi Orbit** 生产级 Storybook 规范，按 `Homepage → PLP → PDP → Cart → Checkout → Account` 6 大电商漏斗页面抽取海外 DTC 独立站的真实设计系统，沉淀为 **3 层 CSS Variable 主题 + 可交互 WAI-ARIA 原子组件 + 全漏斗组合模式**，并通过 **Chromatic** 持续发布。
+> 由 **Color（李东海）** 维护。按 `Homepage → PLP → PDP → Cart → Checkout → Account` 6 大核心电商漏斗页面，从真实海外高客单 DTC 独立站抽离出的可视化、可交互设计系统画廊，并通过 **Chromatic** 持续发布。
 
-## 架构设计
+- **在线 Storybook 演示（Chromatic）**：https://6aaa5dc4ac6ac788331d9f01-xmjdptqoqe.chromatic.com/
+- **关联内容与调研仓库**：`../self-database/`（4 层实测证据链、原始 CDP Token JSON 与官方 Lighthouse HTML 报告）
+
+## 已收录品牌
+
+| 品牌 | 平台与价格带 | 实测漏斗覆盖 | 核心设计语言 |
+| --- | --- | --- | --- |
+| **Maiden Home** | Shopify Plus · \$2,800–\$8,850+ | 5 / 6 页已实测（Checkout 保留平台边界） | `Maison Neue` 单一字族、暖象牙画廊底色、全站 `0px` 锐角（仅面料胶囊 `40px`） |
+| **Albany Park** | Shopify Plus · \$1,500–\$5,400+ | 5 / 6 页已实测（Checkout 保留平台边界） | `Neue Montreal + Open Sans`、暖燕麦/暖沙色板、`2px` 色卡方片、`4px` / `35px` 按钮圆角分裂 |
+
+## 目录结构
 
 ```text
 src/
 ├── overview/
-│   └── Introduction.mdx            # 首页总览与 6 页抽取口径
+│   ├── Introduction.mdx            # 首页总览入口（总览/设计系统博物馆）
+│   └── ShowcaseHome.tsx            # 品牌画廊展示主页
 ├── styles/
-│   └── base.css                    # 纯 CSS Variable 驱动的组件交互样式（hover/focus/disabled/aria）
+│   └── base.css                    # 3 层 CSS Variable 驱动的基础组件样式
 ├── shared/
-│   └── TokenShowcase.tsx           # Foundations 展示组件（内置实时 WCAG 2.1 对比度计算）
-├── brands/                         # 一品牌一目录：3 层 Token CSS + 6 页采集覆盖率档案 + Foundations
-│   ├── maiden-home/                # brand.css · Dossier.mdx · Foundations.stories.tsx
-│   └── albany-park/                # brand.css · Dossier.mdx · Foundations.stories.tsx
-├── components/primitives/          # 对标 Chakra / Orbit 的可交互基础原子组件（支持顶栏一键切品牌皮肤）
-│   ├── Accordion (.tsx / .stories.tsx)
-│   ├── Button (.tsx / .stories.tsx)
-│   ├── Input (.tsx / .stories.tsx)
-│   ├── Badge (.tsx / .stories.tsx)
-│   ├── SwatchSelector (.tsx / .stories.tsx)
-│   └── QuantityStepper (.tsx / .stories.tsx)
-└── patterns/                       # 严格映射 6 大电商核心页面的交互式组合模式
-    ├── GlobalHeader.stories.tsx    # Homepage
-    ├── CollectionPLP.stories.tsx   # PLP
-    ├── ProductPDP.stories.tsx      # PDP
-    ├── CartDrawer.stories.tsx      # Cart
-    ├── CheckoutFlow.stories.tsx    # Checkout
-    └── AccountPortal.stories.tsx   # Account
+│   ├── DesignSystemBoard.tsx       # 单画板基础规范标本（色板 / Aa 字阶 / 圆角 / 间距节奏）
+│   ├── BrandDossierView.tsx        # 品牌档案卡片与 6 页采集覆盖率矩阵
+│   └── TokenShowcase.tsx           # 表格与对比度辅助视图
+├── components/
+│   ├── primitives/                 # 6 大 WAI-ARIA 原子组件（Accordion / Button / Input / Badge / SwatchSelector / QuantityStepper）
+│   └── patterns/FunnelTemplates.tsx# 6 大电商漏斗页面可交互模板
+└── brands/                         # 严格按品牌分目录归档
+    ├── maiden-home/                # brand.css · data.ts · Dossier.mdx · Foundations.stories.tsx · stories/
+    └── albany-park/                # brand.css · data.ts · Dossier.mdx · Foundations.stories.tsx · stories/
 ```
 
 ## 本地运行与 Chromatic 发布
@@ -39,6 +41,6 @@ pnpm storybook         # 启动本地交互式 Storybook (http://localhost:6006)
 pnpm typecheck         # TypeScript 严格校验
 pnpm build-storybook   # 生产构建校验
 
-# 首次覆盖替换 Chromatic 旧项目残留构建（appId: 6aaa5dc4ac6ac788331d9f01）
-CHROMATIC_PROJECT_TOKEN=你的token pnpm chromatic:force
+# 推送并自动接受快照基线（appId: 6aaa5dc4ac6ac788331d9f01）
+CHROMATIC_PROJECT_TOKEN=<token> pnpm chromatic:force
 ```

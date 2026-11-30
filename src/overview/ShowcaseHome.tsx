@@ -88,7 +88,7 @@ export const ShowcaseHome: React.FC = () => (
             fontWeight: 600,
           }}
         >
-          出海独立站设计系统档案馆 · BY DYLAN (COLOR)
+          出海独立站设计系统档案馆 · BY COLOR
         </div>
         <h1
           style={{
