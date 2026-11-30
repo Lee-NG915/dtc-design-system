@@ -93,7 +93,7 @@ export const DesignSystemBoard: React.FC<DesignSystemBoardProps> = ({
               fontWeight: 600,
             }}
           >
-            DESIGN SYSTEM FOUNDATIONS
+            基础设计规范 · FOUNDATIONS
           </div>
           <h1
             style={{
@@ -149,7 +149,7 @@ export const DesignSystemBoard: React.FC<DesignSystemBoardProps> = ({
           }}
         >
           <h2 style={{ margin: 0, fontSize: 18, fontWeight: 600 }}>
-            01 · Color Palette
+            01 · 品牌色彩体系
           </h2>
           <span
             style={{
@@ -158,7 +158,7 @@ export const DesignSystemBoard: React.FC<DesignSystemBoardProps> = ({
               color: "#7A766B",
             }}
           >
-            {colors.length} Swatches
+            共 {colors.length} 个核心色值
           </span>
         </div>
 
@@ -225,7 +225,7 @@ export const DesignSystemBoard: React.FC<DesignSystemBoardProps> = ({
           }}
         >
           <h2 style={{ margin: 0, fontSize: 18, fontWeight: 600 }}>
-            02 · Typography
+            02 · 字体与字阶体系
           </h2>
           <span
             style={{
@@ -358,7 +358,7 @@ export const DesignSystemBoard: React.FC<DesignSystemBoardProps> = ({
           }}
         >
           <h2 style={{ margin: "0 0 20px", fontSize: 18, fontWeight: 600 }}>
-            03 · Corner Radius
+            03 · 圆角几何规范
           </h2>
           <div
             style={{
@@ -415,7 +415,7 @@ export const DesignSystemBoard: React.FC<DesignSystemBoardProps> = ({
           }}
         >
           <h2 style={{ margin: "0 0 20px", fontSize: 18, fontWeight: 600 }}>
-            04 · Spacing Rhythm
+            04 · 控件高度与间距节奏
           </h2>
           <div style={{ display: "grid", gap: 12 }}>
             {spacings.map((s) => (

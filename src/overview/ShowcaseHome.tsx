@@ -17,39 +17,39 @@ interface BrandCardItem {
 const BRANDS: BrandCardItem[] = [
   {
     name: "Maiden Home",
-    tagline: "Architectural minimalism · Made-to-order North Carolina furniture",
+    tagline: "建筑感极简主义 · 北卡罗来纳手工工坊按单定制家具",
     platform: "Shopify Plus",
-    priceTier: "$2,800 – $8,000+",
+    priceTier: "$2,800 – $8,850+",
     fontDisplay: '"Maison Neue", "Helvetica Neue", Helvetica, Arial, sans-serif',
-    fontLabel: "Maison Neue · 400 / 600",
+    fontLabel: "Maison Neue · 字重 400 / 600",
     canvasBg: "#F9F9F3",
     inkColor: "#111111",
-    radiusLabel: "0px Sharp",
+    radiusLabel: "0px 锐角",
     swatches: ["#FFFFFF", "#F9F9F3", "#F0F0E1", "#A4998C", "#7A6A57", "#303B43", "#000000"],
-    storyHref: "?path=/story/maiden-home-foundations--design-system-board",
+    storyHref: "?path=/story/maiden-home-foundations--design-system-specimen",
   },
   {
     name: "Albany Park",
-    tagline: "Warm modern modular sofas · Built in 7 days, box-delivered",
+    tagline: "暖调现代模块化沙发 · 自有工厂 7 天出厂与公寓盒装配送",
     platform: "Shopify Plus",
-    priceTier: "$1,500 – $4,000+",
+    priceTier: "$1,500 – $5,400+",
     fontDisplay: '"Neue Montreal Light", "Open Sans", Helvetica, Arial, sans-serif',
     fontLabel: "Neue Montreal · Open Sans",
     canvasBg: "#F4F3EE",
     inkColor: "#2A2A2A",
-    radiusLabel: "2px / 4px / 35px",
+    radiusLabel: "2px / 4px / 35px 圆角",
     swatches: ["#FFFFFF", "#F4F3EE", "#E2D8C7", "#A65A3A", "#A1371D", "#786554", "#2A2A2A"],
-    storyHref: "?path=/story/albany-park-foundations--design-system-board",
+    storyHref: "?path=/story/albany-park-foundations--design-system-specimen",
   },
 ];
 
 const FUNNEL_PILLARS = [
-  { key: "01", name: "Homepage", desc: "Header · Announcement · Hero" },
-  { key: "02", name: "PLP", desc: "Filters · Sort · Product Card" },
-  { key: "03", name: "PDP", desc: "Swatches · BuyBox · Accordion" },
-  { key: "04", name: "Cart", desc: "Drawer · Threshold · Stepper" },
-  { key: "05", name: "Checkout", desc: "Stepper · Form Validation" },
-  { key: "06", name: "Account", desc: "OAuth Sign In · Order Card" },
+  { key: "01", name: "首页 Homepage", desc: "导航顶栏 · 促销公告栏 · 首屏交互" },
+  { key: "02", name: "列表页 PLP", desc: "筛选折叠 · 排序控件 · 商品卡片" },
+  { key: "03", name: "商品详情页 PDP", desc: "面料色卡 · 加购决策区 · 规格手风琴" },
+  { key: "04", name: "购物车 Cart", desc: "侧滑抽屉 · 免邮进度条 · 数量步进器" },
+  { key: "05", name: "结账页 Checkout", desc: "步骤导航 · 表单校验与错误提示" },
+  { key: "06", name: "账户页 Account", desc: "OAuth 邮箱登录 · 订单进度卡片" },
 ];
 
 export const ShowcaseHome: React.FC = () => (
@@ -88,7 +88,7 @@ export const ShowcaseHome: React.FC = () => (
             fontWeight: 600,
           }}
         >
-          CURATED ECOMMERCE DESIGN SYSTEMS · BY DYLAN (COLOR)
+          出海独立站设计系统档案馆 · BY DYLAN (COLOR)
         </div>
         <h1
           style={{
@@ -100,7 +100,7 @@ export const ShowcaseHome: React.FC = () => (
             color: "#FAF7EF",
           }}
         >
-          DTC Design System Museum
+          DTC 设计系统博物馆
         </h1>
         <p
           style={{
@@ -110,16 +110,15 @@ export const ShowcaseHome: React.FC = () => (
             color: "#DCE2CE",
           }}
         >
-          Abstracted from live high-ticket DTC storefronts into clean, visual,
-          interactive Storybook galleries — organized strictly by brand.
+          从真实海外高客单 DTC 独立站抽离出的可视化、可交互设计系统画廊，严格按品牌分目录归档。
         </p>
       </div>
 
       <div style={{ display: "flex", gap: 24 }}>
         {[
-          { num: "02", label: "Brands" },
-          { num: "06", label: "Funnel Pages" },
-          { num: "06", label: "Primitives" },
+          { num: "02", label: "已收录品牌" },
+          { num: "06", label: "电商漏斗页" },
+          { num: "06", label: "基础组件" },
         ].map((stat) => (
           <div key={stat.label} style={{ borderLeft: "1px solid rgba(250,247,239,0.2)", paddingLeft: 16 }}>
             <div
@@ -152,10 +151,10 @@ export const ShowcaseHome: React.FC = () => (
         }}
       >
         <h2 style={{ margin: 0, fontSize: 20, fontWeight: 600, letterSpacing: "-0.01em" }}>
-          Featured Brand Systems
+          已收录品牌设计系统
         </h2>
         <span style={{ fontSize: 12.5, color: "#666258" }}>
-          Select any brand in the sidebar to explore its Foundations, Primitives & Funnel Pages
+          点击左侧目录切换查看各品牌的「品牌档案」「基础规范」「基础组件」与「电商漏斗页」
         </span>
       </div>
 
@@ -282,7 +281,7 @@ export const ShowcaseHome: React.FC = () => (
               >
                 <span>{b.fontLabel}</span>
                 <span style={{ color: "#495133", fontWeight: 600 }}>
-                  Foundations · 6 Primitives · 6 Pages →
+                  基础规范 · 6 大组件 · 6 类漏斗页 →
                 </span>
               </div>
             </div>
@@ -294,7 +293,7 @@ export const ShowcaseHome: React.FC = () => (
     {/* 6 Funnel Architecture Strip */}
     <section style={{ marginTop: 36 }}>
       <h2 style={{ margin: "0 0 14px", fontSize: 16, fontWeight: 600, color: "#363C26" }}>
-        Extraction Scope · 6 Core Ecommerce Funnel Pages
+        抽样范围 · 6 大核心电商漏斗页面
       </h2>
       <div
         style={{

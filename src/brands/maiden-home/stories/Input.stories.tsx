@@ -3,7 +3,8 @@ import type { Meta, StoryObj } from "@storybook/react";
 import { Input } from "../../../components/primitives";
 
 const meta: Meta<typeof Input> = {
-  title: "Maiden Home/Primitives/Input & FormField",
+  title: "Maiden Home/基础组件/输入框 Input",
+  id: "maiden-home-primitives-input",
   component: Input,
   tags: ["autodocs"],
   parameters: {
@@ -20,23 +21,25 @@ export default meta;
 type Story = StoryObj<typeof Input>;
 
 export const Default: Story = {
+  name: "基础输入",
   args: {
-    label: "Email address",
+    label: "电子邮箱",
     placeholder: "you@domain.com",
-    helperText: "Extracted from Maiden Home /collections/sofas & /cart (0px underline).",
+    helperText: "实测源自 Maiden Home /collections/sofas 与 /cart（0px 单边下划线规范）。",
   },
 };
 
 export const StateMatrix: Story = {
+  name: "状态矩阵",
   render: () => (
     <div style={{ maxWidth: 400, display: "grid", gap: 18 }}>
-      <Input label="Default Underline Input" placeholder="Email address" />
+      <Input label="默认单边下划线输入" placeholder="请输入电子邮箱" />
       <Input
-        label="Validation Error"
+        label="校验错误态"
         defaultValue="invalid@"
-        errorMessage="Please enter a valid email address."
+        errorMessage="请输入格式正确的电子邮箱地址。"
       />
-      <Input label="Disabled" defaultValue="United States (USD)" disabled />
+      <Input label="禁用态" defaultValue="美国站 (USD)" disabled />
     </div>
   ),
 };

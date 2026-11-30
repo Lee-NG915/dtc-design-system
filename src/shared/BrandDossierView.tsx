@@ -62,7 +62,7 @@ export const BrandDossierView: React.FC<BrandDossierViewProps> = ({
             fontWeight: 600,
           }}
         >
-          BRAND DESIGN SYSTEM DOSSIER · {platform}
+          品牌设计系统档案 · {platform}
         </div>
         <h1 style={{ margin: "8px 0 0", fontSize: 32, fontWeight: 600, letterSpacing: "-0.02em" }}>
           {brandName}
@@ -110,7 +110,7 @@ export const BrandDossierView: React.FC<BrandDossierViewProps> = ({
         }}
       >
         <div style={{ fontSize: 12, fontWeight: 700, color: "#495133", letterSpacing: "0.06em" }}>
-          SYSTEM STRENGTHS · 设计系统亮点
+          设计系统亮点
         </div>
         <ul style={{ margin: "12px 0 0", paddingLeft: 18, display: "grid", gap: 8, fontSize: 13.5, lineHeight: 1.6, color: "#333" }}>
           {highlights.map((h) => (
@@ -128,7 +128,7 @@ export const BrandDossierView: React.FC<BrandDossierViewProps> = ({
         }}
       >
         <div style={{ fontSize: 12, fontWeight: 700, color: "#7A4B2A", letterSpacing: "0.06em" }}>
-          AUDIT NOTES · 关键工程与体验发现
+          关键工程与体验发现
         </div>
         <ul style={{ margin: "12px 0 0", paddingLeft: 18, display: "grid", gap: 8, fontSize: 13.5, lineHeight: 1.6, color: "#333" }}>
           {caveats.map((c) => (

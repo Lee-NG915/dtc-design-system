@@ -16,7 +16,7 @@ export interface SwatchSelectorProps {
 }
 
 export const SwatchSelector: React.FC<SwatchSelectorProps> = ({
-  label = "Upholstery",
+  label = "面料材质",
   options,
   value,
   onChange,
@@ -27,7 +27,7 @@ export const SwatchSelector: React.FC<SwatchSelectorProps> = ({
     <div className="ds-swatch-group">
       <div className="ds-swatch-header">
         <span>
-          <strong>{label}:</strong> {selected?.name}
+          <strong>{label}：</strong> {selected?.name}
         </span>
         <span style={{ color: "var(--ds-text-muted)", fontSize: 12 }}>
           {selected?.material}
@@ -42,7 +42,7 @@ export const SwatchSelector: React.FC<SwatchSelectorProps> = ({
               type="button"
               role="radio"
               aria-checked={checked}
-              aria-label={`${opt.name} (${opt.material})${opt.outOfStock ? " - Out of stock" : ""}`}
+              aria-label={`${opt.name}（${opt.material}）${opt.outOfStock ? " - 暂时缺货" : ""}`}
               title={`${opt.name} · ${opt.material}`}
               disabled={opt.outOfStock}
               className="ds-swatch"

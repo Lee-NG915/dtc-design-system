@@ -4,7 +4,7 @@ import { create } from "storybook/internal/theming";
 
 const dtcTheme = create({
   base: "light",
-  brandTitle: "DTC Design System",
+  brandTitle: "DTC 设计系统博物馆",
   brandUrl: "https://e-pig-au-sandbox.netlify.app/au",
   brandTarget: "_blank",
 
@@ -45,6 +45,6 @@ addons.setConfig({
 
 addons.register("dtc-missing-story-fallback", (api) => {
   api.on(STORY_MISSING, () => {
-    api.selectStory("overview-introduction--docs");
+    api.selectStory("总览-设计系统博物馆--docs");
   });
 });

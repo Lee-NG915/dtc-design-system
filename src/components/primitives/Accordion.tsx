@@ -8,8 +8,9 @@ export interface AccordionItemData {
 }
 
 export interface AccordionProps {
+  /** 折叠面板数据项列表 */
   items: AccordionItemData[];
-  /** Allow multiple sections to stay expanded simultaneously (e.g. PLP filter drawer) */
+  /** 是否允许同时展开多个分区（常用于列表页筛选侧栏） */
   allowMultiple?: boolean;
 }
 

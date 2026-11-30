@@ -2,10 +2,13 @@ import React, { useId } from "react";
 
 export interface InputProps
   extends Omit<React.InputHTMLAttributes<HTMLInputElement>, "size"> {
+  /** 字段标题 */
   label: string;
-  /** Follow brand default (Maiden Home = underline, Albany Park = box) or force a variant */
+  /** 跟随品牌默认样式（Maiden Home 为单边下划线，Albany Park 为盒状全边框）或手动指定变体 */
   variant?: "brand-default" | "underline" | "box";
+  /** 辅助说明文案 */
   helperText?: string;
+  /** 校验错误提示 */
   errorMessage?: string;
 }
 

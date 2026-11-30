@@ -3,7 +3,8 @@ import type { Meta, StoryObj } from "@storybook/react";
 import { DesignSystemBoard } from "../../shared/DesignSystemBoard";
 
 const meta: Meta = {
-  title: "Maiden Home/Foundations",
+  title: "Maiden Home/基础规范",
+  id: "maiden-home-foundations",
   parameters: {
     brand: "maiden-home",
     board: true,
@@ -13,30 +14,30 @@ const meta: Meta = {
 export default meta;
 
 export const DesignSystemSpecimen: StoryObj = {
-  name: "Design System Board",
+  name: "设计系统画板",
   render: () => (
     <DesignSystemBoard
       brandName="Maiden Home"
-      subtitle="Architectural minimalism · Monochromatic gallery palette with 0px sharp geometry across 5 verified funnel pages"
-      metaTags={["Shopify Plus", "$2,800–$8,850+", "Maison Neue", "0px Sharp"]}
+      subtitle="建筑感极简主义 · 跨 5 大公开漏斗页实测的单色画廊色板与全站 0px 锐角几何体系"
+      metaTags={["Shopify Plus", "$2,800–$8,850+", "Maison Neue", "0px 锐角"]}
       accentBg="#F0F0E1"
       accentInk="#1F1F1F"
       specimenFontFamily='"Maison Neue", "Helvetica Neue", Helvetica, Arial, sans-serif'
       fontFamiliesLabel="Maison Neue / ABC Whyte"
-      fontWeightsLabel="Weights 400 · 600 · 700"
+      fontWeightsLabel="实测字重 400 · 600 · 700"
       colors={[
-        { name: "Canvas White", hex: "#FFFFFF" },
-        { name: "Ivory Light", hex: "#F9F9F3" },
-        { name: "Primary Ivory", hex: "#F0F0E1" },
-        { name: "Taupe Light", hex: "#A4998C" },
-        { name: "Taupe Dark", hex: "#7A6A57" },
-        { name: "Slate Accent", hex: "#303B43" },
-        { name: "Body Ink", hex: "#333333" },
-        { name: "Pure Black", hex: "#000000" },
+        { name: "画布纯白 Canvas", hex: "#FFFFFF" },
+        { name: "浅象牙白 Ivory Light", hex: "#F9F9F3" },
+        { name: "主象牙底 Primary Ivory", hex: "#F0F0E1" },
+        { name: "浅暖褐 Taupe Light", hex: "#A4998C" },
+        { name: "深暖褐 Taupe Dark", hex: "#7A6A57" },
+        { name: "板岩蓝 Slate Accent", hex: "#303B43" },
+        { name: "正文炭灰 Body Ink", hex: "#333333" },
+        { name: "纯黑强调 Pure Black", hex: "#000000" },
       ]}
       typeScale={[
         {
-          label: "PDP Title (h1)",
+          label: "PDP 主标题 (h1)",
           size: "24px",
           weight: 400,
           lineHeight: "36px",
@@ -44,7 +45,7 @@ export const DesignSystemSpecimen: StoryObj = {
           sample: "The Varick Sofa — Mohair Mink",
         },
         {
-          label: "Section Heading",
+          label: "区块二级标题 (h2)",
           size: "18px",
           weight: 400,
           lineHeight: "27px",
@@ -53,15 +54,15 @@ export const DesignSystemSpecimen: StoryObj = {
           sample: "The Dining Edit · Handcrafted in North Carolina",
         },
         {
-          label: "Body & Config",
+          label: "正文与配置项",
           size: "16px",
           weight: 400,
           lineHeight: "26px",
           fontFamily: '"Maison Neue", "Helvetica Neue", Arial, sans-serif',
-          sample: "DEPTH & SIZE · Classic / 100\" Width · Mohair Mink",
+          sample: 'DEPTH & SIZE · Classic / 100" Width · Mohair Mink',
         },
         {
-          label: "Primary CTA",
+          label: "主行动按钮 CTA",
           size: "14px",
           weight: 600,
           lineHeight: "21px",
@@ -71,15 +72,15 @@ export const DesignSystemSpecimen: StoryObj = {
         },
       ]}
       radii={[
-        { label: "Button & Card", value: "0px" },
-        { label: "Input & Popup", value: "0px" },
-        { label: "Swatch Pill", value: "40px" },
+        { label: "按钮与卡片", value: "0px" },
+        { label: "输入框与弹窗", value: "0px" },
+        { label: "面料变体胶囊", value: "40px" },
       ]}
       spacings={[
-        { label: "Input", px: 41 },
-        { label: "CTA", px: 47 },
-        { label: "Row", px: 57 },
-        { label: "Header", px: 72 },
+        { label: "输入框", px: 41 },
+        { label: "主按钮", px: 47 },
+        { label: "折叠行", px: 57 },
+        { label: "顶栏", px: 72 },
       ]}
     />
   ),
