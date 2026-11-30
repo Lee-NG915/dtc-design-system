@@ -12,6 +12,34 @@ import { BrandDossierView } from "../../shared/BrandDossierView";
     priceTier="$1,500 – $5,400+"
     accentBg="#E2D8C7"
     accentInk="#2A2A2A"
+    culture={{
+      archetype: "快决策都市家居 · 省心模块化",
+      origin: "由前 NFL 球员 Darryl Sharpton 与妻子 Jessica 创立，源自两人买沙发时被上千个选项、漫长交期和窄楼梯折磨的真实痛点。",
+      ethos: "以「消除选择疲劳（Eliminate Decision Fatigue）」为核心，只精选少数核心系列（如 Kova），7 天出厂并盒装送进公寓免工具拼装。",
+      targetFeeling: "温暖、松弛、没有距离感、选起来不累，让都市家庭能够轻松快捷地把舒适大沙发搬回家。",
+    }}
+    expressions={[
+      {
+        principle: "暖调色板与轻圆角（亲和力的正确起点）",
+        mechanism: "原生采用暖燕麦（#F4F3EE）、暖沙（#E2D8C7）配深炭（#2A2A2A），搭配 4px 轻圆角按钮与 2px 微圆角面料色卡。",
+        userFeeling: "比 Maiden Home 的冷峻 0px 锐角更有客厅温度与亲和力，底层色彩方向原本非常契合“温暖省心”的品牌定位。",
+      },
+      {
+        principle: "字体混装与圆角/色值分裂（拼凑感来源）",
+        mechanism: "首页加载 5 套 Webfont（Open Sans 重复两遍）；PDP 主按钮 4px 但吸顶按钮变 35px 大胶囊；促销价 PLP 用 #A65A3A、PDP 变 #A1371D；插件注入电光蓝 #4A4AF4。",
+        userFeeling: "普通用户不懂 CSS，但直觉会觉得页面像外包和插件东拼西凑出来的，原本想传递的“省心利落”瞬间变成视觉噪音。",
+      },
+      {
+        principle: "多 H1 与 H2 倒挂（视觉与文档语义脱节）",
+        mechanism: "首页塞了 3 个 16px 的 h1（跟正文同大），反而把 h2 渲染到 40px；PLP 的 h1 仍仅 16px，直到 PDP 才恢复 24px。",
+        userFeeling: "不仅稀释 Google 核心品类词 SEO 权重、打乱屏幕阅读器大纲（欧美合规隐患），更说明团队把标签当字号乱套、设计系统失控。",
+      },
+      {
+        principle: "透明白字叠加 0 秒弹窗与重负载（转化反噬）",
+        mechanism: "89px 透明白字导航压亮窗帘，手机进站 0 秒弹全屏白底留资框，首页总传输 11.4 MB、LCP 5.5s、主线程阻塞 1,180ms。",
+        userFeeling: "主打“减少决策疲劳”的品牌，反而在进门第一秒让访客关弹窗且卡顿超 1 秒，花钱投流买来的移动访客直接流失。",
+      },
+    ]}
     highlights={[
       "全漏斗 5 大公开页面均已实测：原生暖燕麦（#F4F3EE）、暖沙（#E2D8C7）与深炭（#2A2A2A）底色柔和现代。",
       "PLP 与 PDP 面料 Swatch 实测为 28–30px 的 2px 微圆角方块（与 Maiden Home 40px 圆形形成鲜明对比）。",

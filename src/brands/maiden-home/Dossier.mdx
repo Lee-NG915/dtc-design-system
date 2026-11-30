@@ -12,10 +12,38 @@ import { BrandDossierView } from "../../shared/BrandDossierView";
     priceTier="$2,800 – $8,850+"
     accentBg="#F0F0E1"
     accentInk="#1F1F1F"
+    culture={{
+      archetype: "慢决策高奢定制 · 画廊美学",
+      origin: "创始人 Nidhi Kapur 为填补高价顶级展厅与廉价快消家具之间的断层而创立，直接对接北卡罗来纳代际家族工坊。",
+      ethos: "以「现代传家宝（Modern Heirloom）」为核心主张，反对快消式家具，一切设计从天然材质本身与建筑雕塑比例出发。",
+      targetFeeling: "安静、笃定、不被催促，让访客像逛建筑美术馆一样感受实木与亚麻肌理，愿意慢慢挑面料、先订免费小样。",
+    }}
+    expressions={[
+      {
+        principle: "图底关系与信息降噪（高级感来源）",
+        mechanism: "全站按钮、卡片、输入框锁死 0px 锐角，色彩收在纯白、暖象牙（#F9F9F3 / #F0F0E1）与黑白灰里，全站零促销红。",
+        userFeeling: "UI 控件主动退居背景，网页变成一只干净的美术馆画框，用户的视线完全留在家具线条与空间光影上。",
+      },
+      {
+        principle: "大留白与宽字距（放慢决策节奏）",
+        mechanism: "72px 顶栏仅露 2 个入口（16 项类目进抽屉），h2 仅 18px 却配 0.72px 宽字距，PDP 主标题 24px/36px 大行高、配置行 57px 高。",
+        userFeeling: "低信息密度会潜意识放慢阅读速度、消解推销压迫感，让 $3,000–$8,850 买家觉得品牌沉得住气，不急着甩货。",
+      },
+      {
+        principle: "跨页字体与控件统一（秩序感与光环效应）",
+        mechanism: "跨 Homepage / PLP / PDP / Cart / Account 5 页统一 Maison Neue 单一字族（核心 400 / 600 两字重）与单边下划线输入框。",
+        userFeeling: "眼睛一路看下来无需重新适应字形，认知负担极低；网页的像素级严谨会自然投射到“手工工坊做工靠谱”的信任感上。",
+      },
+      {
+        principle: "减法走过头的体验边界",
+        mechanism: "首页唯一 h1 实测为空文本（PDP 才恢复 24px），桌面首屏缺醒目主按钮，且进站即在右下角弹深咖色 #7A6A57 订阅盒。",
+        userFeeling: "冷流量进站时下一步动作不够明确，而急着弹出的订阅盒又反过来打断了自己好不容易搭起来的画廊沉浸感。",
+      },
+    ]}
     highlights={[
       "全站 227 节点统一 Maison Neue 单一字族，跨 Homepage / PLP / PDP / Cart / Account 5 页高度一致。",
       "PDP 实测双按钮体系清晰：47px 纯黑实心 Add to Cart 与 47px 1px 黑框 Customize，全站严格 0px 锐角。",
-      "中性灰阶搭配暖象牙底色与 #303B43 Slate 订阅强调色，仅面料变体胶囊给到 40px 圆角。",
+      "中性灰阶搭配暖象牙底色与 #303B43 板岩蓝订阅强调色，仅面料变体胶囊给到 40px 圆角。",
     ]}
     caveats={[
       "首页唯一 h1 实测为空文本（PDP h1 恢复正常为 24px），首屏缺少实心主按钮。",
