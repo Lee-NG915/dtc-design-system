@@ -1,0 +1,71 @@
+/*
+ * DTC Design System Theme: Maiden Home — 画廊极简风 (gallery-minimal)
+ * Framework-agnostic CSS Variables (Shopify Liquid / Next.js / Tailwind / Vue / Vanilla HTML)
+ * Usage: Import this file and set data-dtc-theme="maiden-home" on <html> or any scoped container,
+ *        or import directly to apply on :root.
+ */
+
+:root,
+[data-dtc-theme="maiden-home"],
+[data-dtc-theme="gallery-minimal"] {
+  /* 1. Color Palette */
+  --dtc-bg-canvas: #ffffff;
+  --dtc-bg-subtle: #f9f9f3;
+  --dtc-bg-surface: #f0f0e1;
+  --dtc-bg-promo: #f0f0e1;
+  --dtc-bg-inverse: #111111;
+  --dtc-bg-accent: #303b43;
+
+  --dtc-text-primary: #111111;
+  --dtc-text-body: #333333;
+  --dtc-text-muted: #666666;
+  --dtc-text-inverse: #ffffff;
+  --dtc-text-danger: #9e2a2b;
+
+  --dtc-border-subtle: #e6e5de;
+  --dtc-border-default: #cccccc;
+  --dtc-border-strong: #111111;
+  --dtc-focus-ring: #111111;
+
+  /* 2. Typography (Open-source commercially safe stack inspired by Maison Neue / ABC Whyte) */
+  --dtc-font-display: "Plus Jakarta Sans", "Inter", "PingFang SC", -apple-system, BlinkMacSystemFont, sans-serif;
+  --dtc-font-body: "Inter", "Helvetica Neue", "PingFang SC", -apple-system, BlinkMacSystemFont, sans-serif;
+  --dtc-font-mono: "SF Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --dtc-text-h1-size: clamp(24px, 2.4vw, 34px);
+  --dtc-text-h1-lh: 1.35;
+  --dtc-text-h2-size: 18px;
+  --dtc-text-h2-lh: 1.5;
+  --dtc-text-h2-ls: 0.72px;
+  --dtc-text-body-size: 15px;
+  --dtc-text-body-lh: 1.65;
+  --dtc-text-cta-size: 14px;
+  --dtc-text-cta-ls: 0.56px;
+
+  /* 3. Geometry & Radius (Strict 0px architectural sharp corners; 40px pills only for swatches) */
+  --dtc-radius-button: 0px;
+  --dtc-radius-input: 0px;
+  --dtc-radius-card: 0px;
+  --dtc-radius-modal: 0px;
+  --dtc-radius-badge: 40px;
+  --dtc-radius-swatch: 40px;
+
+  /* 4. Spacing & Control Dimensions */
+  --dtc-container-max: 1280px;
+  --dtc-section-gap: 80px;
+  --dtc-card-gap: 24px;
+  --dtc-header-height: 72px;
+  --dtc-announcement-height: 32px;
+  --dtc-btn-height-sm: 36px;
+  --dtc-btn-height-md: 47px;
+  --dtc-btn-height-lg: 52px;
+  --dtc-btn-weight: 600;
+  --dtc-input-height: 44px;
+  --dtc-accordion-row-height: 57px;
+
+  /* 5. Input Signature (Crisp bottom underline only) */
+  --dtc-input-border-top: 0px;
+  --dtc-input-border-right: 0px;
+  --dtc-input-border-left: 0px;
+  --dtc-input-border-bottom: 1px solid var(--dtc-border-strong);
+}

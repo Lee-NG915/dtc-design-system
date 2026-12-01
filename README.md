@@ -1,39 +1,83 @@
-# DTC 设计系统博物馆（dtc-design-system）
+# DTC 设计系统博物馆 & 通用主题 Skill（`dtc-design-system`）
 
-> 由 **Color（李东海）** 维护。按 `Homepage → PLP → PDP → Cart → Checkout → Account` 6 大核心电商漏斗页面，从真实海外高客单 DTC 独立站抽离出的可视化、可交互设计系统画廊，并通过 **Chromatic** 持续发布。
+> 由 **Color（李东海）** 开源维护。一方面是按 `Homepage → PLP → PDP → Cart → Checkout → Account` 6 大漏斗页实测沉淀的 **Storybook 在线设计系统博物馆**，另一方面也是**跨框架通用的品牌风格主题包 + AI 审计改造 Skill**（支持 Shopify Liquid、Next.js、Tailwind CSS、React、Vue/Nuxt、Astro 与原生 HTML/CSS）。
 
-- **在线 Storybook 演示（Chromatic）**：https://6aaa5dc4ac6ac788331d9f01-xmjdptqoqe.chromatic.com/
-- **关联内容与调研仓库**：`../self-database/`（4 层实测证据链、原始 CDP Token JSON 与官方 Lighthouse HTML 报告）
+- **在线 Storybook 演示（Chromatic）**：https://6aaa5dc4ac6ac788331d9f01-vptorxibpa.chromatic.com/
+- **关联调研与内容仓库**：`../self-database/`
 
-## 已收录品牌
+---
 
-| 品牌 | 平台与价格带 | 实测漏斗覆盖 | 核心设计语言 |
+## 1. 已收录的品牌风格主题（`themes/`）
+
+每个主题同时绑定对应品牌名与中文风格名，并**剔除了原站实测缺陷**（如 5 套混装字体、多 H1 倒挂、插件电光蓝污染与 0 秒弹窗），内置免费可商用开源替代字体栈：
+
+| 主题 ID | 风格别名 | 绑定品牌与定位 | 适用场景 |
 | --- | --- | --- | --- |
-| **Maiden Home** | Shopify Plus · \$2,800–\$8,850+ | 5 / 6 页已实测（Checkout 保留平台边界） | `Maison Neue` 单一字族、暖象牙画廊底色、全站 `0px` 锐角（仅面料胶囊 `40px`） |
-| **Albany Park** | Shopify Plus · \$1,500–\$5,400+ | 5 / 6 页已实测（Checkout 保留平台边界） | `Neue Montreal + Open Sans`、暖燕麦/暖沙色板、`2px` 色卡方片、`4px` / `35px` 按钮圆角分裂 |
+| `maiden-home` | `gallery-minimal` / `画廊极简风` | **Maiden Home**（\$2,800–\$8,850+） | 0px 锐角、暖象牙灰阶、单一字族与大留白；适合高客单慢决策与强材质叙事 |
+| `albany-park` | `warm-modular` / `暖调现代风` | **Albany Park · 治理洁净版**（\$1,500–\$5,400+） | 暖燕麦/暖沙色板、4px 轻圆角与 2px 色卡方片；适合温暖亲和与清晰促销转化 |
+| `epig` | `epig-editorial` / `米白深苔风` | **E-pig 原创基准**（移动端 89 分 / 451KB） | 米白 `#FAF7EF` 配深苔绿 `#495133 / #28301C`，物理分栏不压图，兼顾质感与转化 |
 
-## 目录结构
+---
 
-```text
-src/
-├── overview/
-│   ├── Introduction.mdx            # 首页总览入口（总览/设计系统博物馆）
-│   └── ShowcaseHome.tsx            # 品牌画廊展示主页
-├── styles/
-│   └── base.css                    # 3 层 CSS Variable 驱动的基础组件样式
-├── shared/
-│   ├── DesignSystemBoard.tsx       # 单画板基础规范标本（色板 / Aa 字阶 / 圆角 / 间距节奏）
-│   ├── BrandDossierView.tsx        # 品牌档案卡片与 6 页采集覆盖率矩阵
-│   └── TokenShowcase.tsx           # 表格与对比度辅助视图
-├── components/
-│   ├── primitives/                 # 6 大 WAI-ARIA 原子组件（Accordion / Button / Input / Badge / SwatchSelector / QuantityStepper）
-│   └── patterns/FunnelTemplates.tsx# 6 大电商漏斗页面可交互模板
-└── brands/                         # 严格按品牌分目录归档
-    ├── maiden-home/                # brand.css · data.ts · Dossier.mdx · Foundations.stories.tsx · stories/
-    └── albany-park/                # brand.css · data.ts · Dossier.mdx · Foundations.stories.tsx · stories/
+## 2. 在你的网站项目中使用 Skill 审计与改造（通用全框架）
+
+### 第 1 步：安装本包并写入 Skill
+
+```bash
+# 方式 A：直接从 GitHub 安装到你的项目（任意前端/Shopify 项目通用）
+pnpm add -D github:Lee-NG915/dtc-design-system
+
+# 查看所有可用品牌风格主题
+npx dtc-ds list
+
+# 一键安装通用审计改造 Skill 到当前项目（自动写入 .agents/skills/ 并软链 .claude/skills/）
+npx dtc-ds install-skill
 ```
 
-## 本地运行与 Chromatic 发布
+### 第 2 步：在你的 AI Agent（Antigravity / Claude Code / Codex / Cursor）中触发
+
+直接用自然语言调用即可（品牌名或风格名都支持）：
+
+> **「用 `dtc-theme-audit` 按 Maiden Home（或画廊极简风 / Albany Park / E-pig）审计我当前网站并给出改造建议」**
+
+Skill 会严格执行 **5 步安全闭环**：
+1. **自动识别技术栈**：自动探测 Shopify Liquid / Next.js / Tailwind / Vue / Astro / 原生 CSS。
+2. **只读源码审计 + 商业适配预警**：扫描 Webfont 数量、多 `<h1>` / 空 `<h1>`、硬编码色值与电光色污染、圆角分裂、`!important` 级联风险、图片 `alt` 覆盖与 0 秒弹窗隐患。
+3. **等待你确认改造档位**：
+   - **L1 · 无痛 Token 换肤层**：仅引入纯 CSS 变量映射色彩、字体、圆角与间距，零 DOM 风险；
+   - **L2 · 语义与体验修复层**：清理重复字体、修多 `<h1>`、补 `alt`、修对比度与弹窗时机；
+   - **L3 · 单页局部重构层**：仅针对你指定的 1 个核心页（如首页 Hero 或 PDP BuyBox）重构。
+4. **独立 Git 分支可控落地**：绝不触碰支付、结账、埋点与第三方核心逻辑。
+5. **改后自动复测**：重跑审计脚本 + 项目构建校验，给出改前/改后对比。
+
+### 也可以不走 AI，直接命令行使用
+
+```bash
+# 只读审计当前项目（支持输出 Markdown 或 --json）
+npx dtc-ds audit --theme maiden-home --dir .
+
+# 只把单套纯 CSS + JSON 主题规范复制到你的项目目录
+npx dtc-ds copy-theme maiden-home --out ./src/styles/dtc-theme
+```
+
+---
+
+## 3. 仓库架构（Storybook 博物馆与通用包双线零干扰）
+
+```text
+dtc-design-system/
+├── bin/dtc-ds.mjs                # 0 依赖 CLI（list / audit / install-skill / copy-theme）
+├── themes/                       # 框架无关的通用风格主题包（单一规范源）
+│   ├── index.json                # 主题与品牌绑定注册表
+│   ├── maiden-home/              # tokens.css · tokens.json · audit-rules.json · guidelines.md
+│   ├── albany-park/              # tokens.css · tokens.json · audit-rules.json · guidelines.md
+│   └── epig/                     # tokens.css · tokens.json · audit-rules.json · guidelines.md
+├── skills/dtc-theme-audit/       # 随包分发的通用 Agent Skill + 0 依赖 audit-project.mjs
+├── src/                          # Storybook 博物馆源码（overview / shared / components / brands）
+└── .storybook/                   # Storybook 与 Chromatic 配置（完全不受 themes/ 与 skills/ 影响）
+```
+
+## 4. 本地开发 Storybook 与 Chromatic 发布
 
 ```bash
 pnpm install

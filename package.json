@@ -1,15 +1,36 @@
 {
   "name": "dtc-design-system",
-  "version": "0.1.0",
-  "private": true,
-  "description": "Live DTC brand design systems abstracted into interactive Storybook foundations, components, and Chromatic snapshots.",
+  "version": "0.2.0",
+  "description": "Live DTC brand design systems abstracted into universal CSS/JSON themes, an AI audit & redesign Skill, and an interactive Storybook museum.",
   "type": "module",
+  "license": "MIT",
+  "bin": {
+    "dtc-ds": "./bin/dtc-ds.mjs"
+  },
+  "files": [
+    "bin/",
+    "themes/",
+    "skills/",
+    "README.md"
+  ],
+  "exports": {
+    "./themes": "./themes/index.json",
+    "./themes/maiden-home/tokens.css": "./themes/maiden-home/tokens.css",
+    "./themes/maiden-home/tokens.json": "./themes/maiden-home/tokens.json",
+    "./themes/albany-park/tokens.css": "./themes/albany-park/tokens.css",
+    "./themes/albany-park/tokens.json": "./themes/albany-park/tokens.json",
+    "./themes/epig/tokens.css": "./themes/epig/tokens.css",
+    "./themes/epig/tokens.json": "./themes/epig/tokens.json",
+    "./skills/dtc-theme-audit": "./skills/dtc-theme-audit/SKILL.md"
+  },
   "scripts": {
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build",
     "typecheck": "tsc --noEmit",
     "chromatic": "chromatic --exit-zero-on-changes",
-    "chromatic:force": "chromatic --auto-accept-changes"
+    "chromatic:force": "chromatic --auto-accept-changes",
+    "dtc:list": "node bin/dtc-ds.mjs list",
+    "dtc:audit": "node bin/dtc-ds.mjs audit"
   },
   "dependencies": {
     "react": "^19.0.0",

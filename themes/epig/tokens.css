@@ -1,0 +1,70 @@
+/*
+ * DTC Design System Theme: E-pig — 米白深苔编辑风 (epig-editorial)
+ * Original balanced DTC benchmark by Color: warm cream canvas (#FAF7EF) + deep moss (#495133 / #28301C)
+ * Balances editorial luxury, crystal-clear conversion CTA, and sub-500KB mobile performance.
+ */
+
+:root,
+[data-dtc-theme="epig"],
+[data-dtc-theme="epig-editorial"] {
+  /* 1. Color Palette (No pure #000000; calm cream & moss) */
+  --dtc-bg-canvas: #faf7ef;
+  --dtc-bg-subtle: #f2ede1;
+  --dtc-bg-surface: #ffffff;
+  --dtc-bg-promo: #28301c;
+  --dtc-bg-inverse: #28301c;
+  --dtc-bg-accent: #495133;
+
+  --dtc-text-primary: #1f1f1f;
+  --dtc-text-body: #33322e;
+  --dtc-text-muted: #5d5b53;
+  --dtc-text-inverse: #faf7ef;
+  --dtc-text-danger: #7a4b2a;
+
+  --dtc-border-subtle: #e2dcce;
+  --dtc-border-default: #ddd6c6;
+  --dtc-border-strong: #495133;
+  --dtc-focus-ring: #495133;
+
+  /* 2. Typography */
+  --dtc-font-display: "Plus Jakarta Sans", "Inter", "PingFang SC", -apple-system, BlinkMacSystemFont, sans-serif;
+  --dtc-font-body: "Inter", "PingFang SC", -apple-system, BlinkMacSystemFont, sans-serif;
+  --dtc-font-mono: "SF Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --dtc-text-h1-size: clamp(28px, 3.2vw, 40px);
+  --dtc-text-h1-lh: 1.22;
+  --dtc-text-h2-size: 22px;
+  --dtc-text-h2-lh: 1.35;
+  --dtc-text-h2-ls: -0.01em;
+  --dtc-text-body-size: 15px;
+  --dtc-text-body-lh: 1.68;
+  --dtc-text-cta-size: 14px;
+  --dtc-text-cta-ls: 0.02em;
+
+  /* 3. Geometry & Radius */
+  --dtc-radius-button: 6px;
+  --dtc-radius-input: 6px;
+  --dtc-radius-card: 10px;
+  --dtc-radius-modal: 12px;
+  --dtc-radius-badge: 999px;
+  --dtc-radius-swatch: 999px;
+
+  /* 4. Spacing & Control Dimensions */
+  --dtc-container-max: 1280px;
+  --dtc-section-gap: 72px;
+  --dtc-card-gap: 24px;
+  --dtc-header-height: 68px;
+  --dtc-announcement-height: 32px;
+  --dtc-btn-height-sm: 38px;
+  --dtc-btn-height-md: 46px;
+  --dtc-btn-height-lg: 52px;
+  --dtc-btn-weight: 600;
+  --dtc-input-height: 44px;
+  --dtc-accordion-row-height: 54px;
+
+  /* 5. Input Signature */
+  --dtc-input-border-top: 1px solid var(--dtc-border-default);
+  --dtc-input-border-right: 1px solid var(--dtc-border-default);
+  --dtc-input-border-left: 1px solid var(--dtc-border-default);
+  --dtc-input-border-bottom: 1px solid var(--dtc-border-default);
+}

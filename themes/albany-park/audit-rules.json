@@ -1,0 +1,27 @@
+{
+  "themeId": "albany-park",
+  "brand": "Albany Park",
+  "rules": {
+    "maxWebfonts": 2,
+    "maxFontWeights": 3,
+    "requireSingleH1": true,
+    "requireH1LargerThanH2": true,
+    "allowedButtonRadiiPx": [4],
+    "maxDistinctButtonRadii": 1,
+    "maxHeaderLinksVisible": 7,
+    "forbidZeroSecondPopup": true,
+    "forbidPromoRedInPrimaryCanvas": false,
+    "forbidHardcodedNeonColors": true,
+    "minButtonHeightPx": 42,
+    "maxMobilePayloadKiB": 2500
+  },
+  "businessFit": {
+    "idealFor": ["中端都市家居/生活方式", "强调快速交付与清晰促销的 DTC 站", "客单价 $100–$3,000 模块化或精选 SKU 品牌"],
+    "cautionFor": [
+      {
+        "profile": "极简高奢/艺术画廊定位品牌",
+        "warning": "顶部促销条与赤红折扣价（#A1371D）会拉低高奢稀缺感；若定位超高端慢决策，建议改选 maiden-home 或 epig。"
+      }
+    ]
+  }
+}

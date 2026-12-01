@@ -1,0 +1,27 @@
+{
+  "themeId": "maiden-home",
+  "brand": "Maiden Home",
+  "rules": {
+    "maxWebfonts": 2,
+    "maxFontWeights": 3,
+    "requireSingleH1": true,
+    "requireH1LargerThanH2": true,
+    "allowedButtonRadiiPx": [0],
+    "maxDistinctButtonRadii": 1,
+    "maxHeaderLinksVisible": 6,
+    "forbidZeroSecondPopup": true,
+    "forbidPromoRedInPrimaryCanvas": true,
+    "forbidHardcodedNeonColors": true,
+    "minButtonHeightPx": 40,
+    "maxMobilePayloadKiB": 2500
+  },
+  "businessFit": {
+    "idealFor": ["高客单家具/家居", "定制/手作/设计师品牌", "慢决策客单价 $300+ 独立站"],
+    "cautionFor": [
+      {
+        "profile": "低客单快消 / 强折扣走量站（<$50）",
+        "warning": "照搬极简大留白与隐藏导航会压低冲动加购率；建议仅采用其『单一字族 + 0px 克制几何 + 清晰语义层级』，保留高对比实心促销主按钮。"
+      }
+    ]
+  }
+}

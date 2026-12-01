@@ -1,0 +1,22 @@
+{
+  "themeId": "epig",
+  "brand": "E-pig",
+  "rules": {
+    "maxWebfonts": 2,
+    "maxFontWeights": 3,
+    "requireSingleH1": true,
+    "requireH1LargerThanH2": true,
+    "allowedButtonRadiiPx": [6],
+    "maxDistinctButtonRadii": 1,
+    "maxHeaderLinksVisible": 6,
+    "forbidZeroSecondPopup": true,
+    "forbidPromoRedInPrimaryCanvas": true,
+    "forbidHardcodedNeonColors": true,
+    "minButtonHeightPx": 42,
+    "maxMobilePayloadKiB": 1500
+  },
+  "businessFit": {
+    "idealFor": ["绝大多数中高端 DTC 独立站", "既要杂志高级感又要清晰首屏转化率的品牌", "追求轻量性能与高可读性的 Next.js / Shopify 站"],
+    "cautionFor": []
+  }
+}

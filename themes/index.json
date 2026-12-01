@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "1.0.0",
+  "themes": [
+    {
+      "id": "maiden-home",
+      "styleSlug": "gallery-minimal",
+      "aliases": ["maiden-home", "maidenhome", "gallery-minimal", "画廊极简", "画廊极简风"],
+      "brand": "Maiden Home",
+      "displayName": "画廊极简风（Maiden Home）",
+      "sourceUrl": "https://maidenhome.com/",
+      "priceTier": "$2,800 – $8,850+",
+      "decisionPace": "slow",
+      "summary": "建筑感 0px 锐角、暖象牙与纯净灰阶、单一字族与大留白，适合高客单慢决策与强材质叙事品牌。",
+      "path": "themes/maiden-home"
+    },
+    {
+      "id": "albany-park",
+      "styleSlug": "warm-modular",
+      "aliases": ["albany-park", "albanypark", "warm-modular", "暖调现代", "暖调现代风"],
+      "brand": "Albany Park",
+      "displayName": "暖调现代风（Albany Park · 治理洁净版）",
+      "sourceUrl": "https://www.albanypark.com/",
+      "priceTier": "$1,500 – $5,400+",
+      "decisionPace": "fast",
+      "summary": "保留原站温暖亲和的暖燕麦/暖沙色板与 4px 轻圆角，剔除原站 5 套混装字体、多 H1 倒挂与第三方插件蓝污染。",
+      "path": "themes/albany-park"
+    },
+    {
+      "id": "epig",
+      "styleSlug": "epig-editorial",
+      "aliases": ["epig", "e-pig", "epig-editorial", "米白深苔", "米白深苔风"],
+      "brand": "E-pig",
+      "displayName": "米白深苔编辑风（E-pig 原创基准）",
+      "sourceUrl": "https://e-pig-au-sandbox.netlify.app/au",
+      "priceTier": "Mid-to-High DTC",
+      "decisionPace": "balanced",
+      "summary": "米白 #FAF7EF 配深苔绿 #495133 / #28301C，物理分栏不压图、高对比清晰转化且极致轻量（451KB / 89 分）。",
+      "path": "themes/epig"
+    }
+  ]
+}

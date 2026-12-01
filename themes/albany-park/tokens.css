@@ -1,0 +1,70 @@
+/*
+ * DTC Design System Theme: Albany Park — 暖调现代风 (warm-modular, 治理洁净版)
+ * Preserves Albany Park's warm oat/sand/charcoal hospitality palette & 4px approachable geometry,
+ * while removing the live site's 5-font bloat, #4A4AF4 plugin pollution, and radius/sale-color drift.
+ */
+
+:root,
+[data-dtc-theme="albany-park"],
+[data-dtc-theme="warm-modular"] {
+  /* 1. Color Palette */
+  --dtc-bg-canvas: #ffffff;
+  --dtc-bg-subtle: #f4f3ee;
+  --dtc-bg-surface: #e2d8c7;
+  --dtc-bg-promo: #e2d8c7;
+  --dtc-bg-inverse: #2a2a2a;
+  --dtc-bg-accent: #a1371d;
+
+  --dtc-text-primary: #2a2a2a;
+  --dtc-text-body: #413e3a;
+  --dtc-text-muted: #6a6a6a;
+  --dtc-text-inverse: #ffffff;
+  --dtc-text-danger: #a1371d;
+
+  --dtc-border-subtle: #e7e1d5;
+  --dtc-border-default: #bfc0c0;
+  --dtc-border-strong: #2a2a2a;
+  --dtc-focus-ring: #2a2a2a;
+
+  /* 2. Typography (Cleaned to 2 open-source families) */
+  --dtc-font-display: "DM Sans", "Helvetica Neue", "PingFang SC", -apple-system, BlinkMacSystemFont, sans-serif;
+  --dtc-font-body: "Open Sans", "Helvetica Neue", "PingFang SC", -apple-system, BlinkMacSystemFont, sans-serif;
+  --dtc-font-mono: "SF Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --dtc-text-h1-size: clamp(28px, 3vw, 38px);
+  --dtc-text-h1-lh: 1.2;
+  --dtc-text-h2-size: 24px;
+  --dtc-text-h2-lh: 1.25;
+  --dtc-text-h2-ls: -0.01em;
+  --dtc-text-body-size: 15px;
+  --dtc-text-body-lh: 1.6;
+  --dtc-text-cta-size: 15px;
+  --dtc-text-cta-ls: 0.2px;
+
+  /* 3. Geometry & Radius (Unified 4px approachable controls; 2px swatch squares) */
+  --dtc-radius-button: 4px;
+  --dtc-radius-input: 4px;
+  --dtc-radius-card: 4px;
+  --dtc-radius-modal: 6px;
+  --dtc-radius-badge: 4px;
+  --dtc-radius-swatch: 2px;
+
+  /* 4. Spacing & Control Dimensions */
+  --dtc-container-max: 1320px;
+  --dtc-section-gap: 64px;
+  --dtc-card-gap: 20px;
+  --dtc-header-height: 76px;
+  --dtc-announcement-height: 34px;
+  --dtc-btn-height-sm: 40px;
+  --dtc-btn-height-md: 48px;
+  --dtc-btn-height-lg: 56px;
+  --dtc-btn-weight: 600;
+  --dtc-input-height: 46px;
+  --dtc-accordion-row-height: 56px;
+
+  /* 5. Input Signature (Full-bordered 4px box input) */
+  --dtc-input-border-top: 1px solid var(--dtc-border-strong);
+  --dtc-input-border-right: 1px solid var(--dtc-border-strong);
+  --dtc-input-border-left: 1px solid var(--dtc-border-strong);
+  --dtc-input-border-bottom: 1px solid var(--dtc-border-strong);
+}
