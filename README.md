@@ -1,8 +1,8 @@
 # DTC 设计系统博物馆 & 通用主题 Skill（`dtc-design-system`）
 
-> 由 **Color（李东海）** 开源维护。一方面是按 `Homepage → PLP → PDP → Cart → Checkout → Account` 6 大漏斗页实测沉淀的 **Storybook 在线设计系统博物馆**，另一方面也是**跨框架通用的品牌风格主题包 + AI 审计改造 Skill**（支持 Shopify Liquid、Next.js、Tailwind CSS、React、Vue/Nuxt、Astro 与原生 HTML/CSS）。
+> 由 **Color** 开源维护。一方面是按 `Homepage → PLP → PDP → Cart → Checkout → Account` 6 大漏斗页实测沉淀的 **Storybook 在线设计系统博物馆**，另一方面也是**跨框架通用的品牌风格主题包 + AI 审计改造 Skill**（支持 Shopify Liquid、Next.js、Tailwind CSS、React、Vue/Nuxt、Astro 与原生 HTML/CSS）。
 
-- **在线 Storybook 演示（Chromatic）**：https://6aaa5dc4ac6ac788331d9f01-vptorxibpa.chromatic.com/
+- **在线 Storybook 演示（Chromatic）**：https://6aaa5dc4ac6ac788331d9f01-cfqtqhspet.chromatic.com/
 - **关联调研与内容仓库**：`../self-database/`
 
 ---
