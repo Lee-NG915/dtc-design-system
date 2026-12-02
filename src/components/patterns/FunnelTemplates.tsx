@@ -13,6 +13,16 @@ export interface BrandFunnelData {
   brandName: string;
   announcement: string;
   navItems: string[];
+  currencySymbol?: string;
+  menuGroups?: Array<{ title: string; items: string[] }>;
+  plp?: {
+    breadcrumb: string;
+    searchLabel: string;
+    searchPlaceholder: string;
+    filters: Array<{ id: string; title: string; content: string }>;
+    collectionTitle: string;
+    swatchLabel: string;
+  };
   defaultTransparentHeader?: boolean;
   products: Array<{
     id: string;
@@ -27,7 +37,15 @@ export interface BrandFunnelData {
     title: string;
     badgePrimary: string;
     badgeSecondary: string;
-    basePrices: Record<"80\"" | "90\"" | "100\"", number>;
+    basePrices?: Record<"80\"" | "90\"" | "100\"", number>;
+    variants?: Array<{ id: string; label: string; unitPrice: number }>;
+    defaultVariantId?: string;
+    variantLabel?: string;
+    swatchLabel?: string;
+    secondaryCtaLabel?: string;
+    installmentText?: string;
+    showInstallment?: boolean;
+    craftTitle?: string;
     swatches: SwatchOption[];
     craftCopy: string;
     deliveryCopy: string;
@@ -39,14 +57,40 @@ export interface BrandFunnelData {
     freeThreshold: number;
     thresholdCopy: string;
     supportBtnLabel: string;
+    showProgress?: boolean;
+    notice?: string;
+    includedTitle?: string;
+    includedItems?: string[];
+  };
+  checkout?: {
+    postalHelperText?: string;
   };
   account: {
     orderNumber: string;
     orderStatus: string;
     itemTitle: string;
     orderNote: string;
+    secondaryActionLabel?: string;
   };
 }
+
+const DEFAULT_MENU_GROUPS = [
+  { title: "沙发品类", items: ["标准沙发", "组合沙发", "模块化座椅"] },
+  { title: "材质与小样", items: ["免费申领面料小样", "防污科技面料", "实木框架工艺说明"] },
+  { title: "客户服务", items: ["配送与退换政策", "设计师 Trade 计划", "订单物流查询"] },
+];
+
+const DEFAULT_PLP = {
+  breadcrumb: "首页 / 客厅 / 沙发系列",
+  searchLabel: "筛选款式",
+  searchPlaceholder: "搜索沙发型号...",
+  filters: [
+    { id: "width", title: "宽度与组合", content: '75"–85" · 86"–95" · L 型模块化组合' },
+    { id: "fabric", title: "面料与色卡", content: "Performance Linen · Bouclé · Performance Velvet · 头层牛皮" },
+  ],
+  collectionTitle: "沙发系列",
+  swatchLabel: "可选面料",
+};
 
 export const FunnelHomepageHeader: React.FC<{
   data: BrandFunnelData;
@@ -159,36 +203,16 @@ export const FunnelHomepageHeader: React.FC<{
             fontSize: 13.5,
           }}
         >
-          <div>
-            <div style={{ fontSize: 11, color: "var(--ds-text-muted)", marginBottom: 8 }}>
-              沙发品类
+          {(data.menuGroups ?? DEFAULT_MENU_GROUPS).map((group) => (
+            <div key={group.title}>
+              <div style={{ fontSize: 11, color: "var(--ds-text-muted)", marginBottom: 8 }}>
+                {group.title}
+              </div>
+              <div style={{ display: "grid", gap: 6 }}>
+                {group.items.map((item) => <span key={item}>{item}</span>)}
+              </div>
             </div>
-            <div style={{ display: "grid", gap: 6 }}>
-              <span>标准沙发</span>
-              <span>组合沙发</span>
-              <span>模块化座椅</span>
-            </div>
-          </div>
-          <div>
-            <div style={{ fontSize: 11, color: "var(--ds-text-muted)", marginBottom: 8 }}>
-              材质与小样
-            </div>
-            <div style={{ display: "grid", gap: 6 }}>
-              <span>免费申领面料小样</span>
-              <span>防污科技面料</span>
-              <span>实木框架工艺说明</span>
-            </div>
-          </div>
-          <div>
-            <div style={{ fontSize: 11, color: "var(--ds-text-muted)", marginBottom: 8 }}>
-              客户服务
-            </div>
-            <div style={{ display: "grid", gap: 6 }}>
-              <span>配送与退换政策</span>
-              <span>设计师 Trade 计划</span>
-              <span>订单物流查询</span>
-            </div>
-          </div>
+          ))}
         </div>
       )}
     </div>
@@ -198,6 +222,7 @@ export const FunnelHomepageHeader: React.FC<{
 export const FunnelCollectionPLP: React.FC<{ data: BrandFunnelData }> = ({
   data,
 }) => {
+  const plp = data.plp ?? DEFAULT_PLP;
   const [search, setSearch] = useState("");
   const [activeSwatches, setActiveSwatches] = useState<Record<string, string>>(
     () =>
@@ -217,30 +242,17 @@ export const FunnelCollectionPLP: React.FC<{ data: BrandFunnelData }> = ({
     >
       <aside style={{ display: "flex", flexDirection: "column", gap: 16 }}>
         <div style={{ fontSize: 12, color: "var(--ds-text-muted)" }}>
-          首页 / 客厅 / 沙发系列
+          {plp.breadcrumb}
         </div>
         <Input
-          label="筛选款式"
-          placeholder="搜索沙发型号..."
+          label={plp.searchLabel}
+          placeholder={plp.searchPlaceholder}
           value={search}
           onChange={(e) => setSearch(e.target.value)}
         />
         <Accordion
           allowMultiple
-          items={[
-            {
-              id: "width",
-              title: "宽度与组合",
-              defaultOpen: true,
-              content: '75"–85" · 86"–95" · L 型模块化组合',
-            },
-            {
-              id: "fabric",
-              title: "面料与色卡",
-              defaultOpen: true,
-              content: "Performance Linen · Bouclé · Performance Velvet · 头层牛皮",
-            },
-          ]}
+          items={plp.filters.map((filter) => ({ ...filter, defaultOpen: true }))}
         />
       </aside>
 
@@ -263,7 +275,7 @@ export const FunnelCollectionPLP: React.FC<{ data: BrandFunnelData }> = ({
               fontWeight: 400,
             }}
           >
-            {data.brandName} · 沙发系列（{data.products.length}）
+            {data.brandName} · {plp.collectionTitle}（{data.products.length}）
           </h2>
           <Button variant="outline" size="sm">
             排序：推荐 ▾
@@ -317,7 +329,7 @@ export const FunnelCollectionPLP: React.FC<{ data: BrandFunnelData }> = ({
                     </span>
                   </div>
                   <SwatchSelector
-                    label="可选面料"
+                    label={plp.swatchLabel}
                     options={p.swatches}
                     value={activeSwatches[p.id]}
                     onChange={(val) =>
@@ -340,12 +352,20 @@ export const FunnelProductPDP: React.FC<{ data: BrandFunnelData }> = ({
   data,
 }) => {
   const { pdpSpecs } = data;
+  const variants = pdpSpecs.variants ?? [
+    { id: '80"', label: '80"', unitPrice: pdpSpecs.basePrices!['80"'] },
+    { id: '90"', label: '90"', unitPrice: pdpSpecs.basePrices!['90"'] },
+    { id: '100"', label: '100"', unitPrice: pdpSpecs.basePrices!['100"'] },
+  ];
   const [swatch, setSwatch] = useState(pdpSpecs.swatches[0].id);
-  const [length, setLength] = useState<'80"' | '90"' | '100"'>('90"');
+  const [variantId, setVariantId] = useState(
+    pdpSpecs.defaultVariantId ?? variants[1]?.id ?? variants[0].id,
+  );
   const [qty, setQty] = useState(1);
   const [added, setAdded] = useState(false);
 
-  const unitPrice = pdpSpecs.basePrices[length];
+  const unitPrice = (variants.find((variant) => variant.id === variantId) ?? variants[0]).unitPrice;
+  const currencySymbol = data.currencySymbol ?? "$";
 
   return (
     <div style={{ maxWidth: 460, display: "grid", gap: 18 }}>
@@ -376,32 +396,41 @@ export const FunnelProductPDP: React.FC<{ data: BrandFunnelData }> = ({
           }}
         >
           <strong style={{ fontSize: 20, fontFamily: "var(--ds-font-mono)" }}>
-            ${(unitPrice * qty).toLocaleString()}
+            {currencySymbol}{(unitPrice * qty).toLocaleString()}
           </strong>
-          <span style={{ fontSize: 13, color: "var(--ds-text-muted)" }}>
-            或 12 期 0 息分期，约 ${Math.round((unitPrice * qty) / 12)}/月
-          </span>
+          {pdpSpecs.installmentText ? (
+            <span style={{ fontSize: 13, color: "var(--ds-text-muted)" }}>
+              {pdpSpecs.installmentText}
+            </span>
+          ) : pdpSpecs.showInstallment !== false ? (
+            <span style={{ fontSize: 13, color: "var(--ds-text-muted)" }}>
+              或 12 期 0 息分期，约 {currencySymbol}{Math.round((unitPrice * qty) / 12)}/月
+            </span>
+          ) : null}
         </div>
       </div>
 
       <SwatchSelector
-        label="面料材质"
+        label={pdpSpecs.swatchLabel ?? "面料材质"}
         options={pdpSpecs.swatches}
         value={swatch}
         onChange={setSwatch}
       />
 
       <div style={{ display: "grid", gap: 8 }}>
-        <span style={{ fontSize: 13, fontWeight: 600 }}>尺寸宽度：{length}</span>
+        <span style={{ fontSize: 13, fontWeight: 600 }}>
+          {pdpSpecs.variantLabel ?? "尺寸宽度"}：
+          {variants.find((variant) => variant.id === variantId)?.label}
+        </span>
         <div style={{ display: "flex", gap: 8 }}>
-          {(['80"', '90"', '100"'] as const).map((len) => (
+          {variants.map((variant) => (
             <Button
-              key={len}
-              variant={length === len ? "solid" : "outline"}
+              key={variant.id}
+              variant={variantId === variant.id ? "solid" : "outline"}
               size="sm"
-              onClick={() => setLength(len)}
+              onClick={() => setVariantId(variant.id)}
             >
-              {len}
+              {variant.label}
             </Button>
           ))}
         </div>
@@ -420,19 +449,19 @@ export const FunnelProductPDP: React.FC<{ data: BrandFunnelData }> = ({
         >
           {added
             ? "已加入购物袋 ✓"
-            : `加入购物袋 · $${(unitPrice * qty).toLocaleString()}`}
+            : `加入购物袋 · ${currencySymbol}${(unitPrice * qty).toLocaleString()}`}
         </Button>
       </div>
 
       <Button variant="outline" fullWidth>
-        免费申领面料小样礼盒
+        {pdpSpecs.secondaryCtaLabel ?? "免费申领面料小样礼盒"}
       </Button>
 
       <Accordion
         items={[
           {
             id: "craft",
-            title: "材质与制造工艺",
+            title: pdpSpecs.craftTitle ?? "材质与制造工艺",
             defaultOpen: true,
             content: pdpSpecs.craftCopy,
           },
@@ -451,11 +480,14 @@ export const FunnelCartDrawer: React.FC<{ data: BrandFunnelData }> = ({
   data,
 }) => {
   const { cart } = data;
+  const currencySymbol = data.currencySymbol ?? "$";
   const [qty, setQty] = useState(1);
   const [promo, setPromo] = useState("");
   const subtotal = cart.unitPrice * qty;
   const remaining = Math.max(0, cart.freeThreshold - subtotal);
-  const pct = Math.min(100, Math.round((subtotal / cart.freeThreshold) * 100));
+  const pct = cart.freeThreshold > 0
+    ? Math.min(100, Math.round((subtotal / cart.freeThreshold) * 100))
+    : 0;
 
   return (
     <aside
@@ -484,25 +516,29 @@ export const FunnelCartDrawer: React.FC<{ data: BrandFunnelData }> = ({
         </Button>
       </div>
 
-      <div style={{ padding: "12px 20px", background: "var(--ds-bg-subtle)", fontSize: 12 }}>
-        {remaining > 0 ? (
-          <span>
-            再加购 ${remaining.toLocaleString()} 即可解锁「{cart.thresholdCopy}」。
-          </span>
-        ) : (
-          <strong>已解锁「{cart.thresholdCopy}」。</strong>
-        )}
-        <div style={{ height: 4, background: "var(--ds-border-subtle)", marginTop: 8 }}>
-          <div
-            style={{
-              height: "100%",
-              width: `${pct}%`,
-              background: "var(--ds-bg-inverse)",
-              transition: "width 200ms",
-            }}
-          />
+      {cart.notice || cart.showProgress !== false ? (
+        <div style={{ padding: "12px 20px", background: "var(--ds-bg-subtle)", fontSize: 12 }}>
+          {cart.notice ? <span>{cart.notice}</span> : remaining > 0 ? (
+            <span>
+              再加购 {currencySymbol}{remaining.toLocaleString()} 即可解锁「{cart.thresholdCopy}」。
+            </span>
+          ) : (
+            <strong>已解锁「{cart.thresholdCopy}」。</strong>
+          )}
+          {cart.showProgress !== false ? (
+            <div style={{ height: 4, background: "var(--ds-border-subtle)", marginTop: 8 }}>
+              <div
+                style={{
+                  height: "100%",
+                  width: `${pct}%`,
+                  background: "var(--ds-bg-inverse)",
+                  transition: "width 200ms",
+                }}
+              />
+            </div>
+          ) : null}
         </div>
-      </div>
+      ) : null}
 
       <div style={{ padding: 20, display: "grid", gap: 18 }}>
         <div
@@ -525,7 +561,7 @@ export const FunnelCartDrawer: React.FC<{ data: BrandFunnelData }> = ({
             <div style={{ display: "flex", justifyContent: "space-between" }}>
               <strong style={{ fontSize: 14 }}>{cart.itemName}</strong>
               <span style={{ fontFamily: "var(--ds-font-mono)", fontSize: 14 }}>
-                ${subtotal.toLocaleString()}
+                {currencySymbol}{subtotal.toLocaleString()}
               </span>
             </div>
             <span style={{ fontSize: 12, color: "var(--ds-text-muted)" }}>
@@ -534,6 +570,15 @@ export const FunnelCartDrawer: React.FC<{ data: BrandFunnelData }> = ({
             <QuantityStepper value={qty} onChange={setQty} />
           </div>
         </div>
+
+        {cart.includedItems?.length ? (
+          <div style={{ padding: "14px 16px", background: "var(--ds-bg-subtle)", borderRadius: "var(--ds-radius-card)" }}>
+            <strong style={{ fontSize: 13 }}>{cart.includedTitle ?? "随主商品附带"}</strong>
+            <ul style={{ margin: "10px 0 0", paddingLeft: 18, color: "var(--ds-text-muted)", fontSize: 12, lineHeight: 1.7 }}>
+              {cart.includedItems.map((item) => <li key={item}>{item}</li>)}
+            </ul>
+          </div>
+        ) : null}
 
         <div style={{ display: "flex", gap: 10, alignItems: "flex-end" }}>
           <Input
@@ -551,7 +596,7 @@ export const FunnelCartDrawer: React.FC<{ data: BrandFunnelData }> = ({
           <div style={{ display: "flex", justifyContent: "space-between", fontSize: 15 }}>
             <span>商品小计</span>
             <strong style={{ fontFamily: "var(--ds-font-mono)" }}>
-              ${subtotal.toLocaleString()}
+              {currencySymbol}{subtotal.toLocaleString()}
             </strong>
           </div>
           <Button variant="solid" size="lg" fullWidth>
@@ -616,7 +661,7 @@ export const FunnelCheckoutForm: React.FC<{ data: BrandFunnelData }> = ({
         placeholder="10013"
         value={zip}
         onChange={(e) => setZip(e.target.value)}
-        helperText="用于预估大件家具白手套配送或盒装快递时效。"
+        helperText={data.checkout?.postalHelperText ?? "用于预估大件家具白手套配送或盒装快递时效。"}
         errorMessage={
           submitted && !zip.trim()
             ? "请填写邮编以计算配送时间窗口。"
@@ -685,7 +730,7 @@ export const FunnelAccountPortal: React.FC<{ data: BrandFunnelData }> = ({
           追踪物流
         </Button>
         <Button variant="ghost" size="sm">
-          申领小样
+          {data.account.secondaryActionLabel ?? "申领小样"}
         </Button>
       </div>
     </section>

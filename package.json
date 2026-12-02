@@ -19,6 +19,10 @@
     "./themes/maiden-home/tokens.json": "./themes/maiden-home/tokens.json",
     "./themes/albany-park/tokens.css": "./themes/albany-park/tokens.css",
     "./themes/albany-park/tokens.json": "./themes/albany-park/tokens.json",
+    "./themes/cowboy/tokens.css": "./themes/cowboy/tokens.css",
+    "./themes/cowboy/tokens.json": "./themes/cowboy/tokens.json",
+    "./themes/tenways/tokens.css": "./themes/tenways/tokens.css",
+    "./themes/tenways/tokens.json": "./themes/tenways/tokens.json",
     "./themes/epig/tokens.css": "./themes/epig/tokens.css",
     "./themes/epig/tokens.json": "./themes/epig/tokens.json",
     "./skills/dtc-theme-audit": "./skills/dtc-theme-audit/SKILL.md"

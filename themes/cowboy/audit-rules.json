@@ -1,0 +1,5 @@
+{
+  "themeId": "cowboy", "brand": "Cowboy",
+  "rules": { "maxWebfonts": 1, "maxFontWeights": 3, "requireSingleH1": true, "requireH1LargerThanH2": false, "allowedButtonRadiiPx": [8, 9999], "maxDistinctButtonRadii": 2, "maxHeaderLinksVisible": 7, "forbidZeroSecondPopup": true, "forbidPromoRedInPrimaryCanvas": true, "forbidHardcodedNeonColors": true, "minButtonHeightPx": 40, "maxMobilePayloadKiB": 2500 },
+  "businessFit": { "idealFor": ["城市通勤与联网硬件", "精选 SKU 高客单耐用品", "需要试骑与交付信息接力的 DTC 站"], "cautionFor": [{ "profile": "大量 SKU 与复杂筛选", "warning": "精选车型导航需要扩展筛选信息架构，不能直接照搬紧凑车型线。" }] }
+}

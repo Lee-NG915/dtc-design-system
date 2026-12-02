@@ -1,0 +1,56 @@
+/* Cowboy — extracted 2026-12-03; core storefront + normal cart/checkout flow. */
+[data-brand="cowboy"] {
+  /* Tier 1: Primitives */
+  --ds-p-white: #ffffff;
+  --ds-p-canvas: #f5f5f5;
+  --ds-p-ink: #1d1d1d;
+  --ds-p-soft: #f8f8f5;
+  --ds-p-subtle: #ebeae7;
+  --ds-p-muted: #737373;
+  --ds-p-placeholder: #a3a3a3;
+  --ds-p-border: #dedede;
+
+  /* Tier 2: Semantic */
+  --ds-font-display: "SuisseIntl", "Helvetica Neue", Arial, sans-serif;
+  --ds-font-body: "SuisseIntl", "Helvetica Neue", Arial, sans-serif;
+  --ds-font-mono: "SF Mono", ui-monospace, Menlo, monospace;
+  --ds-bg-canvas: var(--ds-p-canvas);
+  --ds-bg-subtle: var(--ds-p-subtle);
+  --ds-bg-surface: var(--ds-p-white);
+  --ds-bg-inverse: var(--ds-p-ink);
+  --ds-bg-accent: var(--ds-p-ink);
+  --ds-bg-promo: var(--ds-p-ink);
+  --ds-text-primary: var(--ds-p-ink);
+  --ds-text-body: var(--ds-p-ink);
+  --ds-text-muted: var(--ds-p-muted);
+  --ds-text-inverse: var(--ds-p-white);
+  --ds-text-danger: var(--ds-p-ink);
+  --ds-border-subtle: #e5e5e5;
+  --ds-border-default: var(--ds-p-border);
+  --ds-border-strong: var(--ds-p-ink);
+  --ds-focus-ring: var(--ds-p-ink);
+
+  /* Tier 3: Components */
+  --ds-radius-none: 0px;
+  --ds-radius-button: 8px;
+  --ds-radius-input: 12px;
+  --ds-radius-card: 8px;
+  --ds-radius-badge: 9999px;
+  --ds-radius-swatch: 50%;
+  --ds-btn-font-weight: 400;
+  --ds-btn-letter-spacing: normal;
+  --ds-btn-outline-width: 1px;
+  --ds-btn-padding-md: 12px 24px;
+  --ds-btn-height-sm: 40px;
+  --ds-btn-height-md: 48px;
+  --ds-btn-height-lg: 50px;
+  --ds-input-border-top: 1px solid var(--ds-p-border);
+  --ds-input-border-right: 1px solid var(--ds-p-border);
+  --ds-input-border-left: 1px solid var(--ds-p-border);
+  --ds-input-border-bottom: 1px solid var(--ds-p-border);
+  --ds-input-padding: 12px;
+  --ds-input-height: 47px;
+  --ds-header-height: 80px;
+  --ds-announcement-height: 36px;
+  --ds-shadow-overlay: 0 14px 36px rgba(29, 29, 29, 0.14);
+}

@@ -41,6 +41,32 @@ const BRANDS: BrandCardItem[] = [
     swatches: ["#FFFFFF", "#F4F3EE", "#E2D8C7", "#A65A3A", "#A1371D", "#786554", "#2A2A2A"],
     storyHref: "?path=/story/albany-park-foundations--design-system-specimen",
   },
+  {
+    name: "Cowboy",
+    tagline: "联网极简城市电助力 · 选车试骑与交付信息跨页接力",
+    platform: "Shopify Hydrogen / Oxygen",
+    priceTier: "€3,299 – €3,999（本次样本）",
+    fontDisplay: '"SuisseIntl", "Helvetica Neue", Arial, sans-serif',
+    fontLabel: "SuisseIntl · 字重 400 / 500 / 600",
+    canvasBg: "#F5F5F5",
+    inkColor: "#1D1D1D",
+    radiusLabel: "8px / 胶囊 / Checkout 12px",
+    swatches: ["#F5F5F5", "#FFFFFF", "#EBEAE7", "#737373", "#1D1D1D"],
+    storyHref: "?path=/story/cowboy-foundations--design-system-specimen",
+  },
+  {
+    name: "TENWAYS",
+    tagline: "城市参数与多渠道服务 · 主商品优先的赠品分组抽象",
+    platform: "Shopify Theme",
+    priceTier: "$1,599 – $1,899（US 促销样本）",
+    fontDisplay: '"Plus Jakarta Sans", "Helvetica Neue", Arial, sans-serif',
+    fontLabel: "Plus Jakarta Sans · 字重 400–800",
+    canvasBg: "#FFFFFF",
+    inkColor: "#15182A",
+    radiusLabel: "24px CTA / Checkout 12px",
+    swatches: ["#FFFFFF", "#F4F8FC", "#3377FF", "#15182A", "#000000"],
+    storyHref: "?path=/story/tenways-foundations--design-system-specimen",
+  },
 ];
 
 const FUNNEL_PILLARS = [
@@ -54,7 +80,10 @@ const FUNNEL_PILLARS = [
 
 export const ShowcaseHome: React.FC = () => (
   <div
+    className="ds-showcase-home"
     style={{
+      width: "100%",
+      minWidth: 0,
       maxWidth: 1080,
       margin: "0 auto",
       padding: "20px 8px 40px",
@@ -63,8 +92,18 @@ export const ShowcaseHome: React.FC = () => (
         '"PingFang SC", -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif',
     }}
   >
+  <style>{`
+    .ds-showcase-home, .ds-showcase-home * { min-width: 0; }
+    @media (max-width: 720px) {
+      .ds-showcase-home .ds-showcase-hero { padding: 28px 24px !important; }
+      .ds-showcase-home .ds-showcase-brand-grid { grid-template-columns: minmax(0, 1fr) !important; }
+      .ds-showcase-home .ds-showcase-section-heading { flex-wrap: wrap; gap: 8px; }
+      .ds-showcase-home .ds-showcase-card { overflow-wrap: anywhere; }
+    }
+  `}</style>
     {/* Hero Banner */}
     <section
+      className="ds-showcase-hero"
       style={{
         background: "#28301C",
         color: "#FAF7EF",
@@ -116,7 +155,7 @@ export const ShowcaseHome: React.FC = () => (
 
       <div style={{ display: "flex", gap: 24 }}>
         {[
-          { num: "02", label: "已收录品牌" },
+          { num: String(BRANDS.length).padStart(2, "0"), label: "已收录品牌" },
           { num: "06", label: "电商漏斗页" },
           { num: "06", label: "基础组件" },
         ].map((stat) => (
@@ -143,6 +182,7 @@ export const ShowcaseHome: React.FC = () => (
     {/* Showcase Brand Cards */}
     <section style={{ marginTop: 36 }}>
       <div
+        className="ds-showcase-section-heading"
         style={{
           display: "flex",
           justifyContent: "space-between",
@@ -159,6 +199,7 @@ export const ShowcaseHome: React.FC = () => (
       </div>
 
       <div
+        className="ds-showcase-brand-grid"
         style={{
           display: "grid",
           gridTemplateColumns: "repeat(auto-fit, minmax(420px, 1fr))",
@@ -168,6 +209,7 @@ export const ShowcaseHome: React.FC = () => (
         {BRANDS.map((b) => (
           <div
             key={b.name}
+            className="ds-showcase-card"
             style={{
               background: "#FFFFFF",
               borderRadius: 14,

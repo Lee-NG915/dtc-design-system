@@ -1,0 +1,5 @@
+{
+  "themeId": "tenways", "brand": "TENWAYS",
+  "rules": { "maxWebfonts": 2, "maxFontWeights": 4, "requireSingleH1": true, "requireH1LargerThanH2": true, "allowedButtonRadiiPx": [8, 24], "maxDistinctButtonRadii": 2, "maxHeaderLinksVisible": 7, "forbidZeroSecondPopup": true, "forbidPromoRedInPrimaryCanvas": false, "forbidHardcodedNeonColors": true, "minButtonHeightPx": 40, "maxMobilePayloadKiB": 2500 },
+  "businessFit": { "idealFor": ["参数导向电助力与消费电子", "促销明确的 DTC 站", "线上直销与线下服务伙伴并行的品牌"], "cautionFor": [{ "profile": "极简低促销奢侈品牌", "warning": "高饱和蓝色 CTA 与密集折扣标签需要降低权重，避免削弱稀缺感。" }] }
+}

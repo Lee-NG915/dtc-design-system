@@ -58,7 +58,10 @@ export const DesignSystemBoard: React.FC<DesignSystemBoardProps> = ({
 
   return (
     <div
+      className="ds-design-board"
       style={{
+        width: "100%",
+        minWidth: 0,
         maxWidth: 1080,
         margin: "0 auto",
         display: "grid",
@@ -68,6 +71,21 @@ export const DesignSystemBoard: React.FC<DesignSystemBoardProps> = ({
         color: "#1F1F1F",
       }}
     >
+      <style>{`
+        .ds-design-board, .ds-design-board * { min-width: 0; }
+        @media (max-width: 720px) {
+          .ds-design-board { gap: 18px !important; }
+          .ds-design-board > header,
+          .ds-design-board > section,
+          .ds-design-board .ds-board-geometry > section { padding: 20px !important; }
+          .ds-design-board .ds-board-colors { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 14px !important; }
+          .ds-design-board .ds-board-type-layout { grid-template-columns: minmax(0, 1fr) !important; }
+          .ds-design-board .ds-board-geometry { grid-template-columns: minmax(0, 1fr) !important; }
+          .ds-design-board .ds-board-radius-grid { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
+          .ds-design-board .ds-board-section-heading { flex-wrap: wrap; gap: 8px; }
+          .ds-design-board .ds-board-type-row { grid-template-columns: minmax(0, 1fr) !important; gap: 10px; }
+        }
+      `}</style>
       {/* Header Banner */}
       <header
         style={{
@@ -141,6 +159,7 @@ export const DesignSystemBoard: React.FC<DesignSystemBoardProps> = ({
         }}
       >
         <div
+          className="ds-board-section-heading"
           style={{
             display: "flex",
             justifyContent: "space-between",
@@ -163,6 +182,7 @@ export const DesignSystemBoard: React.FC<DesignSystemBoardProps> = ({
         </div>
 
         <div
+          className="ds-board-colors"
           style={{
             display: "grid",
             gridTemplateColumns: "repeat(4, minmax(0, 1fr))",
@@ -188,7 +208,7 @@ export const DesignSystemBoard: React.FC<DesignSystemBoardProps> = ({
                   padding: "0 2px",
                 }}
               >
-                <span style={{ fontSize: 13, fontWeight: 600, color: "#1F1F1F" }}>
+                <span style={{ fontSize: 13, fontWeight: 600, color: "#1F1F1F", overflowWrap: "anywhere" }}>
                   {c.name}
                 </span>
                 <span
@@ -217,6 +237,7 @@ export const DesignSystemBoard: React.FC<DesignSystemBoardProps> = ({
         }}
       >
         <div
+          className="ds-board-section-heading"
           style={{
             display: "flex",
             justifyContent: "space-between",
@@ -239,6 +260,7 @@ export const DesignSystemBoard: React.FC<DesignSystemBoardProps> = ({
         </div>
 
         <div
+          className="ds-board-type-layout"
           style={{
             display: "grid",
             gridTemplateColumns: "minmax(220px, 280px) 1fr",
@@ -297,6 +319,7 @@ export const DesignSystemBoard: React.FC<DesignSystemBoardProps> = ({
             {typeScale.map((row, idx) => (
               <div
                 key={row.label}
+                className="ds-board-type-row"
                 style={{
                   display: "grid",
                   gridTemplateColumns: "120px 1fr",
@@ -341,6 +364,7 @@ export const DesignSystemBoard: React.FC<DesignSystemBoardProps> = ({
 
       {/* 03 · Geometry (Radius) & Spacing Scale side by side */}
       <div
+        className="ds-board-geometry"
         style={{
           display: "grid",
           gridTemplateColumns: "repeat(auto-fit, minmax(360px, 1fr))",
@@ -361,6 +385,7 @@ export const DesignSystemBoard: React.FC<DesignSystemBoardProps> = ({
             03 · 圆角几何规范
           </h2>
           <div
+            className="ds-board-radius-grid"
             style={{
               display: "grid",
               gridTemplateColumns: `repeat(${radii.length}, 1fr)`,

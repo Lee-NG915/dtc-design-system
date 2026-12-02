@@ -4,6 +4,8 @@ import { create } from "storybook/internal/theming";
 import "../src/styles/base.css";
 import "../src/brands/maiden-home/brand.css";
 import "../src/brands/albany-park/brand.css";
+import "../src/brands/cowboy/brand.css";
+import "../src/brands/tenways/brand.css";
 
 const docsTheme = create({
   base: "light",
@@ -21,7 +23,9 @@ const docsTheme = create({
 const preview: Preview = {
   decorators: [
     (Story, context) => {
-      const brand = (context.parameters?.brand as string) || "maiden-home";
+      const storyBrand = (context.parameters?.brand as string) || "maiden-home";
+      const globalBrand = context.globals?.brand as string | undefined;
+      const brand = globalBrand && globalBrand !== "story" ? globalBrand : storyBrand;
       const isBoard = Boolean(context.parameters?.board);
       return (
         <div
@@ -89,10 +93,32 @@ const preview: Preview = {
             ],
             "电商漏斗页",
           ],
+          "Cowboy",
+          ["品牌档案", "基础规范", "基础组件", "电商漏斗页"],
+          "TENWAYS",
+          ["品牌档案", "基础规范", "基础组件", "电商漏斗页"],
         ],
       },
     },
   },
+  globalTypes: {
+    brand: {
+      name: "Brand",
+      description: "切换全局品牌 Tokens，或沿用当前 Story 默认品牌",
+      toolbar: {
+        icon: "paintbrush",
+        items: [
+          { value: "story", title: "Story default" },
+          { value: "maiden-home", title: "Maiden Home" },
+          { value: "albany-park", title: "Albany Park" },
+          { value: "cowboy", title: "Cowboy" },
+          { value: "tenways", title: "TENWAYS" },
+        ],
+        dynamicTitle: true,
+      },
+    },
+  },
+  initialGlobals: { brand: "story" },
 };
 
 export default preview;

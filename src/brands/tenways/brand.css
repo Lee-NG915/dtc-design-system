@@ -1,0 +1,57 @@
+/* TENWAYS US — extracted 2026-12-03; core storefront + normal cart/checkout flow. */
+[data-brand="tenways"] {
+  /* Tier 1: Primitives */
+  --ds-p-white: #ffffff;
+  --ds-p-black: #000000;
+  --ds-p-navy: #15182a;
+  --ds-p-blue: #3377ff;
+  --ds-p-link: #1878b9;
+  --ds-p-soft-blue: #f4f8fc;
+  --ds-p-subtle: #f8f8f8;
+  --ds-p-muted: #4d4d4d;
+  --ds-p-border: #dedede;
+
+  /* Tier 2: Semantic */
+  --ds-font-display: "Plus Jakarta Sans", "Helvetica Neue", Arial, sans-serif;
+  --ds-font-body: "Plus Jakarta Sans", "Helvetica Neue", Arial, sans-serif;
+  --ds-font-mono: "SF Mono", ui-monospace, Menlo, monospace;
+  --ds-bg-canvas: var(--ds-p-white);
+  --ds-bg-subtle: var(--ds-p-subtle);
+  --ds-bg-surface: var(--ds-p-soft-blue);
+  --ds-bg-inverse: var(--ds-p-navy);
+  --ds-bg-accent: var(--ds-p-blue);
+  --ds-bg-promo: var(--ds-p-navy);
+  --ds-text-primary: var(--ds-p-black);
+  --ds-text-body: var(--ds-p-black);
+  --ds-text-muted: var(--ds-p-muted);
+  --ds-text-inverse: var(--ds-p-white);
+  --ds-text-danger: var(--ds-p-link);
+  --ds-border-subtle: #e5e8ec;
+  --ds-border-default: var(--ds-p-border);
+  --ds-border-strong: var(--ds-p-navy);
+  --ds-focus-ring: var(--ds-p-blue);
+
+  /* Tier 3: Components */
+  --ds-radius-none: 0px;
+  --ds-radius-button: 24px;
+  --ds-radius-input: 12px;
+  --ds-radius-card: 8px;
+  --ds-radius-badge: 24px;
+  --ds-radius-swatch: 50%;
+  --ds-btn-font-weight: 500;
+  --ds-btn-letter-spacing: normal;
+  --ds-btn-outline-width: 1px;
+  --ds-btn-padding-md: 12px 24px;
+  --ds-btn-height-sm: 40px;
+  --ds-btn-height-md: 48px;
+  --ds-btn-height-lg: 50px;
+  --ds-input-border-top: 1px solid var(--ds-p-border);
+  --ds-input-border-right: 1px solid var(--ds-p-border);
+  --ds-input-border-left: 1px solid var(--ds-p-border);
+  --ds-input-border-bottom: 1px solid var(--ds-p-border);
+  --ds-input-padding: 12px;
+  --ds-input-height: 47px;
+  --ds-header-height: 72px;
+  --ds-announcement-height: 36px;
+  --ds-shadow-overlay: 0 14px 36px rgba(21, 24, 42, 0.16);
+}

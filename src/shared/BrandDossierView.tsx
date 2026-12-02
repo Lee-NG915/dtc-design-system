@@ -51,7 +51,10 @@ export const BrandDossierView: React.FC<BrandDossierViewProps> = ({
   coverage,
 }) => (
   <div
+    className="ds-brand-dossier"
     style={{
+      width: "100%",
+      minWidth: 0,
       maxWidth: 1020,
       margin: "0 auto",
       padding: "16px 8px 44px",
@@ -62,6 +65,17 @@ export const BrandDossierView: React.FC<BrandDossierViewProps> = ({
       gap: 24,
     }}
   >
+  <style>{`
+    .ds-brand-dossier, .ds-brand-dossier * { min-width: 0; }
+    @media (max-width: 720px) {
+      .ds-brand-dossier > header { padding: 24px !important; }
+      .ds-brand-dossier > section { padding: 20px !important; }
+      .ds-brand-dossier .ds-dossier-culture,
+      .ds-brand-dossier .ds-dossier-expressions,
+      .ds-brand-dossier .ds-dossier-highlights { grid-template-columns: minmax(0, 1fr) !important; }
+      .ds-brand-dossier .ds-dossier-price { text-align: left !important; }
+    }
+  `}</style>
     {/* 顶部品牌头图 */}
     <header
       style={{
@@ -96,7 +110,7 @@ export const BrandDossierView: React.FC<BrandDossierViewProps> = ({
           {positioning}
         </p>
       </div>
-      <div style={{ textAlign: "right" }}>
+      <div className="ds-dossier-price" style={{ textAlign: "right" }}>
         <div
           style={{
             fontFamily: '"SF Mono", ui-monospace, Menlo, monospace',
@@ -160,6 +174,7 @@ export const BrandDossierView: React.FC<BrandDossierViewProps> = ({
         </div>
 
         <div
+          className="ds-dossier-culture"
           style={{
             display: "grid",
             gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))",
@@ -240,6 +255,7 @@ export const BrandDossierView: React.FC<BrandDossierViewProps> = ({
         </div>
 
         <div
+          className="ds-dossier-expressions"
           style={{
             display: "grid",
             gridTemplateColumns: "repeat(auto-fit, minmax(420px, 1fr))",
@@ -305,6 +321,7 @@ export const BrandDossierView: React.FC<BrandDossierViewProps> = ({
 
     {/* 亮点与工程发现 */}
     <div
+      className="ds-dossier-highlights"
       style={{
         display: "grid",
         gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))",

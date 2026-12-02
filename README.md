@@ -16,6 +16,8 @@
 | `maiden-home` | `gallery-minimal` / `画廊极简风` | **Maiden Home**（\$2,800–\$8,850+） | 0px 锐角、暖象牙灰阶、单一字族与大留白；适合高客单慢决策与强材质叙事 |
 | `albany-park` | `warm-modular` / `暖调现代风` | **Albany Park · 治理洁净版**（\$1,500–\$5,400+） | 暖燕麦/暖沙色板、4px 轻圆角与 2px 色卡方片；适合温暖亲和与清晰促销转化 |
 | `epig` | `epig-editorial` / `米白深苔风` | **E-pig 原创基准**（移动端 89 分 / 451KB） | 米白 `#FAF7EF` 配深苔绿 `#495133 / #28301C`，物理分栏不压图，兼顾质感与转化 |
+| `cowboy` | `connected-minimal` / `联网极简风` | **Cowboy**（Cruiser €3,299 样本） | 单一 SuisseIntl、黑白灰与 8px/胶囊几何；适合精选 SKU、试骑与交付信息跨页接力 |
+| `tenways` | `urban-value` / `城市参数风` | **TENWAYS US**（CGO600 Pro $1,599 促销样本） | Plus Jakarta Sans、蓝黑层级与 24px CTA；适合参数对比、服务伙伴与主商品优先的赠品分组 |
 
 ---
 
@@ -71,7 +73,9 @@ dtc-design-system/
 │   ├── index.json                # 主题与品牌绑定注册表
 │   ├── maiden-home/              # tokens.css · tokens.json · audit-rules.json · guidelines.md
 │   ├── albany-park/              # tokens.css · tokens.json · audit-rules.json · guidelines.md
-│   └── epig/                     # tokens.css · tokens.json · audit-rules.json · guidelines.md
+│   ├── epig/                     # tokens.css · tokens.json · audit-rules.json · guidelines.md
+│   ├── cowboy/                   # 城市联网极简主题 + 交付接力规范
+│   └── tenways/                  # 城市参数主题 + 主商品优先赠品分组规范
 ├── skills/dtc-theme-audit/       # 随包分发的通用 Agent Skill + 0 依赖 audit-project.mjs
 ├── src/                          # Storybook 博物馆源码（overview / shared / components / brands）
 └── .storybook/                   # Storybook 与 Chromatic 配置（完全不受 themes/ 与 skills/ 影响）

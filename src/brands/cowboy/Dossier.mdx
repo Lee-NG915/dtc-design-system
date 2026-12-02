@@ -1,0 +1,45 @@
+import { Meta, Unstyled } from "@storybook/blocks";
+import { BrandDossierView } from "../../shared/BrandDossierView";
+
+<Meta title="Cowboy/品牌档案" parameters={{ brand: "cowboy" }} />
+
+<Unstyled>
+  <BrandDossierView
+    brandName="Cowboy"
+    url="cowboy.com"
+    platform="Shopify Hydrogen / Oxygen"
+    positioning="城市联网电助力自行车，以 AdaptivePower、App、GPS、安全功能和紧凑车型线降低选择与试骑门槛。"
+    priceTier="Cruiser €3,299 · Cross €3,999（本次比利时英语站样本）"
+    accentBg="#1D1D1D"
+    accentInk="#FFFFFF"
+    culture={{
+      archetype: "联网城市通勤 · 精选车型",
+      origin: "官网公开表达为 Design in Belgium、Assembled in France，核心叙事围绕城市骑行、联网功能与安全服务。",
+      ethos: "用少量车型、选车测验、免费试骑与持续服务减少高客单购买的不确定感。",
+      targetFeeling: "安静、简洁、可信赖，用户能快速理解车型差异并找到试骑与交付答案。",
+    }}
+    expressions={[
+      { principle: "单一字族与黑白灰层级", mechanism: "核心公开页面统一 SuisseIntl，主色为 #1D1D1D、#FFFFFF 与 #F5F5F5；8px 和胶囊圆角构成主要几何语言。", userFeeling: "产品影像和大字标题成为视觉中心，车型与行动按钮保持清晰识别。" },
+      { principle: "选车与试骑入口前置", mechanism: "首页与导航可见选车测验和 Book a test ride；试骑页先询问地址，再连接到合适服务。", userFeeling: "用户可以按自己的决策顺序进入，不必先读完所有技术卖点。" },
+      { principle: "交付月份作为订单信息接力", mechanism: "配置器显示 Delivery in February 2027，Cart 显示 Expected delivery，Checkout 显示 Target delivery。", userFeeling: "加购后不需要返回 PDP 重新确认交付时间，承诺在关键页面持续可见。" },
+    ]}
+    highlights={[
+      "本目录是基于公开页面 Computed CSS 的抽象设计系统，不是 Cowboy 原站副本。",
+      "Homepage、PLP、PDP、正常加购 Cart、Checkout 第一步与 Account 均已实测；另含配置器、选车测验、试骑和政策页。",
+      "PDP JSON-LD 包含 Product、Offer、OfferShippingDetails 与 MerchantReturnPolicy；前台到结账保留同一交付月份。",
+    ]}
+    caveats={[
+      "单次移动端 Lighthouse：Performance 47、LCP 5.4s、TBT 630ms、总传输 19,540KiB；不能据此推断真实转化率。",
+      "14 天退货仍有原包装、价值减损与 €79 替换纸箱条款；运费需输入地址后在结账计算。",
+      "试骑页移动截图的地图瓦片未全部加载；本档案不对地图覆盖率作判断。",
+    ]}
+    coverage={[
+      { page: "Homepage", route: "/", status: "verified", statusLabel: "已实测", findings: "单一 SuisseIntl、黑白影像、显性试骑 CTA、15 组 Hreflang。" },
+      { page: "PLP", route: "/collections/bikes", status: "verified", statusLabel: "已实测", findings: "紧凑车型线、选车测验入口、CollectionPage / ItemList。" },
+      { page: "PDP", route: "/products/e-bike-cowboy-cruiser", status: "verified", statusLabel: "已实测", findings: "Cruiser €3,299 起、200px 展示 H1、完整 Product / Offer / Delivery / Return Schema。" },
+      { page: "Cart", route: "/cart", status: "verified", statusLabel: "正常加购后实测", findings: "主商品第一行，保留 Expected delivery: February 2027；保险为附加项。" },
+      { page: "Checkout", route: "checkout.cowboy.com", status: "verified", statusLabel: "已到第一步", findings: "12px Shopify Checkout 表单，订单摘要继续显示 Target delivery；未填写地址。" },
+      { page: "Account", route: "account.cowboy.com", status: "verified", statusLabel: "已到达登录页", findings: "独立账户域与公开登录表单，未登录或提交个人信息。" },
+    ]}
+  />
+</Unstyled>

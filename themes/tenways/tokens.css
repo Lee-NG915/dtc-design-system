@@ -1,0 +1,53 @@
+/* TENWAYS urban-value theme · US public-page extraction 2026-12-03 */
+:root,
+[data-dtc-theme="tenways"],
+[data-dtc-theme="urban-value"] {
+  --dtc-bg-canvas: #ffffff;
+  --dtc-bg-subtle: #f8f8f8;
+  --dtc-bg-surface: #f4f8fc;
+  --dtc-bg-promo: #15182a;
+  --dtc-bg-inverse: #15182a;
+  --dtc-bg-accent: #3377ff;
+  --dtc-text-primary: #000000;
+  --dtc-text-body: #000000;
+  --dtc-text-muted: #4d4d4d;
+  --dtc-text-inverse: #ffffff;
+  --dtc-text-danger: #1878b9;
+  --dtc-border-subtle: #e5e8ec;
+  --dtc-border-default: #dedede;
+  --dtc-border-strong: #15182a;
+  --dtc-focus-ring: #3377ff;
+  --dtc-font-display: "Plus Jakarta Sans", "Helvetica Neue", Arial, sans-serif;
+  --dtc-font-body: "Plus Jakarta Sans", "Helvetica Neue", Arial, sans-serif;
+  --dtc-font-mono: "SF Mono", ui-monospace, Menlo, monospace;
+  --dtc-text-h1-size: 40px;
+  --dtc-text-h1-lh: 1.3;
+  --dtc-text-h2-size: 40px;
+  --dtc-text-h2-lh: 1.15;
+  --dtc-text-h2-ls: -0.02em;
+  --dtc-text-body-size: 16px;
+  --dtc-text-body-lh: 1.5;
+  --dtc-text-cta-size: 16px;
+  --dtc-text-cta-ls: normal;
+  --dtc-radius-button: 24px;
+  --dtc-radius-input: 12px;
+  --dtc-radius-card: 8px;
+  --dtc-radius-modal: 8px;
+  --dtc-radius-badge: 24px;
+  --dtc-radius-swatch: 50%;
+  --dtc-container-max: 1440px;
+  --dtc-section-gap: 64px;
+  --dtc-card-gap: 20px;
+  --dtc-header-height: 72px;
+  --dtc-announcement-height: 36px;
+  --dtc-btn-height-sm: 40px;
+  --dtc-btn-height-md: 48px;
+  --dtc-btn-height-lg: 50px;
+  --dtc-btn-weight: 500;
+  --dtc-input-height: 47px;
+  --dtc-accordion-row-height: 56px;
+  --dtc-input-border-top: 1px solid var(--dtc-border-default);
+  --dtc-input-border-right: 1px solid var(--dtc-border-default);
+  --dtc-input-border-left: 1px solid var(--dtc-border-default);
+  --dtc-input-border-bottom: 1px solid var(--dtc-border-default);
+}

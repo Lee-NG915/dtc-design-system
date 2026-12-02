@@ -36,6 +36,30 @@
       "decisionPace": "balanced",
       "summary": "米白 #FAF7EF 配深苔绿 #495133 / #28301C，物理分栏不压图、高对比清晰转化且极致轻量（451KB / 89 分）。",
       "path": "themes/epig"
+    },
+    {
+      "id": "cowboy",
+      "styleSlug": "connected-minimal",
+      "aliases": ["cowboy", "connected-minimal", "联网极简", "联网极简风"],
+      "brand": "Cowboy",
+      "displayName": "联网极简风（Cowboy）",
+      "sourceUrl": "https://cowboy.com/",
+      "priceTier": "€3,299 – €3,999（2026-12-03 样本）",
+      "decisionPace": "slow",
+      "summary": "单一 SuisseIntl、黑白灰与 8px/胶囊几何，以选车、免费试骑和跨页交付字段支持高客单耐用品决策。",
+      "path": "themes/cowboy"
+    },
+    {
+      "id": "tenways",
+      "styleSlug": "urban-value",
+      "aliases": ["tenways", "tenways-us", "urban-value", "城市参数", "城市参数风"],
+      "brand": "TENWAYS",
+      "displayName": "城市参数风（TENWAYS US）",
+      "sourceUrl": "https://us.tenways.com/",
+      "priceTier": "$1,599 – $1,899（2026-12-03 US 促销样本）",
+      "decisionPace": "balanced",
+      "summary": "Plus Jakarta Sans、蓝黑高对比与 24px CTA，以参数对比、服务伙伴和主商品优先的赠品分组组织购买路径。",
+      "path": "themes/tenways"
     }
   ]
 }

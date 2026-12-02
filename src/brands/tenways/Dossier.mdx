@@ -1,0 +1,46 @@
+import { Meta, Unstyled } from "@storybook/blocks";
+import { BrandDossierView } from "../../shared/BrandDossierView";
+
+<Meta title="TENWAYS/品牌档案" parameters={{ brand: "tenways" }} />
+
+<Unstyled>
+  <BrandDossierView
+    brandName="TENWAYS"
+    url="us.tenways.com"
+    platform="Shopify Theme"
+    positioning="多场景城市电助力自行车，以参数对比、促销、试用承诺和本地服务伙伴支持购买决策。"
+    priceTier="CGO600 Pro $1,599 · CGO800S $1,899 · WAYFARER $1,699（本次美国站促销快照）"
+    accentBg="#3377FF"
+    accentInk="#FFFFFF"
+    culture={{
+      archetype: "参数透明 · 多渠道服务",
+      origin: "官网围绕通勤、轻量、续航和多场景使用组织车型，并用对比页与服务伙伴连接线上和线下。",
+      ethos: "把价格、规格、发货、试用与质保集中呈现，同时用本地门店补充试骑和维修。",
+      targetFeeling: "信息充足、促销明确、可找到门店，但用户仍需主动阅读完整退货条件。",
+    }}
+    expressions={[
+      { principle: "Plus Jakarta Sans 与蓝色 CTA", mechanism: "核心页面以 Plus Jakarta Sans 为主，白色画布、#15182A 深色导航和 #3377FF 行动色构成主要层级。", userFeeling: "促销和加购按钮容易被识别，参数页维持较强的信息密度。" },
+      { principle: "车型对比与门店服务并置", mechanism: "PLP 连接 Compare E-Bikes 和 Stores near you；对比页列出身高、重量、速度、续航、电机与传动；服务伙伴逐店标注 Test Ride / Service Center。", userFeeling: "用户可以先缩小学号范围，再寻找附近试骑或服务门店。" },
+      { principle: "赠品需要主从层级", mechanism: "本次加购生成 6 个条目，手机 Cart 和 Checkout 摘要先列 5 件赠品，主自行车位于其后；抽象组件将赠品归入 Included 分组。", userFeeling: "原路径增加主商品确认成本，分组后仍可核对赠品与 $228 savings，同时先确认自行车。" },
+    ]}
+    highlights={[
+      "本目录是基于公开页面 Computed CSS 的抽象设计系统，不是 TENWAYS 原站副本。",
+      "Homepage、PLP、PDP、正常加购 Cart、Checkout 第一步与 Account 均已实测；另含对比、服务伙伴和三份政策页。",
+      "移动端 PDP 固定加购区同时露出 $1,599、3–5 个工作日发货、14 天试用和 2 年质保。",
+    ]}
+    caveats={[
+      "14-Day Trial 不等于零成本退货：政策包含原包装、回程运费及非质量问题电助力退货的 $200 补货费。",
+      "多个桌面页面在采集时出现订阅弹窗并遮挡正文；自动关闭补拍未稳定成功，原始遮挡图保留为证据。",
+      "单次移动端 Lighthouse：Performance 37、LCP 37.1s、649 个请求、Script Evaluation 约 7.93s；需复跑确认波动。",
+      "3–5 个工作日是发货表述；输入地址前不能确认配送方式和最终时效。",
+    ]}
+    coverage={[
+      { page: "Homepage", route: "/", status: "verified", statusLabel: "已实测", findings: "Plus Jakarta Sans、蓝黑促销层级；桌面弹窗遮挡已记录，DOM 快照存在空 H1。" },
+      { page: "PLP", route: "/collections/ebikes", status: "verified", statusLabel: "已实测", findings: "三款主力车型促销价、Compare E-Bikes、Stores near you；快照出现两个促销 H1。" },
+      { page: "PDP", route: "/products/cgo600-pro", status: "verified", statusLabel: "已实测", findings: "40px H1、Product / Offer、移动固定加购区与集中信任承诺。" },
+      { page: "Cart", route: "/cart", status: "verified", statusLabel: "正常加购后实测", findings: "1 辆自行车 + 5 件赠品共 6 项，赠品先于主商品；抽象版改为主商品优先和 Included 分组。" },
+      { page: "Checkout", route: "us.tenways.com/checkouts/", status: "verified", statusLabel: "已到第一步", findings: "12px Shopify Checkout 表单，显示 $228 total savings；未填写地址。" },
+      { page: "Account", route: "/account/login", status: "verified", statusLabel: "已实测路由", findings: "站内登录页与公开表单，未登录或提交个人信息。" },
+    ]}
+  />
+</Unstyled>
