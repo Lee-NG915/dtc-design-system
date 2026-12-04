@@ -63,6 +63,7 @@
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build",
     "typecheck": "tsc --noEmit",
+    "verify": "pnpm typecheck && pnpm build-storybook",
     "chromatic": "chromatic --exit-zero-on-changes",
     "chromatic:force": "chromatic --auto-accept-changes",
     "dtc:list": "node bin/dtc-ds.mjs list",

@@ -116,7 +116,20 @@ pnpm install
 pnpm storybook         # 启动本地交互式 Storybook (http://localhost:6006)
 pnpm typecheck         # TypeScript 严格校验
 pnpm build-storybook   # 生产构建校验
+pnpm verify            # 类型 + 正式构建的统一发布前检查
 
-# 推送并自动接受快照基线（appId: 6aaa5dc4ac6ac788331d9f01）
-CHROMATIC_PROJECT_TOKEN=<token> pnpm chromatic:force
+# 仅在审核通过后发布；未配置 Token 时保持 local_only，不标记已上线
+CHROMATIC_PROJECT_TOKEN=<token> pnpm chromatic
+
+# 仅在明确需要更新全部视觉基线时才使用 force；不是默认发布命令
+# CHROMATIC_PROJECT_TOKEN=<token> pnpm chromatic:force
 ```
+
+### 发布状态口径
+
+- `source_ready`：品牌源码与主题通过局部检查。
+- `integrated`：共享导航、主题索引、包导出和既有品牌回归通过。
+- `built`：`pnpm verify` 通过，正式构建可生成。
+- `published`：Chromatic 返回可访问的公开 URL，并完成线上烟雾测试。
+
+Git commit / push 不代表 Chromatic 已发布。内容初稿、图像未审核或行为未复核时，不得直接进入 `published`。
