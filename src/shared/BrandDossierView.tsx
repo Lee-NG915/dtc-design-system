@@ -34,6 +34,7 @@ export interface BrandDossierViewProps {
   highlights: string[];
   caveats: string[];
   coverage: FunnelCoverageRow[];
+  capturedAt?: string;
 }
 
 export const BrandDossierView: React.FC<BrandDossierViewProps> = ({
@@ -49,6 +50,7 @@ export const BrandDossierView: React.FC<BrandDossierViewProps> = ({
   highlights,
   caveats,
   coverage,
+  capturedAt,
 }) => (
   <div
     className="ds-brand-dossier"
@@ -378,7 +380,7 @@ export const BrandDossierView: React.FC<BrandDossierViewProps> = ({
         6 大电商漏斗页面采集覆盖率
       </h2>
       <p style={{ margin: 0, fontSize: 12.5, color: "#6B685E" }}>
-        基于 2026-11-30 本地 Chrome CDP 实测与公开可及路由边界记录。
+        基于 {capturedAt ? `${capturedAt} ` : ""}本地 Chrome CDP 实测与公开可及路由边界记录。
       </p>
       <FunnelCoverageTable rows={coverage} />
     </section>

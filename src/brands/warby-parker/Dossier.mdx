@@ -1,0 +1,45 @@
+import { Meta, Unstyled } from "@storybook/blocks";
+import { BrandDossierView } from "../../shared/BrandDossierView";
+import "./brand.css";
+
+<Meta title="Warby Parker/品牌档案" parameters={{ brand: "warby-parker" }} />
+
+<Unstyled>
+  <BrandDossierView
+    brandName="Warby Parker" url="warbyparker.com" platform="Next.js · official public --wp-* CSS"
+    positioning="美国市场的 DTC 光学眼镜样本；本次以官方索引确认 Percey 尺寸与起价，以公开静态 CSS 抽象设计系统。"
+    priceTier="Percey Striped Sassafras · from $95 · USD / US · official index 2026-12-04"
+    accentBg="#072369" accentInk="#FFFFFF"
+    culture={{
+      archetype: "直接配镜 · 数字化适配",
+      origin: "本次可核对的官方公开内容把镜框价格、宽度指南和 App 虚拟试戴放在同一选购语境。",
+      ethos: "用明确起价与数字化适配工具减少眼镜选购的不确定性；具体镜片与处方范围仍须回到当前配置器。",
+      targetFeeling: "先理解 Medium 尺寸与价格入口，再决定是否在 App 中继续试戴。",
+    }}
+    expressions={[
+      { principle: "公开的令牌化基础", mechanism: "官方静态 CSS 提供 Blueprint #1050D0、Ink #072369、Warby Blue #00A2E1、Ivory #FAF8F5 与完整间距/圆角变量。", userFeeling: "抽象组件可保持清晰蓝墨层次，同时不把维护页样式冒充当前 PDP。" },
+      { principle: "ABC Social 与 Ivory LL 分工", mechanism: "响应 Early Hints 与静态 CSS 共同指向两套品牌字族；VTO Overlay 静态规则为桌面 40/46px、移动 24/30px。", userFeeling: "品牌叙事与操作文本可分级，但当前商品 H1 仍待直采复核。" },
+      { principle: "适配由毫米数据延伸到 App", mechanism: "Percey 官方索引给 48–20–140、132mm、Medium；另一官方入口写 App 3D 试戴和 personalized fit recommendations。", userFeeling: "既有可核对的尺寸，也有进一步试戴路径；本研究未启动相机。" },
+    ]}
+    highlights={[
+      "官方索引确认所选成人 Percey Striped Sassafras 为 $95 起、Medium、48–20–140、132mm。",
+      "公开静态 CSS 保存了 193 个 --wp-* 变量，颜色、字族、间距、圆角与 grid 可复核。",
+      "所有六页都保留真实 Chrome 双端失败/维护证据；没有绕过 Cloudflare、登录或支付保护。",
+    ]}
+    caveats={[
+      "本地 Homepage、PLP、PDP、Cart、Checkout、Account 均未取得当前商品正文；索引摘录与直采严格分级。",
+      "所选 SKU 的实时库存、完整镜片包含项、处方 UI 与配送时效未验证；另一 $175 特别版只作品牌服务语境。",
+      "完整镜框保修未定位；只能引用官方 Percey 索引中六个月处方镜片刮花替换，不能扩写为整镜保修。",
+      "本目录是受限证据的交互抽象，不是当前 Warby Parker 页面 clone；Storybook 色卡为示意。",
+    ]}
+    capturedAt="2026-12-04"
+    coverage={[
+      { page: "Homepage", route: "/", status: "limited", statusLabel: "维护 / 空响应", findings: "正常窗口与无头 Chrome 均未取得首页正文；官方索引只作补充。" },
+      { page: "PLP", route: "/eyeglasses", status: "limited", statusLabel: "维护 / 403", findings: "双端截图与 Computed CSS 仅描述维护页，不能用于商品列表结论。" },
+      { page: "PDP", route: "/eyeglasses/percey/striped-sassafras", status: "limited", statusLabel: "索引确认 SKU", findings: "$95 起与尺寸可引用；实时库存、镜片流程和当前可访问性未验证。" },
+      { page: "Cart", route: "/cart", status: "limited", statusLabel: "未真实加购", findings: "只捕获维护页；Storybook Cart 是明确标识的抽象。" },
+      { page: "Checkout", route: "/checkout", status: "limited", statusLabel: "未到达", findings: "未提交处方、地址、账户或支付信息。" },
+      { page: "Account", route: "/account", status: "limited", statusLabel: "未到达", findings: "只捕获维护页；无真实账户或订单数据。" },
+    ]}
+  />
+</Unstyled>

@@ -1,0 +1,29 @@
+import { Meta, Unstyled } from "@storybook/blocks";
+import { BrandDossierView } from "../../shared/BrandDossierView";
+
+<Meta title="Fellow/品牌档案" parameters={{ brand: "fellow" }} />
+<Unstyled>
+  <BrandDossierView
+    brandName="Fellow" url="fellowproducts.com" platform="Shopify"
+    positioning="以设计导向的咖啡与茶饮器具覆盖手冲、意式、壶具和随行杯；本对照只使用当前 Opus 2，不沿用旧 Opus 参数。"
+    priceTier="Opus 2 Standard $199.95 · Wood + Metal $249.95；本次页面均显示缺货（2026-12-04 US）"
+    accentBg="#1E1E1F" accentInk="#FFFFFF"
+    culture={{ archetype: "设计导向的家庭咖啡工作流", origin: "公开导航把 Espresso、Coffee Makers、Grinders、Kettles 与 Bundle + Save 放在同一器具生态。", ethos: "用 Fellow Solar 展示字族、Sohne 购物控件和产品近景解释调节、接粉与清洁。", targetFeeling: "器物感与具体操作并存，让用户先理解每天怎么用，再看促销。" }}
+    expressions={[
+      { principle: "1000px 胶囊与移动固定通知", mechanism: "主 CTA 实测使用 1000px 圆角；390×844 缺货样本底部持续显示 Notify Me When Available。", userFeeling: "即使产品缺货，下一步仍明确，不出现一个看似可加购的按钮。" },
+      { principle: "购买区直接给变体与信任锚点", mechanism: "PDP 同屏露出 $199.95、8 个颜色状态、Unavailable、2+ Year Warranty、30-day Returns 与免邮摘要。", userFeeling: "价格、颜色和当前可售状态能在同一决策区核对。" },
+      { principle: "用比较表解释不同刀盘与用途", mechanism: "Compare Products 区分 Opus 2 48mm 锥刀与 Ode Gen 2 64mm 平刀，并明确 Ode 不支持 espresso。", userFeeling: "减少把品牌内高价型号误当成意式升级的风险。" },
+    ]}
+    highlights={["旧 Opus 官方 PDP 本次返回 404；当前 Opus 2 为 48mm 锥刀、无级侧拨页，不能把旧款 40mm / 41 档套过来。", "PDP JSON-LD 与可见正文已存底；移动端 Lighthouse 13.7.0 为 Performance 41 / Accessibility 90 / Best Practices 73 / SEO 92，带加载过慢警告。", "官方指南补充 100g 冲煮杯、30g 意式杯、54/58mm 兼容与自动停止；安全手册明确刀盘不可水洗。"]}
+    caveats={["价格、评分和库存是 2026-12-04 采样快照；Fellow 商品 JSON 端点返回 429，未重试或绕过。", "30-day Returns 是 PDP 摘要；主政策页两次为空，公开交付不把摘要扩写成完整退货承诺。", "本研究没有进行粒径、残粉、噪声或萃取实测；near-zero retention 仅作为品牌表述。", "Storybook 商品、购物车与账户均为抽象演示，不接真实库存、支付或登录。"]}
+    capturedAt="2026-12-04"
+    coverage={[
+      { page: "Homepage", route: "/", status: "verified", statusLabel: "双端已实测", findings: "Fellow Solar / Sohne；80px 顶栏；胶囊 CTA；器具生态与 Bundle + Save。" },
+      { page: "PLP", route: "/collections/grinders", status: "verified", statusLabel: "双端已实测", findings: "Shop Coffee Grinders 单 H1；Opus / Ode 按用途与价格陈列。" },
+      { page: "PDP", route: "/products/opus-2-conical-burr-grinder", status: "verified", statusLabel: "缺货样本已实测", findings: "$199.95；8 色均不可加购；桌面购买区与移动固定 Notify Me；官方 Lighthouse。" },
+      { page: "Cart", route: "/cart", status: "partial", statusLabel: "空车重定向", findings: "本次空车访问回到 Opus 2 PDP；不声称验证加购后的购物车。" },
+      { page: "Checkout", route: "/checkout", status: "partial", statusLabel: "空车回首页", findings: "未创建订单、未提交资料；只记录重定向。" },
+      { page: "Account", route: "/account/login", status: "verified", statusLabel: "登录入口", findings: "公开 Account 页面双端已采集；未登录或提交信息。" },
+    ]}
+  />
+</Unstyled>

@@ -1,0 +1,6 @@
+{
+  "theme": "ace-and-tate",
+  "thresholds": { "maxH1": 1, "minBodyFontSize": 16, "minTouchTarget": 44, "maxWebfontFamilies": 2 },
+  "required": ["Product JSON-LD with SKU/Offer/currency", "canonical", "hreflang market", "image alt", "lens/bridge/temple/frame dimensions", "lens inclusion and upgrade prices", "prescription submission node", "shipping/return conditions"],
+  "forbid": ["unqualified from-price as final price", "currency conversion without a live source", "face upload in evidence", "prescription or account data", "calling direct 404 a verified checkout", "revenue claims from one Lighthouse run"]
+}

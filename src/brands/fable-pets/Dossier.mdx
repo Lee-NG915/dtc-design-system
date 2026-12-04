@@ -1,0 +1,32 @@
+import { Meta, Unstyled } from "@storybook/blocks";
+import { BrandDossierView } from "../../shared/BrandDossierView";
+
+<Meta title="Fable Pets/品牌档案" parameters={{ brand: "fable-pets" }} />
+<Unstyled>
+  <BrandDossierView
+    brandName="Fable Pets"
+    url="fablepets.com"
+    platform="Shopify Theme · Okendo · Kiwi Sizing"
+    positioning="以解决真实宠物问题为叙事，覆盖出行、休息、进食和玩耍；本次只对照 Signature Leash 单品，不混入 Magic Link 或 Walk Set。"
+    priceTier="Blush / M：$49（2026-12-04 US 快照；优惠码未验证）"
+    accentBg="#030E28"
+    accentInk="#FFFFFF"
+    culture={{ archetype: "温和功能主义宠物家居", origin: "首页把宠物、家居和节日场景融合，Walk PLP 则用年龄、品种、体重、痛点和活动筛选产品。", ethos: "Gelica 衬线标题提供生活方式气质，Moderat 与浅蓝控件承担规格、筛选和购买动作。", targetFeeling: "设计感与功能说明并存，用户能从真实宠物条件进入选择。" }}
+    expressions={[
+      { principle: "Gelica 主张 + Moderat 规格", mechanism: "首页 H1 实测 60/60px；PDP H1 32/48px，正文与按钮使用 Moderat。PDP 描述存在 12/18px 实测小字，主题正文治理为 16px。", userFeeling: "视觉温和，但关键帮助文字需要更高的可读性。" },
+      { principle: "浅蓝 4px 购物控件", mechanism: "Add To Cart 实测 #B0C7FA + #030E28、40px 高、4px 圆角；主题把中按钮治理到 44px。", userFeeling: "与深色硬 CTA 相比更轻，但触控尺寸不能省略。" },
+      { principle: "用宠物条件和 FAQ 组织适配", mechanism: "PLP 以 Age / Breed / Weight / Activity 等筛选；PDP 直接给 M 码尺寸，并在 FAQ 给体重范围和扣具解释。", userFeeling: "选品更像回答宠物需求，而不是只挑颜色。" },
+    ]}
+    highlights={["Blush / M 前台与 Offer 均为 $49、USD、InStock；ProductGroup 覆盖 21 个变体，价格与库存需逐色逐码读取。", "PDP 单次移动端 Lighthouse：Performance 36、Accessibility 88、Best Practices 73、SEO 100；LCP 10.1s、TBT 1,100ms、CLS 0.002。报告含加载过慢警告。", "主题保留 Gelica / Moderat、Raindrop #B0C7FA 与 4px 控件；Size Guide 灰字 3.95:1、无名称 20×20 按钮、标题层级和触控目标问题进入审核规则。"]}
+    caveats={["本次 Lighthouse 报告明确警告页面加载过慢、结果可能不完整；单次实验不能外推真实体验或收益。", "PDP 同页出现 300lbs 与 350lbs 两种拉力营销文案；未做实测，不选择其中一个当作正确值，也不据此做安全承诺。", "可见 4.7 / 20 评价未在本次采集的 JSON-LD 检出 AggregateRating；这是快照结果，不声称所有版本都缺失。", "公开 Shipping Policy 与独立 Size Guide 页仅见标题/全局界面；具体配送与尺寸以 Support FAQ 和 PDP 为准。点击 Size Guide 后 1 秒样本未出现可见弹层。", "空车 /cart 与 /checkout 均回首页或抽屉状态；未加购、未测试 HOLIDAY2026 资格、未登录或支付。账户故事使用实测邮箱 + 密码，而非共享模板的验证码假设。", "Magic Link 的拉扯/啃咬警示属于另一商品，不能套到 Signature Leash；本次 Signature 采样未形成独立安全实测结论。"]}
+    capturedAt="2026-12-04"
+    coverage={[
+      { page: "Homepage", route: "/", status: "verified", statusLabel: "双端已实测", findings: "Gelica 60px H1；节日场景；Raindrop CTA；首页 Schema 含 30 天退货和 US 配送结构。" },
+      { page: "PLP", route: "/collections/walk", status: "verified", statusLabel: "双端已实测", findings: "未检出 H1；Age / Breed / Pain points / Weight / Activity / Lifestyle 筛选；套装与单品并存。" },
+      { page: "PDP", route: "/products/signature-leash?variant=31856405446774", status: "verified", statusLabel: "指定变体已复核", findings: "Blush / M；$49；InStock；21 Offer；尺寸 FAQ、300/350 文案冲突与 Lighthouse。" },
+      { page: "Cart", route: "/cart", status: "partial", statusLabel: "空车/首页抽屉", findings: "未创建真实购物车；公开空车状态或首页抽屉，不代表完整购买链路。" },
+      { page: "Checkout", route: "/checkout", status: "partial", statusLabel: "空车重定向", findings: "双端空车直访回首页，未观察到真实结账表单。" },
+      { page: "Account", route: "/account/login", status: "verified", statusLabel: "登录入口", findings: "主站邮箱 + 密码；DOM 含 Login 与 Reset password 两个 H1；未提交凭据。" },
+    ]}
+  />
+</Unstyled>

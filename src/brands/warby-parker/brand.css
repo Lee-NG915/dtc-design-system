@@ -1,0 +1,62 @@
+/* Warby Parker — official public static --wp-* token abstraction; live PDP blocked 2026-12-04. */
+[data-brand="warby-parker"] {
+  /* Primitive: first-party public static CSS variables, not live PDP computed CSS. */
+  --ds-p-white: #ffffff;
+  --ds-p-ivory: #faf8f5;
+  --ds-p-chalk: #f6f7f5;
+  --ds-p-cosmos: #121212;
+  --ds-p-ink: #072369;
+  --ds-p-jet-ink: #041540;
+  --ds-p-blueprint: #1050d0;
+  --ds-p-warby-blue: #00a2e1;
+  --ds-p-muted: #3a434c;
+  --ds-p-border: #72777c;
+  --ds-font-display: "IvoryLL", Georgia, "Times New Roman", serif;
+  --ds-font-body: "ABCSocial", "Helvetica Neue", Arial, sans-serif;
+  --ds-font-mono: "SFMono-Regular", Consolas, monospace;
+  /* Semantic */
+  --ds-bg-canvas: var(--ds-p-white);
+  --ds-bg-subtle: var(--ds-p-ivory);
+  --ds-bg-surface: var(--ds-p-white);
+  --ds-bg-inverse: var(--ds-p-jet-ink);
+  --ds-bg-accent: var(--ds-p-blueprint);
+  --ds-bg-promo: var(--ds-p-warby-blue);
+  --ds-text-promo: var(--ds-p-jet-ink);
+  --ds-text-primary: var(--ds-p-jet-ink);
+  --ds-text-body: var(--ds-p-cosmos);
+  --ds-text-muted: var(--ds-p-muted);
+  --ds-text-inverse: var(--ds-p-white);
+  --ds-text-danger: #bf0025;
+  --ds-border-subtle: #e1e5e6;
+  --ds-border-default: var(--ds-p-border);
+  --ds-border-strong: var(--ds-p-ink);
+  --ds-focus-ring: var(--ds-p-blueprint);
+  /* Component */
+  --ds-radius-none: 0px;
+  --ds-radius-button: 100px;
+  --ds-radius-input: 4px;
+  --ds-radius-card: 12px;
+  --ds-radius-badge: 100px;
+  --ds-radius-swatch: 50%;
+  --ds-btn-font-weight: 500;
+  --ds-btn-letter-spacing: normal;
+  --ds-btn-outline-width: 1px;
+  --ds-btn-padding-md: 12px 24px;
+  --ds-btn-height-sm: 40px;
+  --ds-btn-height-md: 48px;
+  --ds-btn-height-lg: 52px;
+  --ds-input-border-top: 1px solid var(--ds-border-default);
+  --ds-input-border-right: 1px solid var(--ds-border-default);
+  --ds-input-border-left: 1px solid var(--ds-border-default);
+  --ds-input-border-bottom: 1px solid var(--ds-border-default);
+  --ds-input-padding: 12px 16px;
+  --ds-input-height: 48px;
+  --ds-header-height: 64px;
+  --ds-announcement-height: 44px;
+  --ds-shadow-overlay: 0 6px 24px rgba(18, 18, 18, 0.24);
+}
+
+/* Static first-party button CSS exposes a Blueprint solid variant; scope it to this brand's solid buttons. */
+[data-brand="warby-parker"] .ds-btn--solid {
+  --ds-bg-inverse: var(--ds-p-blueprint);
+}

@@ -1,0 +1,6 @@
+{
+  "theme": "warby-parker",
+  "thresholds": { "maxH1": 1, "minBodyFontSize": 16, "minTouchTarget": 44, "maxWebfontFamilies": 2 },
+  "required": ["evidenceClass on every price/product claim", "US / USD / sampled date", "lens/bridge/temple/frame dimensions", "width guide", "app-based VTO wording", "returns and scratched-lens scope"],
+  "forbid": ["maintenance-page tokens presented as live PDP computed CSS", "special-edition $175 used as selected SKU price", "unverified stock or delivery time", "six-month scratched-lens statement rewritten as full frame warranty", "face upload", "prescription/account/session data"]
+}

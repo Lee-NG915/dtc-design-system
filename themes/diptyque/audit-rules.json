@@ -1,0 +1,25 @@
+{
+  "theme": "diptyque",
+  "thresholds": {
+    "maxH1": 1,
+    "minBodyFontSize": 16,
+    "minTouchTarget": 44,
+    "maxWebfontFamilies": 2,
+    "minTextContrast": 4.5
+  },
+  "required": [
+    "canonical + Product/Offer JSON-LD when SKU is shown",
+    "concentration + capacity + currency + sampled price",
+    "SKU/price/capacity consistency across PDP and cart",
+    "accessible name contains visible country/currency/language",
+    "corresponding sample + unopened/original-packaging return terms",
+    "descriptive link text and 44px carousel hit areas"
+  ],
+  "forbid": [
+    "uncited price or mixed EDP/EDT comparison",
+    "physical scent or longevity claims without testing",
+    "treating InStock schema as warehouse audit",
+    "unqualified free returns or conversion claims",
+    "bypassing help-center verification or exposing session data"
+  ]
+}

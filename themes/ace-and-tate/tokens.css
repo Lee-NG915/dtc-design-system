@@ -1,0 +1,14 @@
+/* Ace & Tate · kinetic-optical-retail · rendered-page abstraction · 2026-12-04 */
+:root, [data-dtc-theme="ace-and-tate"], [data-dtc-theme="kinetic-optical-retail"] {
+  --dtc-bg-canvas: #fff; --dtc-bg-subtle: #f6f6f4; --dtc-bg-surface: #fff;
+  --dtc-bg-promo: #000; --dtc-bg-inverse: #000; --dtc-bg-accent: #2f26dd;
+  --dtc-text-primary: #000; --dtc-text-body: #000; --dtc-text-muted: #525252; --dtc-text-inverse: #fff;
+  --dtc-text-danger: #a40032; --dtc-border-subtle: #e6e6e6; --dtc-border-default: #bbb; --dtc-border-strong: #000; --dtc-focus-ring: #2f26dd;
+  --dtc-font-display: "Helvetica Neue", Helvetica, Arial, sans-serif; --dtc-font-body: "Helvetica Neue", Helvetica, Arial, sans-serif; --dtc-font-mono: "SFMono-Regular", Consolas, monospace;
+  --dtc-text-h1-size: 43px; --dtc-text-h1-lh: 53px; --dtc-text-h2-size: 32px; --dtc-text-h2-lh: 44px; --dtc-text-h2-ls: -0.48px;
+  --dtc-text-body-size: 16px; --dtc-text-body-lh: 28px; --dtc-text-cta-size: 18px; --dtc-text-cta-ls: normal;
+  --dtc-radius-button: 9999px; --dtc-radius-input: 9999px; --dtc-radius-card: 2px; --dtc-radius-modal: 2px; --dtc-radius-badge: 9999px; --dtc-radius-swatch: 50%;
+  --dtc-container-max: 1440px; --dtc-section-gap: 80px; --dtc-card-gap: 24px; --dtc-header-height: 78px; --dtc-announcement-height: 36px;
+  --dtc-btn-height-sm: 40px; --dtc-btn-height-md: 46px; --dtc-btn-height-lg: 48px; --dtc-btn-weight: 400; --dtc-input-height: 48px; --dtc-accordion-row-height: 56px;
+  --dtc-input-border-top: 1px solid var(--dtc-border-default); --dtc-input-border-right: 1px solid var(--dtc-border-default); --dtc-input-border-left: 1px solid var(--dtc-border-default); --dtc-input-border-bottom: 1px solid var(--dtc-border-default);
+}

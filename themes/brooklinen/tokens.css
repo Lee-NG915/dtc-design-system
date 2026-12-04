@@ -1,0 +1,14 @@
+/* Brooklinen crisp-bedding · governed public-page abstraction · 2026-12-04 */
+:root, [data-dtc-theme="brooklinen"], [data-dtc-theme="crisp-bedding"] {
+  --dtc-bg-canvas: #FDFAF8; --dtc-bg-subtle: #F9F3ED; --dtc-bg-surface: #FFFFFF;
+  --dtc-bg-promo: #283455; --dtc-bg-inverse: #283455; --dtc-bg-accent: #283455;
+  --dtc-text-primary: #283455; --dtc-text-body: #0F1528; --dtc-text-muted: #6E6E6E; --dtc-text-inverse: #FFFFFF;
+  --dtc-border-subtle: #ECE8E3; --dtc-border-default: #DDDDDD; --dtc-border-strong: #283455; --dtc-focus-ring: #283455;
+  --dtc-font-display: Georgia, 'Times New Roman', serif; --dtc-font-body: 'Helvetica Neue', Arial, sans-serif; --dtc-font-mono: 'SFMono-Regular', Consolas, monospace;
+  --dtc-text-h1-size: 45px; --dtc-text-h1-lh: 51.75px; --dtc-text-h2-size: 24px; --dtc-text-h2-lh: normal;
+  --dtc-text-body-size: 16px; --dtc-text-body-lh: 1.5; --dtc-text-cta-size: 16px; --dtc-text-cta-ls: normal;
+  --dtc-radius-button: 20px; --dtc-radius-input: 20px; --dtc-radius-card: 4px; --dtc-radius-modal: 4px; --dtc-radius-badge: 16px; --dtc-radius-swatch: 2px;
+  --dtc-container-max: 1440px; --dtc-section-gap: 64px; --dtc-card-gap: 20px; --dtc-header-height: 64px; --dtc-announcement-height: 32px;
+  --dtc-btn-height-sm: 40px; --dtc-btn-height-md: 56px; --dtc-btn-height-lg: 56px; --dtc-btn-weight: 400; --dtc-input-height: 56px; --dtc-accordion-row-height: 56px;
+  --dtc-input-border-top: 1px solid var(--dtc-border-strong); --dtc-input-border-right: 1px solid var(--dtc-border-strong); --dtc-input-border-left: 1px solid var(--dtc-border-strong); --dtc-input-border-bottom: 1px solid var(--dtc-border-strong);
+}

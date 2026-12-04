@@ -1,0 +1,25 @@
+{
+  "theme": "byredo",
+  "thresholds": {
+    "maxH1": 1,
+    "minBodyFontSize": 16,
+    "minTouchTarget": 44,
+    "maxWebfontFamilies": 2,
+    "minTextContrast": 4.5
+  },
+  "required": [
+    "canonical and meta description",
+    "concentration + capacity + currency + sampled price",
+    "image alt and visible focus",
+    "accessible name contains visible label",
+    "sample terms + unused/original-packaging/sealed exceptions",
+    "no focusable descendant inside aria-hidden region"
+  ],
+  "forbid": [
+    "uncited price or mixed EDP/Absolu comparison",
+    "physical scent or longevity claims without testing",
+    "unqualified free returns or conversion claims",
+    "session URL or personal data in public evidence",
+    "blank or low-DPR screenshot used as proof"
+  ]
+}

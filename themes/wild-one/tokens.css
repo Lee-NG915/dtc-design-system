@@ -1,0 +1,14 @@
+/* Wild One playful-utility · governed public-page abstraction · 2026-12-04 */
+:root, [data-dtc-theme="wild-one"], [data-dtc-theme="playful-pet-utility"] {
+  --dtc-bg-canvas: #fff; --dtc-bg-subtle: #e7e5ff; --dtc-bg-surface: #fff;
+  --dtc-bg-promo: #d1ca7c; --dtc-bg-inverse: #000; --dtc-bg-accent: #000;
+  --dtc-text-primary: #000; --dtc-text-body: #000; --dtc-text-muted: #515357; --dtc-text-inverse: #fff;
+  --dtc-text-danger: #a93600; --dtc-border-subtle: #eee; --dtc-border-default: #d8d8d8; --dtc-border-strong: #000; --dtc-focus-ring: #000;
+  --dtc-font-display: "Roboto Serif", Georgia, serif; --dtc-font-body: "Modern Era", "Helvetica Neue", Arial, sans-serif; --dtc-font-mono: "SFMono-Regular", Consolas, monospace;
+  --dtc-text-h1-size: clamp(32px, 4vw, 40px); --dtc-text-h1-lh: 1.2; --dtc-text-h2-size: 32px; --dtc-text-h2-lh: 1.25; --dtc-text-h2-ls: normal;
+  --dtc-text-body-size: 16px; --dtc-text-body-lh: 1.8; --dtc-text-cta-size: 16px; --dtc-text-cta-ls: normal;
+  --dtc-radius-button: 30px; --dtc-radius-input: 30px; --dtc-radius-card: 0; --dtc-radius-modal: 0; --dtc-radius-badge: 30px; --dtc-radius-swatch: 50%;
+  --dtc-container-max: 1440px; --dtc-section-gap: 64px; --dtc-card-gap: 20px; --dtc-header-height: 75px; --dtc-announcement-height: 30px;
+  --dtc-btn-height-sm: 44px; --dtc-btn-height-md: 50px; --dtc-btn-height-lg: 56px; --dtc-btn-weight: 500; --dtc-input-height: 48px; --dtc-accordion-row-height: 56px;
+  --dtc-input-border-top: 1px solid var(--dtc-border-default); --dtc-input-border-right: 1px solid var(--dtc-border-default); --dtc-input-border-left: 1px solid var(--dtc-border-default); --dtc-input-border-bottom: 1px solid var(--dtc-border-default);
+}

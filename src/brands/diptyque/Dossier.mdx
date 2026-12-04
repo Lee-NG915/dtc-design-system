@@ -1,0 +1,42 @@
+import { Meta, Unstyled } from "@storybook/blocks";
+import { BrandDossierView } from "../../shared/BrandDossierView";
+
+<Meta title="Diptyque/品牌档案" parameters={{ brand: "diptyque" }} />
+<Unstyled>
+  <BrandDossierView
+    brandName="Diptyque"
+    url="us.diptyqueparis.com/en-us"
+    platform="Shopify storefront · public DOM evidence"
+    positioning="以编辑式摄影、插画、香调与 Full transparency 组织香水、蜡烛和身体护理；本次只对照 Eau Rose EDP 75ml。"
+    priceTier="Eau Rose EDP 75ml · US$260（2026-12-04 US）"
+    accentBg="#24354F"
+    accentInk="#FFFFFF"
+    culture={{ archetype: "编辑式香氛与透明信息", origin: "当前美国站将产品瓶图、香调、版本、试用服务、使用方式和透明度内容串成长决策页。", ethos: "Apercu Pro 负责信息效率，Saint Germain 负责展示与购物动作，黑白之外只保留少量深色公告层。", targetFeeling: "在理解产品叙事的同时，能核对 SKU、容量、试用样品和未开封退货边界。" }}
+    expressions={[
+      { principle: "双字族分工", mechanism: "正文实测 Apercu Pro 16px；展示标题为 Saint Germain 32/38px；主 CTA 使用 Saint Germain 16/18px、48px 高、0px 圆角。", userFeeling: "编辑感与操作信息分层，不把全站都排成展示衬线。" },
+      { principle: "SKU 与试用服务可追踪", mechanism: "Product JSON-LD 包含 ROSEP75C、GTIN、75ml、USD 260 与采样时 InStock；政策写明对应 trial sample。", userFeeling: "商品、价格、规格和先试服务能够相互核对。" },
+      { principle: "丰富内容需要语义治理", mechanism: "报告发现 3.94:1 面包屑、10×1px 轮播目标、名称不匹配和 Learn more 非描述性链接。", userFeeling: "长页信息越多，越需要清晰名称、足够对比和可点击区域。" },
+    ]}
+    highlights={[
+      "当前 PDP HTTP 200，EDP 75ml US$260；集合页另列 EDT 100ml US$195，未与主对照混合。",
+      "移动 Accessibility 97、Performance 56、LCP 4.6s、TBT 470ms；桌面 Accessibility 93、Performance 81。",
+      "桌面报告实测面包屑 #808080 对 #FFFFFF 为 3.94:1；主题 muted 收敛为 #4D4D4D，触控目标按 44–48px 治理。",
+      "PDP Product JSON-LD 与可见价格、SKU 和容量一致；SEO 92 的可定位问题之一是 Learn more 链接描述不足。",
+    ]}
+    caveats={[
+      "InStock 是采样时结构化数据，不是仓库实时盘点；价格、版本与活动需要在发布前重验。",
+      "没有闻香、下单、登录、填写地址或支付；Cart、Checkout、Account Story 都是抽象适配。",
+      "线上 30 天退款针对未开封、原状态和原包装商品；对应 trial sample 不等于正装开封可退。",
+      "帮助中心 Delivery / Returns 本次 403，未绕过；Lighthouse 两次均保留 IndexedDB 警告，不作收入外推。",
+    ]}
+    capturedAt="2026-12-04"
+    coverage={[
+      { page: "Homepage", route: "/en-us", status: "verified", statusLabel: "双端已实测", findings: "美国子域最终 URL、公告层、导航与香氛内容；正式双端高清帧。" },
+      { page: "PLP", route: "/en-us/collections/eau-rose", status: "verified", statusLabel: "集合页已实测", findings: "EDP 75ml US$260、EDT 100ml US$195 与节日版分列。" },
+      { page: "PDP", route: "/en-us/products/eau-de-parfum-eau-rose-rosep75c", status: "verified", statusLabel: "双端 + Schema + LH", findings: "SKU、GTIN、USD 260、InStock、试用与透明度内容，以及双端 Lighthouse。" },
+      { page: "Cart", route: "Storybook abstraction", status: "limited", statusLabel: "未真实加购", findings: "共享购物车仅适配 Tokens，明确非真实订单。" },
+      { page: "Checkout", route: "Storybook abstraction", status: "limited", statusLabel: "未进入支付", findings: "只演示输入状态，不连接真实库存、运费或支付。" },
+      { page: "Account", route: "Storybook abstraction", status: "limited", statusLabel: "未登录", findings: "只保留账户组件抽象，不含个人身份、会话或订单。" },
+    ]}
+  />
+</Unstyled>

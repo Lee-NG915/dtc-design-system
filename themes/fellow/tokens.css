@@ -1,0 +1,12 @@
+@import url("../../src/brands/fellow/brand.css");
+
+/* Portable aliases for token tooling; the Storybook source of truth is brand.css. */
+:root {
+  --fellow-color-canvas: #ffffff;
+  --fellow-color-ink: #1e1e1f;
+  --fellow-color-subtle: #f5f5f5;
+  --fellow-color-accent: #8a110d;
+  --fellow-radius-pill: 1000px;
+  --fellow-font-display: "Fellow Solar", Georgia, serif;
+  --fellow-font-body: "Sohne", "Helvetica Neue", Arial, sans-serif;
+}

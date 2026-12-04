@@ -1,0 +1,14 @@
+/* Fable Pets considered-pet-function · governed public-page abstraction · 2026-12-04 */
+:root, [data-dtc-theme="fable-pets"], [data-dtc-theme="considered-pet-function"] {
+  --dtc-bg-canvas: #fefdfd; --dtc-bg-subtle: #f7f7f7; --dtc-bg-surface: #fff;
+  --dtc-bg-promo: #b0c7fa; --dtc-bg-inverse: #b0c7fa; --dtc-bg-accent: #b0c7fa;
+  --dtc-text-primary: #030e28; --dtc-text-body: #030e28; --dtc-text-muted: #515357; --dtc-text-inverse: #030e28;
+  --dtc-text-danger: #a52222; --dtc-border-subtle: #f7f7f8; --dtc-border-default: #d3d4dd; --dtc-border-strong: #030e28; --dtc-focus-ring: #2563ed;
+  --dtc-font-display: "Gelica", Georgia, serif; --dtc-font-body: "Moderat", "Helvetica Neue", Arial, sans-serif; --dtc-font-mono: "SFMono-Regular", Consolas, monospace;
+  --dtc-text-h1-size: clamp(32px, 4.5vw, 60px); --dtc-text-h1-lh: 1; --dtc-text-h2-size: 24px; --dtc-text-h2-lh: 1.2; --dtc-text-h2-ls: .01em;
+  --dtc-text-body-size: 16px; --dtc-text-body-lh: 1.5; --dtc-text-cta-size: 16px; --dtc-text-cta-ls: .01em;
+  --dtc-radius-button: 4px; --dtc-radius-input: 0; --dtc-radius-card: 4px; --dtc-radius-modal: 4px; --dtc-radius-badge: 4px; --dtc-radius-swatch: 50%;
+  --dtc-container-max: 1440px; --dtc-section-gap: 64px; --dtc-card-gap: 20px; --dtc-header-height: 72px; --dtc-announcement-height: 38px;
+  --dtc-btn-height-sm: 44px; --dtc-btn-height-md: 44px; --dtc-btn-height-lg: 48px; --dtc-btn-weight: 500; --dtc-input-height: 48px; --dtc-accordion-row-height: 56px;
+  --dtc-input-border-top: 1px solid var(--dtc-border-default); --dtc-input-border-right: 1px solid var(--dtc-border-default); --dtc-input-border-left: 1px solid var(--dtc-border-default); --dtc-input-border-bottom: 1px solid var(--dtc-border-default);
+}

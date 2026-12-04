@@ -1,0 +1,12 @@
+@import url("../../src/brands/baratza/brand.css");
+
+:root {
+  --baratza-color-canvas: #ffffff;
+  --baratza-color-ink: #0a0a0a;
+  --baratza-color-cta: #493d3f;
+  --baratza-color-subtle: #f8f4f0;
+  --baratza-color-offer: #ca0813;
+  --baratza-radius-pill: 48px;
+  --baratza-font-display: "Graphik Compact Light", "Helvetica Neue", Arial, sans-serif;
+  --baratza-font-body: "Graphik Compact", "Helvetica Neue", Arial, sans-serif;
+}

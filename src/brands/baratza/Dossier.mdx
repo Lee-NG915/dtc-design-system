@@ -1,0 +1,29 @@
+import { Meta, Unstyled } from "@storybook/blocks";
+import { BrandDossierView } from "../../shared/BrandDossierView";
+
+<Meta title="Baratza/品牌档案" parameters={{ brand: "baratza" }} />
+<Unstyled>
+  <BrandDossierView
+    brandName="Baratza" url="baratza.com/en-us" platform="Salesforce Commerce"
+    positioning="专注家用咖啡与意式磨豆机，以冲煮方式选品、规格、零件与维修支持组成购买和长期使用路径。"
+    priceTier="Encore ESP 常规价 $199.95 · 白色样本前台促销 $159.96（2026-12-04 US）"
+    accentBg="#493D3F" accentInk="#FFFFFF"
+    culture={{ archetype: "规格驱动 · 可维修咖啡工具", origin: "公开导航把 Shop、Learn、Support、Offers 并列，PDP 同时连接说明书、退货与维修。", ethos: "Graphik Compact 字族和深棕灰控件承载直接购物，具体内容解释档位、刀盘和清洁。", targetFeeling: "先弄清冲煮方式与维护成本，再决定是否购买。" }}
+    expressions={[
+      { principle: "双段 40 档就是选购解释器", mechanism: "PDP 与说明书都明确 #1–20 为 espresso 高分辨率区间，#21–40 为 filter / French press / cold brew。", userFeeling: "用户能把抽象档位映射到自己的冲煮方式，不把档数多少当作质量排名。" },
+      { principle: "可售颜色与加购按钮同屏", mechanism: "白色 SKU 前台 $159.96 且 Add to cart；黑色样本 SoldOut。Product Schema 同时保留两色 Offer。", userFeeling: "颜色和库存是可核对状态，而不是只换一张商品图。" },
+      { principle: "维护与政策进入 PDP 支持区", mechanism: "Quick-Release Burr、54/58mm 接粉、Instruction Manual、Return Policies 与 Warranty and Repairs 均可从 PDP 到达。", userFeeling: "买前可以判断清洁和长期维修是否适合自己。" },
+    ]}
+    highlights={["PLP 显示 11 Products，并提供 Burr Type、Brewing Method 与 Compare；Homepage 另提供 Grinder Finder。", "当前白色 SKU 可见 Add to cart，Schema 为 InStock；黑色为 SoldOut。前台促销价与 Schema 常规价不同，报告不混写。", "移动端 Lighthouse 13.7.0 单次样本为 Performance 25 / Accessibility 92 / Best Practices 69 / SEO 85；CLS 0.389，主内容容器贡献约 0.389。", "官方说明书覆盖双段调节、温肥皂水手洗非刀盘部件、刀盘防锈、堵塞处理与 shim 调节。"]}
+    caveats={["价格、评分、评论数和库存是采样快照；28/82 评论者获得样品或参加促销的披露仅按页面原文记录。", "30 天退货不是无条件试用：需直购、全新、原包装配件与官方退货标签。", "本研究未点击 Add to cart 创建真实订单；Cart 与 Checkout 只验证公开空车状态。", "未做研磨质量、噪声或长期耐用性测试；Storybook 是公开 Tokens 的交互抽象。"]}
+    capturedAt="2026-12-04"
+    coverage={[
+      { page: "Homepage", route: "/en-us", status: "verified", statusLabel: "双端已实测", findings: "Graphik Compact；Shop / Learn / Support；畅销款、Grinder Finder 与咖啡权益。" },
+      { page: "PLP", route: "/en-us/shop/grinders", status: "verified", statusLabel: "双端已实测", findings: "11 Products；Burr Type / Brewing Method / Compare；当前促销价格。" },
+      { page: "PDP", route: "/en-us/product/encoretm-esp-zcg495?sku=ZCG495WHT1AUC1A", status: "verified", statusLabel: "白色可售样本", findings: "$199.95 → $159.96；Add to cart；Product / Offer / VideoObject；规格与政策入口。" },
+      { page: "Cart", route: "/transaction/en-us/cart", status: "verified", statusLabel: "公开空车", findings: "Your cart is empty；未添加商品，不冒充真实订单。" },
+      { page: "Checkout", route: "/transaction/en-us/checkout", status: "partial", statusLabel: "空车壳层", findings: "Secure checkout 标题与空车提示；未提交任何资料。" },
+      { page: "Account", route: "/en-us/auth", status: "verified", statusLabel: "登录注册入口", findings: "Sign in or create an account；未提交邮箱或注册。" },
+    ]}
+  />
+</Unstyled>

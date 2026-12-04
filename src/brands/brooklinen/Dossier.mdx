@@ -1,0 +1,30 @@
+import { Meta, Unstyled } from "@storybook/blocks";
+import { BrandDossierView } from "../../shared/BrandDossierView";
+
+<Meta title="Brooklinen/品牌档案" parameters={{ brand: "brooklinen" }} />
+
+<Unstyled>
+  <BrandDossierView
+  brandName="Brooklinen" url="brooklinen.com" platform="Shopify · Chrome CDP"
+  positioning="以 Percale / Sateen 等材质、套装组合和频繁促销组织床品购买；本次只分析 Classic Percale Core Queen 四件套。"
+  priceTier="Solid White / Queen：$199 → $149.25 · 2026-12-04 US"
+  accentBg="#283455" accentInk="#FFFFFF"
+  culture={{ archetype: "高密度但易扫描的睡眠选购", origin: "公开首页与 PLP 用材质、套装和促销组织入口，而非只展示卧室美图。", ethos: "Toledo 负责 editorial 标题，Brandon 负责商品、规格与操作；20px 圆角和深海军蓝统一购买动作。", targetFeeling: "清爽、直接，能在加购前快速确认套装、尺寸和折扣。" }}
+  expressions={[
+    { principle: "材质话术与规格并排", mechanism: "PDP 同时给出 cool / crisp / breathable、100% long-staple cotton、270 TC、印度制造和 16 英寸深度。", userFeeling: "先理解使用场景，再核对可验证规格；触感不被当成本次实物结论。" },
+    { principle: "尺寸是明确的选择组件", mechanism: "Queen 以 20px 圆角实心按钮选中；60×80×16、Flat 92×104、枕套 20×27 均在官方尺寸区。", userFeeling: "减少 Full / Queen 或不同套装价格混用。" },
+    { principle: "促销和升级入口进入购买区", mechanism: "Queen 页面显示 $199 → $149.25、25% off、免邮门槛与 Hardcore 升级链接。", userFeeling: "价格与加购动作同屏，但活动有效期仍需按当前条款复核。" },
+  ]}
+  highlights={["Computed CSS：#FDFAF8 / #283455；ToledoTS-Bold 45px 内容标题，Brandon PDP H1 20px；Add to Cart 56px 高、20px 圆角。", "Product + Offer + MerchantReturnPolicy + AggregateRating Schema 完整出现；选中 Queen 为 InStock，$149.25 / $199。", "Lighthouse 13.7.0 移动单次：Performance 26、Accessibility 97、SEO 92；LCP 21.76s、TBT 2475ms、CLS 0.103，带加载过慢警告。"]}
+  caveats={["首屏评价数 18,778、评论模块 19,000、Schema reviewCount 18,999，不能混为一个精确数。", "25% 促销为采样快照；不得把其他尺寸、无顶单套装或 Hardcore 价格混入。", "365 天是 most products 的退货窗口，$9.95 从退款扣除；不写成无条件免费试用。", "空车 checkout 返回首页；未加购、未支付、未提交账户信息。性能报告可能不完整，不代表真实用户均值。", "自动审计仍发现表格表头、颜色对比、label-content-name 等问题；主题色板通过不代表整站 WCAG 通过。"]}
+  capturedAt="2026-12-04"
+  coverage={[
+    { page: "Homepage", route: "/", status: "verified", statusLabel: "双端已实测", findings: "促销首屏、Toledo / Brandon、#FDFAF8 与 #283455。" },
+    { page: "PLP", route: "/collections/classic-percale-sheets", status: "verified", statusLabel: "双端已实测", findings: "Classic Percale 分类、Filters、商品卡和材质入口。" },
+    { page: "PDP", route: "/products/classic-core-sheet-set?variant=41405019586650", status: "verified", statusLabel: "Queen 精确变体", findings: "$199 → $149.25；四件套、Queen、库存、规格、评价与政策 Schema。" },
+    { page: "Cart", route: "/cart", status: "partial", statusLabel: "仅空车", findings: "只验证公开空车，不声称完成加购。" },
+    { page: "Checkout", route: "/checkout", status: "partial", statusLabel: "空车回首页", findings: "未进入真实结账或支付。" },
+    { page: "Account", route: "/account/login", status: "verified", statusLabel: "公开登录入口", findings: "只观察 Sign in，会话 URL 已脱敏。" },
+  ]}
+  />
+</Unstyled>

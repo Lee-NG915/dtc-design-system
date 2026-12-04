@@ -12,6 +12,16 @@ import "../src/brands/away/brand.css";
 import "../src/brands/monos/brand.css";
 import "../src/brands/tonal/brand.css";
 import "../src/brands/speediance/brand.css";
+import "../src/brands/byredo/brand.css";
+import "../src/brands/diptyque/brand.css";
+import "../src/brands/brooklinen/brand.css";
+import "../src/brands/parachute/brand.css";
+import "../src/brands/fellow/brand.css";
+import "../src/brands/baratza/brand.css";
+import "../src/brands/wild-one/brand.css";
+import "../src/brands/fable-pets/brand.css";
+import "../src/brands/warby-parker/brand.css";
+import "../src/brands/ace-and-tate/brand.css";
 
 const docsTheme = create({
   base: "light",
@@ -115,6 +125,26 @@ const preview: Preview = {
           ["品牌档案", "基础规范", "基础组件", "电商漏斗页"],
           "Speediance",
           ["品牌档案", "基础规范", "基础组件", "电商漏斗页"],
+          "Byredo",
+          ["品牌档案", "基础规范", "基础组件", "电商漏斗页"],
+          "Diptyque",
+          ["品牌档案", "基础规范", "基础组件", "电商漏斗页"],
+          "Brooklinen",
+          ["品牌档案", "基础规范", "基础组件", "电商漏斗页"],
+          "Parachute",
+          ["品牌档案", "基础规范", "基础组件", "电商漏斗页"],
+          "Fellow",
+          ["品牌档案", "基础规范", "基础组件", "电商漏斗页"],
+          "Baratza",
+          ["品牌档案", "基础规范", "基础组件", "电商漏斗页"],
+          "Wild One",
+          ["品牌档案", "基础规范", "基础组件", "电商漏斗页"],
+          "Fable Pets",
+          ["品牌档案", "基础规范", "基础组件", "电商漏斗页"],
+          "Warby Parker",
+          ["品牌档案", "基础规范", "基础组件", "电商漏斗页"],
+          "Ace & Tate",
+          ["品牌档案", "基础规范", "基础组件", "电商漏斗页"],
         ],
       },
     },
@@ -137,6 +167,16 @@ const preview: Preview = {
           { value: "monos", title: "Monos" },
           { value: "tonal", title: "Tonal" },
           { value: "speediance", title: "Speediance" },
+          { value: "byredo", title: "Byredo" },
+          { value: "diptyque", title: "Diptyque" },
+          { value: "brooklinen", title: "Brooklinen" },
+          { value: "parachute", title: "Parachute" },
+          { value: "fellow", title: "Fellow" },
+          { value: "baratza", title: "Baratza" },
+          { value: "wild-one", title: "Wild One" },
+          { value: "fable-pets", title: "Fable Pets" },
+          { value: "warby-parker", title: "Warby Parker" },
+          { value: "ace-and-tate", title: "Ace & Tate" },
         ],
         dynamicTitle: true,
       },

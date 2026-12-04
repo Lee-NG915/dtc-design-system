@@ -46,6 +46,8 @@ export interface BrandFunnelData {
     secondaryCtaLabel?: string;
     installmentText?: string;
     showInstallment?: boolean;
+    primaryCtaMode?: "add-to-cart" | "notify";
+    primaryCtaLabel?: string;
     craftTitle?: string;
     swatches: SwatchOption[];
     craftCopy: string;
@@ -367,6 +369,7 @@ export const FunnelProductPDP: React.FC<{ data: BrandFunnelData }> = ({
 
   const unitPrice = (variants.find((variant) => variant.id === variantId) ?? variants[0]).unitPrice;
   const currencySymbol = data.currencySymbol ?? "$";
+  const isNotify = pdpSpecs.primaryCtaMode === "notify";
 
   return (
     <div style={{ width: "100%", minWidth: 0, maxWidth: 460, display: "grid", gap: 18 }}>
@@ -439,7 +442,7 @@ export const FunnelProductPDP: React.FC<{ data: BrandFunnelData }> = ({
       </div>
 
       <div style={{ display: "flex", flexWrap: "wrap", gap: 12, alignItems: "center" }}>
-        <QuantityStepper value={qty} onChange={setQty} />
+        {!isNotify && <QuantityStepper value={qty} onChange={setQty} />}
         <Button
           variant="solid"
           size="lg"
@@ -451,8 +454,8 @@ export const FunnelProductPDP: React.FC<{ data: BrandFunnelData }> = ({
           }}
         >
           {added
-            ? "已加入购物袋 ✓"
-            : `加入购物袋 · ${currencySymbol}${(unitPrice * qty).toLocaleString()}`}
+            ? isNotify ? "已选择到货通知 ✓" : "已加入购物袋 ✓"
+            : isNotify ? (pdpSpecs.primaryCtaLabel ?? "Notify Me When Available") : `加入购物袋 · ${currencySymbol}${(unitPrice * qty).toLocaleString()}`}
         </Button>
       </div>
 

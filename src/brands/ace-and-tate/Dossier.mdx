@@ -1,0 +1,45 @@
+import { Meta, Unstyled } from "@storybook/blocks";
+import { BrandDossierView } from "../../shared/BrandDossierView";
+import "./brand.css";
+
+<Meta title="Ace & Tate/品牌档案" parameters={{ brand: "ace-and-tate" }} />
+
+<Unstyled>
+  <BrandDossierView
+    brandName="Ace & Tate" url="aceandtate.com/nl-en" platform="Next.js · styled-components · Contentful"
+    positioning="荷兰英语市场的设计型光学眼镜零售，以尺寸指南、门店眼睛护理和分步镜片配置连接镜框与处方。"
+    priceTier="Jude Medium Americano · from €145 incl. prescription · EUR / NL · 2026-12-04"
+    accentBg="#2F26DD" accentInk="#FFFFFF"
+    culture={{
+      archetype: "设计镜框 · 分步配镜零售",
+      origin: "公开页面把 Amsterdam designed、镜框造型、门店 eye test 和在线配镜服务放在同一购买语境。",
+      ethos: "用清晰的款式个性吸引选择，再用毫米尺寸、镜片等级和处方补交降低购买不确定性。",
+      targetFeeling: "先被造型吸引，也能在加购前理解镜片分档和后续处方节点。",
+    }}
+    expressions={[
+      { principle: "AmperSans 与电光蓝行动", mechanism: "实测 PDP CTA #2F26DD、白字、9999px、48px；其余页面以黑白和灰阶承载大图。", userFeeling: "购买动作在克制的镜框摄影旁具有明确辨识度。" },
+      { principle: "价格随配置逐层展开", mechanism: "Single vision €145、Relax €205、Multifocal €385；Essential free，Premium +€70，Supreme +€100。", userFeeling: "起价包含项和升级成本可追踪，但用户需要连续完成多个步骤。" },
+      { principle: "适配数据与护理服务并置", mechanism: "SKU 数据给 49–20–150 / 136mm / Medium；服务页提供 size guide、eye test 和订单后的 PD 测量入口。", userFeeling: "适配不只靠虚拟效果，仍有实体尺寸与专业护理支撑。" },
+    ]}
+    highlights={[
+      "Homepage、PLP、PDP、空车 Cart、真实配置后 Cart 与 /profile 邮箱登录均有本地 Chrome 证据。",
+      "PDP Product JSON-LD 包含 jude-medium-americano、€145 EUR、InStock；canonical 与多市场 hreflang 完整。",
+      "真实配置路径覆盖 Glasses type → Lens type → Upgrade lenses → Accessories → Add to cart；未提交个人信息。",
+    ]}
+    caveats={[
+      "直接 /checkout 双端均为 404；真实购物车 Place order 未点击，因此不宣称验证了付款或最终下单。",
+      "两年保修有 FAQ 原话；故意/疏忽、不当使用、正常磨损、未按护理指南清洁、遗失或被盗被排除，付费换框另有门店和适配限制。",
+      "产品数据声明 Topology VTO 能力，但本次可见 PDP 未发现公开虚拟试戴按钮；未启动相机或上传人脸。",
+      "Storybook 色卡为示意，不是产品颜色测量；一次 Lighthouse 不代表真实用户或收入表现。",
+    ]}
+    capturedAt="2026-12-04"
+    coverage={[
+      { page: "Homepage", route: "/nl-en", status: "verified", statusLabel: "双端已实测", findings: "AmperSans、黑色公告条、当前 New arrivals 与 EUR 145 入口。" },
+      { page: "PLP", route: "/nl-en/glasses", status: "verified", statusLabel: "双端已实测", findings: "Full glasses collection、商品色卡和筛选；保留原始 DOM/SEO。" },
+      { page: "PDP", route: "/nl-en/jude-medium-americano", status: "verified", statusLabel: "双端 + 配置器", findings: "€145 起含处方，尺寸、镜片分档、升级、配件和加购证据完整。" },
+      { page: "Cart", route: "/nl-en/cart", status: "verified", statusLabel: "空车 + 加购实测", findings: "Single vision + Essential 无升级，Total €145 incl. VAT，Shipping Free。" },
+      { page: "Checkout", route: "/nl-en/checkout", status: "limited", statusLabel: "404 · 未下单", findings: "直接 URL 为 404；购物车 Place order 可能是最终动作，未点击。" },
+      { page: "Account", route: "/profile → /login", status: "verified", statusLabel: "邮箱登录入口", findings: "Login or Register 与邮箱输入可见；未输入或登录。" },
+    ]}
+  />
+</Unstyled>

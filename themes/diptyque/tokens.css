@@ -1,0 +1,14 @@
+/* Diptyque editorial-fragrance · governed public-page abstraction · 2026-12-04 */
+:root, [data-dtc-theme="diptyque"], [data-dtc-theme="editorial-fragrance"] {
+  --dtc-bg-canvas: #fff; --dtc-bg-subtle: #f8f8f8; --dtc-bg-surface: #fff;
+  --dtc-bg-promo: #24354f; --dtc-bg-inverse: #000; --dtc-bg-accent: #000;
+  --dtc-text-primary: #000; --dtc-text-body: #000; --dtc-text-muted: #4d4d4d; --dtc-text-inverse: #fff;
+  --dtc-text-danger: #a31d32; --dtc-border-subtle: #e9e9e9; --dtc-border-default: #c8c8c8; --dtc-border-strong: #000; --dtc-focus-ring: #000;
+  --dtc-font-display: Georgia, "Times New Roman", serif; --dtc-font-body: "Helvetica Neue", Arial, sans-serif; --dtc-font-mono: "SFMono-Regular", Consolas, monospace;
+  --dtc-text-h1-size: 32px; --dtc-text-h1-lh: 1.2; --dtc-text-h2-size: 32px; --dtc-text-h2-lh: 1.1875; --dtc-text-h2-ls: normal;
+  --dtc-text-body-size: 16px; --dtc-text-body-lh: 1.5; --dtc-text-cta-size: 16px; --dtc-text-cta-ls: normal;
+  --dtc-radius-button: 0; --dtc-radius-input: 0; --dtc-radius-card: 0; --dtc-radius-modal: 2px; --dtc-radius-badge: 0; --dtc-radius-swatch: 50%;
+  --dtc-container-max: 1440px; --dtc-section-gap: 64px; --dtc-card-gap: 20px; --dtc-header-height: 120px; --dtc-announcement-height: 40px;
+  --dtc-btn-height-sm: 44px; --dtc-btn-height-md: 48px; --dtc-btn-height-lg: 48px; --dtc-btn-weight: 400; --dtc-input-height: 48px; --dtc-accordion-row-height: 48px;
+  --dtc-input-border-top: 1px solid var(--dtc-border-default); --dtc-input-border-right: 1px solid var(--dtc-border-default); --dtc-input-border-left: 1px solid var(--dtc-border-default); --dtc-input-border-bottom: 1px solid var(--dtc-border-default);
+}

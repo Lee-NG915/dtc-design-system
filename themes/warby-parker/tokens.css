@@ -1,0 +1,14 @@
+/* Warby Parker · blueprint-optical · official static token abstraction · 2026-12-04 */
+:root, [data-dtc-theme="warby-parker"], [data-dtc-theme="blueprint-optical"] {
+  --dtc-bg-canvas: #fff; --dtc-bg-subtle: #faf8f5; --dtc-bg-surface: #fff;
+  --dtc-bg-promo: #00a2e1; --dtc-bg-inverse: #041540; --dtc-bg-accent: #1050d0;
+  --dtc-text-primary: #041540; --dtc-text-body: #121212; --dtc-text-muted: #3a434c; --dtc-text-inverse: #fff;
+  --dtc-text-promo: #041540; --dtc-text-danger: #bf0025; --dtc-border-subtle: #e1e5e6; --dtc-border-default: #72777c; --dtc-border-strong: #072369; --dtc-focus-ring: #1050d0;
+  --dtc-font-display: Georgia, "Times New Roman", serif; --dtc-font-body: "Helvetica Neue", Arial, sans-serif; --dtc-font-mono: "SFMono-Regular", Consolas, monospace;
+  --dtc-text-h1-size: 40px; --dtc-text-h1-lh: 46px; --dtc-text-h2-size: 24px; --dtc-text-h2-lh: 30px; --dtc-text-h2-ls: -0.01px;
+  --dtc-text-body-size: 16px; --dtc-text-body-lh: 24px; --dtc-text-cta-size: 16px; --dtc-text-cta-ls: normal;
+  --dtc-radius-button: 100px; --dtc-radius-input: 4px; --dtc-radius-card: 12px; --dtc-radius-modal: 16px; --dtc-radius-badge: 100px; --dtc-radius-swatch: 50%;
+  --dtc-container-max: 1440px; --dtc-section-gap: 64px; --dtc-card-gap: 24px; --dtc-header-height: 64px; --dtc-announcement-height: 44px;
+  --dtc-btn-height-sm: 40px; --dtc-btn-height-md: 48px; --dtc-btn-height-lg: 52px; --dtc-btn-weight: 500; --dtc-input-height: 48px; --dtc-accordion-row-height: 56px;
+  --dtc-input-border-top: 1px solid var(--dtc-border-default); --dtc-input-border-right: 1px solid var(--dtc-border-default); --dtc-input-border-left: 1px solid var(--dtc-border-default); --dtc-input-border-bottom: 1px solid var(--dtc-border-default);
+}

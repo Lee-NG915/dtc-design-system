@@ -1,0 +1,42 @@
+import { Meta, Unstyled } from "@storybook/blocks";
+import { BrandDossierView } from "../../shared/BrandDossierView";
+
+<Meta title="Byredo/品牌档案" parameters={{ brand: "byredo" }} />
+<Unstyled>
+  <BrandDossierView
+    brandName="Byredo"
+    url="www.byredo.com/us_en"
+    platform="Official US storefront · public-page sample"
+    positioning="以黑白极简、产品摄影和香水叙事销售 EDP、Absolu、身体与家居香氛；本次只对照 Mojave Ghost EDP 50ml。"
+    priceTier="Mojave Ghost EDP 50ml · US$235（2026-12-04 US）"
+    accentBg="#000000"
+    accentInk="#FFFFFF"
+    culture={{ archetype: "极简香氛购买面板", origin: "当前 PDP 将瓶图、规格、价格、加购、支付与 Try it first 组织在统一的黑白首屏。", ethos: "视觉依靠大写无衬线、字距、留白和直角，而不是靠多重促销色制造紧迫感。", targetFeeling: "先看清产品和当前规格，再理解 2ml 试用装与退货条件。" }}
+    expressions={[
+      { principle: "24px 大写标题与 12px 控件", mechanism: "Mojave Ghost H1 实测 24/32px、400、0.6px 字距；主 CTA 12/16px、0.3px 字距、44px 高、0px 圆角。", userFeeling: "识别来自一致的排版纪律，而非复杂装饰。" },
+      { principle: "试用信息进入购买卡", mechanism: "页面在加购区域展示 complimentary 2ml sample；完整退货政策另列未使用、原包装和密封例外。", userFeeling: "先看到降低试错的入口，同时不能把样品理解成无条件开封退货。" },
+      { principle: "极简界面也要可访问", mechanism: "Lighthouse 报告 aria-hidden 内可聚焦、可见标签与 accessible name 不匹配、跳级标题和小触控目标。", userFeeling: "看起来干净不等于键盘和读屏路径完整。" },
+    ]}
+    highlights={[
+      "当前 PDP HTTP 200，50ml 选中、US$235、Add to cart 启用；旧 100ml 路径本次 404，旧价格未沿用。",
+      "移动与桌面 Accessibility 均 91；移动 Performance 61、LCP 6.2s、TBT 280ms；桌面 Performance 70。",
+      "PDP 有 canonical、description 和 index/follow；本次未提取到 Product JSON-LD，不用 SEO 100 反推结构化数据完整。",
+      "主题保留黑白、byredoSans、直角和 44px CTA；正文提升为 16px，并自动计算色板黑/白字 WCAG 比率。",
+    ]}
+    caveats={[
+      "价格、试用装、库存与活动只代表采样时页面；主按钮启用不等于完成库存或订单验证。",
+      "没有闻香、下单、登录、填写地址或支付；Cart、Checkout、Account Story 都是抽象适配。",
+      "30 天退货必须连同未使用、原包装、密封与定制例外引用；2ml sample 不是开封正装可退的证明。",
+      "性能为单次实验，不能外推真实用户平均、转化率或收入。",
+    ]}
+    capturedAt="2026-12-04"
+    coverage={[
+      { page: "Homepage", route: "/us_en", status: "verified", statusLabel: "双端已实测", findings: "黑白页头、香水与礼赠入口；正式桌面和移动高清帧。" },
+      { page: "PLP", route: "/us_en/c/perfume/best-sellers/mojave-ghost", status: "verified", statusLabel: "集合页已实测", findings: "EDP 50ml US$235 与 Absolu 50ml US$290 分列，避免浓度混价。" },
+      { page: "PDP", route: "/us_en/p/mojave-ghost-eau-de-parfum", status: "verified", statusLabel: "双端 + CSS + LH", findings: "50ml、US$235、2ml sample、退货入口、computed CSS 与四次对照中的两站数据。" },
+      { page: "Cart", route: "Storybook abstraction", status: "limited", statusLabel: "未真实加购", findings: "共享购物车仅适配 Tokens，明确非真实订单。" },
+      { page: "Checkout", route: "Storybook abstraction", status: "limited", statusLabel: "未进入支付", findings: "只演示输入状态，不连接真实库存、运费或支付。" },
+      { page: "Account", route: "Storybook abstraction", status: "limited", statusLabel: "未登录", findings: "只保留账户组件抽象，不含个人身份、会话或订单。" },
+    ]}
+  />
+</Unstyled>

@@ -1,0 +1,30 @@
+import { Meta, Unstyled } from "@storybook/blocks";
+import { BrandDossierView } from "../../shared/BrandDossierView";
+
+<Meta title="Parachute/品牌档案" parameters={{ brand: "parachute" }} />
+
+<Unstyled>
+  <BrandDossierView
+  brandName="Parachute" url="parachutehome.com" platform="Shopify · Chrome CDP"
+  positioning="以居家 editorial、材质产地和安静色彩销售床品；本次只分析 White / Queen / Back Envelope Percale 四件套。"
+  priceTier="White / Queen / Back Envelope：$269 · 2026-12-04 US"
+  accentBg="#353331" accentInk="#FFFFFF"
+  culture={{ archetype: "低干扰的居家材质编辑", origin: "首页和 PLP 以大幅卧室摄影、Canela 衬线字与材质故事建立认知。", ethos: "商品页将颜色、Queen 尺寸、枕套封口和价格放进克制的 4px 控件，再用折叠区补充护理与退货。", targetFeeling: "安静、可信、重视材质，但首访营销弹窗会打断这种节奏。" }}
+  expressions={[
+    { principle: "图像和字体承担材质氛围", mechanism: "首页 Canela 112px、PLP Percale 80px；PDP 改用 28px 标题和大幅白色床品细节图。", userFeeling: "先感知居家场景，再进入低干扰配置。" },
+    { principle: "价格直接进入 Add to bag", mechanism: "精确 Queen / Back Envelope 显示 $269；尺寸和枕套 Style 使用 44px 选择器，套装内容在按钮下方。", userFeeling: "变体与价格容易对齐；Side Open Queen 缺货必须单独表达。" },
+    { principle: "政策进入折叠区而非只放页脚", mechanism: "Shipping + Returns 折叠区公开 60 天、UPS Ground、加速费用和原运费不退。", userFeeling: "买前能触及试错成本，但完整 $8 退货费用仍需到 Returns 页确认。" },
+  ]}
+  highlights={["Computed CSS：#FFFFFF / #F1EEE9 / #353331 / #696663；Canela + Suisse Intl；Add to bag 44px 高、4px 圆角。", "ProductGroup + 6 个 Full / Queen 变体 Offer；Queen Back / Side Envelope 为 InStock，Side Open 为 OutOfStock。", "Lighthouse 13.7.0 移动单次：Performance 46、Accessibility 94、SEO 100；LCP 3.54s、TBT 3457ms、CLS 0.016，带加载过慢警告。"]}
+  caveats={["默认 PDP 曾是 Full / $259；最终报告只用 Queen / Back Envelope / $269，不混用 Full 或 Side Open 库存。", "移动 PDP 可见 309 条评价标记，但本次 ProductGroup Schema 未检出 AggregateRating。", "60 天适用于 most items；邮寄与 Happy Returns Bar 收 $8，门店或 store credit 免费。床垫 100-night trial 不属于床单。", "首访营销弹窗遮挡首页 / PLP / PDP / Checkout；原始图与通过普通关闭流程得到的干净图均保留。", "空车 checkout 返回首页；未加购、未支付、未提交账户信息。性能报告可能不完整，不代表真实用户均值。", "自动审计仍发现 link-name、label-content-name、target-size 问题；主题色板通过不代表整站 WCAG 通过。"]}
+  capturedAt="2026-12-04"
+  coverage={[
+    { page: "Homepage", route: "/", status: "verified", statusLabel: "双端原始+干净图", findings: "Canela Hero、居家摄影、免邮与 60 天入口；首访弹窗另存。" },
+    { page: "PLP", route: "/collections/percale-bedding", status: "verified", statusLabel: "双端原始+干净图", findings: "Percale 80px 展示字为 h2，未在本次 computed 抽取中检出 h1。" },
+    { page: "PDP", route: "/products/percale-sheet-set-white-f-q?variant=39747090055429", status: "verified", statusLabel: "Queen 精确变体", findings: "$269；Back Envelope；四件套、Queen 尺寸、护理、政策与 ProductGroup Schema。" },
+    { page: "Cart", route: "/cart", status: "partial", statusLabel: "仅空车", findings: "只验证公开空车，不声称完成加购。" },
+    { page: "Checkout", route: "/checkout", status: "partial", statusLabel: "空车回首页", findings: "未进入真实结账或支付。" },
+    { page: "Account", route: "/account/login", status: "verified", statusLabel: "公开登录入口", findings: "只观察 Sign in，会话 URL 已脱敏。" },
+  ]}
+  />
+</Unstyled>

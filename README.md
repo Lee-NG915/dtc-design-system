@@ -22,6 +22,16 @@
 | `monos` | `considered-travel` / `克制旅行风` | **Monos**（Carry-On $234 促销快照） | Cabin + Vollkorn、浅沙灰阶与直角控件；适合型号比较、规格与库存状态表达 |
 | `tonal` | `strength-service` / `力量服务化风` | **Tonal**（Tonal 2 $3,095 + Essentials $495 快照） | GT Extended / GT America 字族分工；适合配件、会员、安装和空间验收的服务化硬件 |
 | `speediance` | `modular-strength` / `模块力量风` | **Speediance US**（GM3 Core $3,489 快照） | Helvetica Now Var、蓝橙行动色与高圆角；适合套餐、Care、赠品和大件配送边界 |
+| `byredo` | `monochrome-fragrance` / `黑白极简香氛` | **Byredo**（Mojave Ghost EDP 50ml US$235 快照） | byredoSans、黑白直角与 44px CTA；适合容量、先试装与退货条件的同页表达 |
+| `diptyque` | `editorial-fragrance` / `编辑式香氛` | **Diptyque**（Eau Rose EDP 75ml US$260 快照） | Apercu Pro / Saint Germain 双字族与 48px CTA；适合香调、SKU、试用与政策透明 |
+| `brooklinen` | `crisp-bedding` / `清爽床品风` | **Brooklinen**（Queen Core $199 → $149.25 快照） | Toledo / Brandon 与 20px/56px 控件；适合套装、尺寸和退货费用核对 |
+| `parachute` | `quiet-home-editorial` / `安静居家编辑风` | **Parachute**（Queen Percale $269 快照） | Canela / Suisse Intl 与 4px 控件；适合材质叙事、变体库存与低干扰选购 |
+| `fellow` | `precision-coffee-ritual` / `精密咖啡仪式` | **Fellow**（Opus 2 $199.95 缺货样本） | Fellow Solar / Sohne 与胶囊控件；适合冲煮方式、规格与缺货通知 |
+| `baratza` | `serviceable-coffee-tools` / `可维修咖啡工具` | **Baratza**（Encore ESP White $159.96 促销快照） | Graphik Compact 与 48px 胶囊；适合研磨调节、维修支持与变体库存 |
+| `wild-one` | `playful-pet-utility` / `彩色宠物出行风` | **Wild One**（Oxford / Standard $48 → $38.40 快照） | Modern Era / Roboto Serif 与 30px 胶囊；适合尺码、变体、Final Sale 与护理 |
+| `fable-pets` | `considered-pet-function` / `温和功能宠物风` | **Fable Pets**（Signature Leash Blush / M $49 快照） | Gelica / Moderat 与 Raindrop 浅蓝；适合宠物属性筛选、尺寸问答与功能说明 |
+| `warby-parker` | `blueprint-optical` / `蓝图光学风` | **Warby Parker**（Percey 官方索引 $95 起） | Blueprint / Ink / Warby Blue 与 100px 胶囊；静态证据治理，不冒充当前 PDP 实测 |
+| `ace-and-tate` | `kinetic-optical-retail` / `电光配镜零售风` | **Ace & Tate**（Jude Medium €145 起含处方） | AmperSans 与电光蓝胶囊；适合尺寸、镜片分档和配置器购买路径 |
 
 ---
 
@@ -83,7 +93,17 @@ dtc-design-system/
 │   ├── away/                     # 编辑旅行主题 + 买前规格与售后边界
 │   ├── monos/                    # 克制旅行主题 + 型号比较与库存状态
 │   ├── tonal/                    # 力量服务化主题 + 配件会员安装成本接力
-│   └── speediance/               # 模块力量主题 + 套餐 Care 与大件配送边界
+│   ├── speediance/               # 模块力量主题 + 套餐 Care 与大件配送边界
+│   ├── byredo/                   # 黑白极简香氛 + 先试装与退货边界
+│   ├── diptyque/                 # 编辑式香氛 + 香调/SKU/政策透明
+│   ├── brooklinen/               # 清爽床品 + 套装尺寸与退货费用
+│   ├── parachute/                # 安静居家编辑 + 变体库存与材质叙事
+│   ├── fellow/                   # 精密咖啡仪式 + 缺货通知与冲煮选择
+│   ├── baratza/                  # 可维修咖啡工具 + 研磨调节与变体库存
+│   ├── wild-one/                 # 彩色宠物出行 + 尺码/变体/Final Sale
+│   ├── fable-pets/               # 温和功能宠物 + 属性筛选与尺寸问答
+│   ├── warby-parker/             # 蓝图光学 + 静态证据与访问限制
+│   └── ace-and-tate/             # 电光配镜 + 尺寸/镜片/配置器路径
 ├── skills/dtc-theme-audit/       # 随包分发的通用 Agent Skill + 0 依赖 audit-project.mjs
 ├── src/                          # Storybook 博物馆源码（overview / shared / components / brands）
 └── .storybook/                   # Storybook 与 Chromatic 配置（完全不受 themes/ 与 skills/ 影响）

@@ -1,0 +1,32 @@
+import { Meta, Unstyled } from "@storybook/blocks";
+import { BrandDossierView } from "../../shared/BrandDossierView";
+
+<Meta title="Wild One/品牌档案" parameters={{ brand: "wild-one" }} />
+<Unstyled>
+  <BrandDossierView
+    brandName="Wild One"
+    url="wildone.com"
+    platform="Shopify Theme · Okendo"
+    positioning="以高饱和配色和宠物生活方式图像销售犬猫出行、玩耍与护理用品；本次只对照 Waterproof Dog Leash 单品。"
+    priceTier="Oxford / Standard：$48 → $38.40（2026-12-04 US 快照）"
+    accentBg="#000000"
+    accentInk="#FFFFFF"
+    culture={{ archetype: "彩色模块化宠物出行", origin: "首页把 Dog / Cat、节日礼赠和 Walk Kit 组合陈列，用同色系产品建立搭配关系。", ethos: "用 Modern Era 的清晰购物信息搭配 Roboto Serif 商品标题，再用圆形色卡和 30px 胶囊按钮统一选择路径。", targetFeeling: "活泼、容易搭配，但价格和库存仍需落到具体颜色与尺码。" }}
+    expressions={[
+      { principle: "商品叙事与购物字族分工", mechanism: "PDP H1 实测 Roboto Serif 36/43.2px、300；正文 Modern Era 16/28.8px，PLP H1 为 40/52px。", userFeeling: "商品名有 editorial 感，规格和控件仍然直接。" },
+      { principle: "30px 胶囊贯穿购买动作", mechanism: "Add to Cart 实测黑底白字、50px 高、30px 圆角；搜索框与变体选择也复用胶囊语言。", userFeeling: "操作入口统一，颜色与尺码选择容易扫描。" },
+      { principle: "尺码表和变体 Schema 承担适配", mechanism: "独立 Size Guide 给出宽度、长短连接和体重范围；22 个 Offer 同时区分价格与 InStock / OutOfStock。", userFeeling: "能先确认适配，再决定是否加购，而不是只看搭配图。" },
+    ]}
+    highlights={["Oxford / Standard 前台与 Schema 均为 $38.40、USD、InStock；常规价 $48，评分 4.5 / 324 与 AggregateRating 一致。", "PDP 单次移动端 Lighthouse：Performance 32、Accessibility 94、Best Practices 73、SEO 100；LCP 33.3s、TBT 1,540ms、CLS 0。", "主题保留 30px 胶囊与 Oxford 色卡；官网 #FC4C02 促销文字/白底及白字/橙底均被 axe 判为 3.4:1，组件改用深色语义，不复制失败组合。"]}
+    caveats={["性能数据是 2026-12-04 单次模拟移动实验，不是真实用户平均值，也不能换算成收入或转化收益。", "首页有一个空文本 H1；购物车 DOM 有两个 H1。PDP 图片缺 alt 随动态评价模块变化，精确计数见研究快照。", "空车 /checkout 重定向首页；账户进入品牌子域登录。未加购、未登录、未支付，也未测试折扣叠加。", "30 天退换要求未使用且仅可室内试穿；40%+ 折扣、个性化与 $400+ 订单有 final-sale 限制。未购买 Shipping Protection 时退货标签费用从退款扣除。", "FAQ 提供 1 年制造商缺陷保修，宠物啃咬和脏污不属于可退或缺陷范围。不做宠物安全、拉力或耐久实测声明；Small 的导购文字与表格体重边界需核对当前官网。"]}
+    capturedAt="2026-12-04"
+    coverage={[
+      { page: "Homepage", route: "/", status: "verified", statusLabel: "双端已实测", findings: "Modern Era；63.36px 促销 H2；空文本 H1；Holiday Sale 与犬猫双入口。" },
+      { page: "PLP", route: "/collections/dog-leashes", status: "verified", statusLabel: "双端已实测", findings: "Dog Leashes H1；颜色筛选与排序；价格范围、Last Call 和套装同页，比较时需拆分。" },
+      { page: "PDP", route: "/products/waterproof-dog-leash?variant=54114896478403", status: "verified", statusLabel: "指定变体已复核", findings: "Oxford / Standard；$38.40；InStock；Product + AggregateRating；双端高清与 Lighthouse。" },
+      { page: "Cart", route: "/cart", status: "partial", statusLabel: "仅空车", findings: "公开空车页含两个 H1；未创建真实购物车。" },
+      { page: "Checkout", route: "/checkout", status: "partial", statusLabel: "空车重定向", findings: "空车直访双端均回首页，未观察到真实结账表单。" },
+      { page: "Account", route: "/account/login", status: "verified", statusLabel: "登录入口", findings: "进入 account.wildone.com 品牌子域；会话 URL 已脱敏，未提交信息。" },
+    ]}
+  />
+</Unstyled>

@@ -1,0 +1,25 @@
+{
+  "theme": "parachute",
+  "thresholds": {
+    "maxH1": 1,
+    "minBodyFontSize": 16,
+    "minTouchTarget": 44,
+    "maxWebfontFamilies": 3
+  },
+  "required": [
+    "Product or ProductGroup JSON-LD",
+    "canonical",
+    "image alt review",
+    "variant-specific price and availability",
+    "visible set contents",
+    "fitted and flat/top dimensions",
+    "care and return fee conditions"
+  ],
+  "forbid": [
+    "mixed Full/Queen pricing",
+    "mixed flat/no-flat bundle pricing",
+    "unverified handfeel or conversion claims",
+    "session or tracking URL in public evidence",
+    "customer identity or contact details"
+  ]
+}

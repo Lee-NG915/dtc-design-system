@@ -132,6 +132,126 @@
       "decisionPace": "balanced",
       "summary": "Helvetica Now Var 单字族、蓝橙行动色与 20px/50px 几何，以套餐、Care、赠品分组和大件配送边界组织购买路径。",
       "path": "themes/speediance"
+    },
+    {
+      "id": "byredo",
+      "styleSlug": "monochrome-fragrance",
+      "aliases": ["byredo", "monochrome-fragrance", "黑白香氛", "黑白极简香氛"],
+      "brand": "Byredo",
+      "displayName": "黑白极简香氛（Byredo · 可访问性治理版）",
+      "sourceUrl": "https://www.byredo.com/us_en",
+      "priceTier": "Mojave Ghost EDP 50ml · US$235（2026-12-04 US 快照）",
+      "decisionPace": "balanced",
+      "summary": "byredoSans、大写字距与直角 44px CTA；把容量、2ml 试用与退货限制放在同一购买路径。",
+      "path": "themes/byredo"
+    },
+    {
+      "id": "diptyque",
+      "styleSlug": "editorial-fragrance",
+      "aliases": ["diptyque", "editorial-fragrance", "编辑香氛", "编辑式香氛"],
+      "brand": "Diptyque",
+      "displayName": "编辑式香氛（Diptyque · 可访问性治理版）",
+      "sourceUrl": "https://us.diptyqueparis.com/en-us",
+      "priceTier": "Eau Rose EDP 75ml · US$260（2026-12-04 US 快照）",
+      "decisionPace": "slow",
+      "summary": "Apercu Pro / Saint Germain 双字族、编辑式香调叙事与 48px 直角 CTA；强化 SKU、试用与未开封退货条件。",
+      "path": "themes/diptyque"
+    },
+    {
+      "id": "brooklinen",
+      "styleSlug": "crisp-bedding",
+      "aliases": ["brooklinen", "crisp-bedding", "清爽床品", "清爽床品风"],
+      "brand": "Brooklinen",
+      "displayName": "清爽床品风（Brooklinen · 对比度治理版）",
+      "sourceUrl": "https://www.brooklinen.com/",
+      "priceTier": "Queen / Solid White $199 → $149.25（2026-12-04 US 快照）",
+      "decisionPace": "balanced",
+      "summary": "Toledo 编辑标题、Brandon 购买组件与 20px/56px 几何；把套装内容、精确尺寸和退货费用一起表达。",
+      "path": "themes/brooklinen"
+    },
+    {
+      "id": "parachute",
+      "styleSlug": "quiet-home-editorial",
+      "aliases": ["parachute", "parachute-home", "quiet-home-editorial", "安静居家", "安静居家编辑风"],
+      "brand": "Parachute",
+      "displayName": "安静居家编辑风（Parachute · 对比度治理版）",
+      "sourceUrl": "https://parachutehome.com/",
+      "priceTier": "White / Queen / Back Envelope $269（2026-12-04 US 快照）",
+      "decisionPace": "slow",
+      "summary": "Canela 大字影像、Suisse Intl 控件与 4px 几何；变体库存和退货免费条件不藏在脚注。",
+      "path": "themes/parachute"
+    },
+    {
+      "id": "fellow",
+      "styleSlug": "precision-coffee-ritual",
+      "aliases": ["fellow", "precision-coffee-ritual", "精密咖啡", "精密咖啡仪式"],
+      "brand": "Fellow",
+      "displayName": "精密咖啡仪式（Fellow · 对比度治理版）",
+      "sourceUrl": "https://fellowproducts.com/",
+      "priceTier": "Opus 2 Standard $199.95 · 缺货样本（2026-12-04 US）",
+      "decisionPace": "balanced",
+      "summary": "Fellow Solar / Sohne 与 1000px 胶囊控件；把冲煮方式、规格和当前缺货状态放在同一购买区。",
+      "path": "themes/fellow"
+    },
+    {
+      "id": "baratza",
+      "styleSlug": "serviceable-coffee-tools",
+      "aliases": ["baratza", "serviceable-coffee-tools", "可维修咖啡", "可维修咖啡工具"],
+      "brand": "Baratza",
+      "displayName": "可维修咖啡工具（Baratza · 对比度治理版）",
+      "sourceUrl": "https://www.baratza.com/en-us",
+      "priceTier": "Encore ESP White $199.95 → $159.96（2026-12-04 US 快照）",
+      "decisionPace": "balanced",
+      "summary": "Graphik Compact、深棕灰与 48px 胶囊 CTA；用双段研磨、维修支持和变体库存支持购买判断。",
+      "path": "themes/baratza"
+    },
+    {
+      "id": "wild-one",
+      "styleSlug": "playful-pet-utility",
+      "aliases": ["wild-one", "wildone", "playful-pet-utility", "彩色宠物出行", "彩色宠物出行风"],
+      "brand": "Wild One",
+      "displayName": "彩色宠物出行风（Wild One · 对比度治理版）",
+      "sourceUrl": "https://wildone.com/",
+      "priceTier": "Oxford / Standard $48 → $38.40（2026-12-04 US 快照）",
+      "decisionPace": "fast",
+      "summary": "Modern Era / Roboto Serif、柔彩色板与 30px 胶囊；尺码、变体、Final Sale 与护理条件同步。",
+      "path": "themes/wild-one"
+    },
+    {
+      "id": "fable-pets",
+      "styleSlug": "considered-pet-function",
+      "aliases": ["fable-pets", "fable", "considered-pet-function", "温和功能宠物", "温和功能宠物风"],
+      "brand": "Fable Pets",
+      "displayName": "温和功能宠物风（Fable Pets · 可读性治理版）",
+      "sourceUrl": "https://fablepets.com/",
+      "priceTier": "Signature Leash Blush / M $49（2026-12-04 US 快照）",
+      "decisionPace": "fast",
+      "summary": "Gelica / Moderat、Raindrop 浅蓝与 4px 控件；用宠物属性筛选和尺寸问答减少选择成本。",
+      "path": "themes/fable-pets"
+    },
+    {
+      "id": "warby-parker",
+      "styleSlug": "blueprint-optical",
+      "aliases": ["warby-parker", "warby", "blueprint-optical", "蓝图光学", "蓝图光学风"],
+      "brand": "Warby Parker",
+      "displayName": "蓝图光学（Warby Parker · 静态证据治理版）",
+      "sourceUrl": "https://www.warbyparker.com/",
+      "priceTier": "Percey Starting at $95（2026-12-04 官方索引；当前 PDP 未直连）",
+      "decisionPace": "slow",
+      "summary": "Blueprint / Ink / Warby Blue / Ivory 与 100px 胶囊；静态 CSS 和官方索引旁证，不冒充当前 PDP 实测。",
+      "path": "themes/warby-parker"
+    },
+    {
+      "id": "ace-and-tate",
+      "styleSlug": "kinetic-optical-retail",
+      "aliases": ["ace-and-tate", "ace and tate", "ace & tate", "kinetic-optical-retail", "电光配镜", "电光配镜零售"],
+      "brand": "Ace & Tate",
+      "displayName": "电光配镜零售（Ace & Tate · 对比度治理版）",
+      "sourceUrl": "https://www.aceandtate.com/nl-en",
+      "priceTier": "Jude Medium Americano from €145 incl. prescription（2026-12-04 NL 快照）",
+      "decisionPace": "slow",
+      "summary": "AmperSans、电光蓝 9999px 胶囊与 48px CTA；以尺寸、镜片分档和配置器连接镜框与处方。",
+      "path": "themes/ace-and-tate"
     }
   ]
 }
