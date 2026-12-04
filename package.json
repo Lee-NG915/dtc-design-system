@@ -23,6 +23,10 @@
     "./themes/cowboy/tokens.json": "./themes/cowboy/tokens.json",
     "./themes/tenways/tokens.css": "./themes/tenways/tokens.css",
     "./themes/tenways/tokens.json": "./themes/tenways/tokens.json",
+    "./themes/tonal/tokens.css": "./themes/tonal/tokens.css",
+    "./themes/tonal/tokens.json": "./themes/tonal/tokens.json",
+    "./themes/speediance/tokens.css": "./themes/speediance/tokens.css",
+    "./themes/speediance/tokens.json": "./themes/speediance/tokens.json",
     "./themes/epig/tokens.css": "./themes/epig/tokens.css",
     "./themes/epig/tokens.json": "./themes/epig/tokens.json",
     "./skills/dtc-theme-audit": "./skills/dtc-theme-audit/SKILL.md"

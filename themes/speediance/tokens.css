@@ -1,0 +1,53 @@
+/* Speediance modular-strength theme · US public-page extraction 2026-12-04 */
+:root,
+[data-dtc-theme="speediance"],
+[data-dtc-theme="modular-strength"] {
+  --dtc-bg-canvas: #ffffff;
+  --dtc-bg-subtle: #f9f7f4;
+  --dtc-bg-surface: #171719;
+  --dtc-bg-promo: #60b3f9;
+  --dtc-bg-inverse: #0e0f12;
+  --dtc-bg-accent: #f35b3d;
+  --dtc-text-primary: #0e0f12;
+  --dtc-text-body: #0e0f12;
+  --dtc-text-muted: #6f6f6f;
+  --dtc-text-inverse: #f9f7f4;
+  --dtc-text-danger: #f35b3d;
+  --dtc-border-subtle: #e8e8e8;
+  --dtc-border-default: #dedede;
+  --dtc-border-strong: #0e0f12;
+  --dtc-focus-ring: #60b3f9;
+  --dtc-font-display: "Helvetica Now Var", "Helvetica Neue", Arial, sans-serif;
+  --dtc-font-body: "Helvetica Now Var", "Helvetica Neue", Arial, sans-serif;
+  --dtc-font-mono: "SF Mono", ui-monospace, Menlo, monospace;
+  --dtc-text-h1-size: 36px;
+  --dtc-text-h1-lh: 1.2;
+  --dtc-text-h2-size: 44px;
+  --dtc-text-h2-lh: 1.2;
+  --dtc-text-h2-ls: normal;
+  --dtc-text-body-size: 16px;
+  --dtc-text-body-lh: 1.5;
+  --dtc-text-cta-size: 16px;
+  --dtc-text-cta-ls: normal;
+  --dtc-radius-button: 50px;
+  --dtc-radius-input: 12px;
+  --dtc-radius-card: 20px;
+  --dtc-radius-modal: 20px;
+  --dtc-radius-badge: 999px;
+  --dtc-radius-swatch: 50%;
+  --dtc-container-max: 1440px;
+  --dtc-section-gap: 64px;
+  --dtc-card-gap: 20px;
+  --dtc-header-height: 80px;
+  --dtc-announcement-height: 38px;
+  --dtc-btn-height-sm: 44px;
+  --dtc-btn-height-md: 50px;
+  --dtc-btn-height-lg: 55px;
+  --dtc-btn-weight: 700;
+  --dtc-input-height: 47px;
+  --dtc-accordion-row-height: 56px;
+  --dtc-input-border-top: 1px solid var(--dtc-border-default);
+  --dtc-input-border-right: 1px solid var(--dtc-border-default);
+  --dtc-input-border-left: 1px solid var(--dtc-border-default);
+  --dtc-input-border-bottom: 1px solid var(--dtc-border-default);
+}

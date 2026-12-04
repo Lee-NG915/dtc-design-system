@@ -67,6 +67,32 @@ const BRANDS: BrandCardItem[] = [
     swatches: ["#FFFFFF", "#F4F8FC", "#3377FF", "#15182A", "#000000"],
     storyHref: "?path=/story/tenways-foundations--design-system-specimen",
   },
+  {
+    name: "Tonal",
+    tagline: "力量服务化 · 配件、会员、安装与交付成本的跨页接力",
+    platform: "Shopify",
+    priceTier: "Tonal 2 $3,095 + Essentials $495",
+    fontDisplay: '"GT Extended", "Helvetica Neue", Arial, sans-serif',
+    fontLabel: "GT Extended · GT America",
+    canvasBg: "#FFFFFF",
+    inkColor: "#1C1C1A",
+    radiusLabel: "10px / 12px / 胶囊",
+    swatches: ["#FFFFFF", "#F8F0E6", "#80FFBA", "#353534", "#1C1C1A"],
+    storyHref: "?path=/story/tonal-foundations--design-system-specimen",
+  },
+  {
+    name: "Speediance",
+    tagline: "模块力量 · 套餐、Care、赠品与大件配送边界",
+    platform: "Shopify",
+    priceTier: "GM3 Core $3,489（US 快照）",
+    fontDisplay: '"Helvetica Now Var", "Helvetica Neue", Arial, sans-serif',
+    fontLabel: "Helvetica Now Var · 可变字族",
+    canvasBg: "#FFFFFF",
+    inkColor: "#0E0F12",
+    radiusLabel: "20px / 50px / 100px",
+    swatches: ["#FFFFFF", "#F9F7F4", "#60B3F9", "#F35B3D", "#0E0F12"],
+    storyHref: "?path=/story/speediance-foundations--design-system-specimen",
+  },
 ];
 
 const FUNNEL_PILLARS = [

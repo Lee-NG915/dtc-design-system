@@ -1,0 +1,43 @@
+import { Meta, Unstyled } from "@storybook/blocks";
+import { BrandDossierView } from "../../shared/BrandDossierView";
+
+<Meta title="Speediance/品牌档案" parameters={{ brand: "speediance" }} />
+
+<Unstyled>
+  <BrandDossierView
+    brandName="Speediance" url="speediance.com" platform="Shopify"
+    positioning="落地式智能力量训练设备，以型号与套餐、可选 Care、赠品、免安装和试用服务支持决策。"
+    priceTier="GM3 Core $3,489 · Studio $3,739 · Station $4,079（2026-12-04 快照）"
+    accentBg="#0E0F12" accentInk="#F9F7F4"
+    culture={{
+      archetype: "可折叠智能训练 · 套餐化硬件",
+      origin: "公开 Store 与 PDP 围绕 Gym Monster、Gym Nano、VeloNix 及不同训练套餐组织产品。",
+      ethos: "以免打孔、可折叠、数字阻力与训练内容减少家庭健身房的空间和安装门槛。",
+      targetFeeling: "设备能力容易理解，套餐和赠品清楚，同时需要主动核对 Care 与大件配送范围。",
+    }}
+    expressions={[
+      { principle: "单一可变字族与高圆角 CTA", mechanism: "Helvetica Now Var 统一正文与标题，#0E0F12 / #F9F7F4 为主，#60B3F9 和 #F35B3D 用于行动与促销。", userFeeling: "型号、价格与主行动在高密度参数页里保持较高辨识度。" },
+      { principle: "套餐与 Care 分层", mechanism: "PDP 先选 Core / Studio / Station，再呈现 3-Year / 4-Year Care；抽象组件不把 Care 混入套餐基础价。", userFeeling: "用户能分别判断设备内容和服务保障，不把可选服务误认为必需配件。" },
+      { principle: "赠品与配送边界", mechanism: "Cart / Checkout 先列主商品，再列 Smart Scale、Exercise Belt、Skiing Handles；物流政策将标准大件配送限定为 Threshold Delivery。", userFeeling: "主商品确认保持优先，同时能理解免安装不等于包入户或包安装。" },
+    ]}
+    highlights={[
+      "本目录是公开 Tokens 的抽象设计系统，不是 Speediance 原站副本。",
+      "Homepage、Store、PDP、正常加购 Cart、Checkout 第一步均已覆盖；账户路由遇到验证页并标为 limited。",
+      "GM3 Schema 包含 ProductGroup、Offer、AggregateRating、MerchantReturnPolicy 与 OfferShippingDetails。",
+    ]}
+    caveats={[
+      "PDP 曾显示 4-Year Care 与 $3,848.10，本次 Cart / Checkout 为 $3,489 且无 Care；需人工复查状态传递。",
+      "零持续订阅费的首页表述明确指向 Gym Monster Ultra，不能直接外推为 GM3 的已核实承诺。",
+      "30 天退货需 RMA、原包装和完整附件；非质量原因的包装、人工与物流费用可能由客户承担。",
+      "免安装不等于入户安装；标准大件免运费只含 Threshold Delivery。",
+    ]}
+    coverage={[
+      { page: "Homepage", route: "/", status: "verified", statusLabel: "已实测", findings: "单一可变字族、蓝黑促销、30 天试用与不同型号的适用语境。" },
+      { page: "PLP", route: "/pages/store", status: "verified", statusLabel: "Store 已实测", findings: "多产品分类与型号入口，Tokens 和双端截图留存。" },
+      { page: "PDP", route: "/products/speediance-gym-monster-3", status: "verified", statusLabel: "已实测", findings: "Core / Studio / Station、Care、赠品、免安装与完整 ProductGroup Schema。" },
+      { page: "Cart", route: "/cart", status: "verified", statusLabel: "正常加购后实测", findings: "主商品第一行，3 件赠品随后，合计 $3,489。" },
+      { page: "Checkout", route: "speediance.com/checkouts/", status: "verified", statusLabel: "已到第一步", findings: "合计 $3,489、节省 $229.98；未填地址。" },
+      { page: "Account", route: "/account/login", status: "limited", statusLabel: "验证边界", findings: "遇到连接验证页，未绕过；账户内部功能未覆盖。" },
+    ]}
+  />
+</Unstyled>

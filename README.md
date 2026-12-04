@@ -18,6 +18,8 @@
 | `epig` | `epig-editorial` / `米白深苔风` | **E-pig 原创基准**（移动端 89 分 / 451KB） | 米白 `#FAF7EF` 配深苔绿 `#495133 / #28301C`，物理分栏不压图，兼顾质感与转化 |
 | `cowboy` | `connected-minimal` / `联网极简风` | **Cowboy**（Cruiser €3,299 样本） | 单一 SuisseIntl、黑白灰与 8px/胶囊几何；适合精选 SKU、试骑与交付信息跨页接力 |
 | `tenways` | `urban-value` / `城市参数风` | **TENWAYS US**（CGO600 Pro $1,599 促销样本） | Plus Jakarta Sans、蓝黑层级与 24px CTA；适合参数对比、服务伙伴与主商品优先的赠品分组 |
+| `tonal` | `strength-service` / `力量服务化风` | **Tonal**（Tonal 2 $3,095 + Essentials $495 快照） | GT Extended / GT America 字族分工；适合配件、会员、安装和空间验收的服务化硬件 |
+| `speediance` | `modular-strength` / `模块力量风` | **Speediance US**（GM3 Core $3,489 快照） | Helvetica Now Var、蓝橙行动色与高圆角；适合套餐、Care、赠品和大件配送边界 |
 
 ---
 
@@ -75,7 +77,9 @@ dtc-design-system/
 │   ├── albany-park/              # tokens.css · tokens.json · audit-rules.json · guidelines.md
 │   ├── epig/                     # tokens.css · tokens.json · audit-rules.json · guidelines.md
 │   ├── cowboy/                   # 城市联网极简主题 + 交付接力规范
-│   └── tenways/                  # 城市参数主题 + 主商品优先赠品分组规范
+│   ├── tenways/                  # 城市参数主题 + 主商品优先赠品分组规范
+│   ├── tonal/                    # 力量服务化主题 + 配件会员安装成本接力
+│   └── speediance/               # 模块力量主题 + 套餐 Care 与大件配送边界
 ├── skills/dtc-theme-audit/       # 随包分发的通用 Agent Skill + 0 依赖 audit-project.mjs
 ├── src/                          # Storybook 博物馆源码（overview / shared / components / brands）
 └── .storybook/                   # Storybook 与 Chromatic 配置（完全不受 themes/ 与 skills/ 影响）

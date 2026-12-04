@@ -1,0 +1,42 @@
+import { Meta, Unstyled } from "@storybook/blocks";
+import { BrandDossierView } from "../../shared/BrandDossierView";
+
+<Meta title="Tonal/品牌档案" parameters={{ brand: "tonal" }} />
+
+<Unstyled>
+  <BrandDossierView
+    brandName="Tonal" url="tonal.com" platform="Shopify"
+    positioning="墙面式智能力量训练系统，以数字阻力、会员训练内容、配件与专业安装组成完整服务。"
+    priceTier="Tonal 2 $3,095 · Essentials $495 · Membership $59.95/月（2026-12-04 快照）"
+    accentBg="#1C1C1A" accentInk="#FFFFFF"
+    culture={{
+      archetype: "墙面智能训练 · 服务化硬件",
+      origin: "公开页面把设备、训练内容、配件和专业安装组织在同一购买路径中。",
+      ethos: "用会员内容、Smart View 与配件方案持续扩展一台墙面设备的训练能力。",
+      targetFeeling: "节省空间、训练有指导，同时能提前理解会员、配件和安装成本。",
+    }}
+    expressions={[
+      { principle: "GT 字族分工与暖色促销", mechanism: "GT Extended 承担展示标题，GT America 承担正文；#1C1C1A 主墨搭配 #F8F0E6 与 #80FFBA。", userFeeling: "设备图和价格保持清晰，促销色只用于当前行动与节省信息。" },
+      { principle: "配件与会员在购买区显性化", mechanism: "PDP 同屏展示 Essentials +$495、Ultimate +$595、会员 $59.95/月与 12 个月承诺。", userFeeling: "用户不需要到安装后才第一次发现完整功能和内容的成本。" },
+      { principle: "安装从商品延伸到空间", mechanism: "PDP 给安装起价与通常周期，Installation 页面补墙面、插座、空间调查和预约。", userFeeling: "购买前可以先判断家中墙面和空间是否适配，而非只决定是否喜欢设备。" },
+    ]}
+    highlights={[
+      "本目录是公开 Tokens 的抽象设计系统，不是 Tonal 原站副本。",
+      "Homepage、配件 PLP、PDP、正常加购 Cart、Checkout 第一步和 Shopify Account 均已覆盖。",
+      "PDP JSON-LD 包含 Product、Offer、FAQPage 与 BreadcrumbList；会员和安装在 PDP 有明确文本。",
+    ]}
+    caveats={[
+      "Cart / Checkout 第一步合计 $3,590，只含机器与 Essentials；会员和安装不并入当前摘要。",
+      "安装 $295 是起价，最终费用与配送仍需地址确认；本研究未填写地址或提交订单。",
+      "价格、促销和交付承诺有时效性；性能结论仅以保存的原始报告为准。",
+    ]}
+    coverage={[
+      { page: "Homepage", route: "/", status: "verified", statusLabel: "已实测", findings: "GT 字族、促销与设备场景，会员和安装入口可见。" },
+      { page: "PLP", route: "/collections/performance-shop", status: "verified", statusLabel: "配件 PLP 已实测", findings: "配件与性能商品列表；/collections/all 直接跳转 Tonal 2，不虚构整机 PLP。" },
+      { page: "PDP", route: "/products/tonal-2", status: "verified", statusLabel: "已实测", findings: "Buy / Rent、配件、会员、安装、Product + FAQ Schema。" },
+      { page: "Cart", route: "/cart", status: "verified", statusLabel: "正常加购后实测", findings: "Tonal 2 + Essentials 合计 $3,590，机器和配件分行。" },
+      { page: "Checkout", route: "tonal.com/checkouts/", status: "verified", statusLabel: "已到第一步", findings: "订单摘要仍为 $3,590；未填地址，最终安装与运费未展开。" },
+      { page: "Account", route: "/account/login", status: "verified", statusLabel: "已到登录页", findings: "跳转 Shopify Customer Account；未登录或提交个人信息。" },
+    ]}
+  />
+</Unstyled>
