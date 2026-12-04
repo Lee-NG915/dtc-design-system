@@ -20,6 +20,7 @@
   --ds-bg-inverse: var(--ds-p-ink);
   --ds-bg-accent: var(--ds-p-ink);
   --ds-bg-promo: var(--ds-p-ink);
+  --ds-text-promo: #ffffff;
   --ds-text-primary: var(--ds-p-ink);
   --ds-text-body: var(--ds-p-ink);
   --ds-text-muted: var(--ds-p-muted);

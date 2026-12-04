@@ -1,0 +1,25 @@
+{
+  "themeId": "nothing",
+  "brand": "Nothing",
+  "rules": {
+    "maxWebfonts": 2,
+    "maxFontWeights": 3,
+    "requireSingleH1": true,
+    "requireH1LargerThanH2": true,
+    "allowedButtonRadiiPx": [4, 6],
+    "maxDistinctButtonRadii": 2,
+    "maxHeaderLinksVisible": 6,
+    "forbidZeroSecondPopup": true,
+    "forbidPromoRedInPrimaryCanvas": true,
+    "forbidHardcodedNeonColors": false,
+    "minButtonHeightPx": 40,
+    "maxMobilePayloadKiB": 2500
+  },
+  "businessFit": {
+    "idealFor": ["消费电子与声学硬件 DTC", "强调工业设计、参数透明与极客社区的 $200–$600 旗舰单品", "Shopify Hydrogen / 轻 CSS 架构站"],
+    "cautionFor": [
+      { "profile": "依赖自然搜索与 Google Shopping 的新品牌", "warning": "切勿照搬原站缺失 Product JSON-LD 与 95% 图片缺 alt 的做法，必须补齐结构化数据。" },
+      { "profile": "多地区跨境流量", "warning": "避免 Cookie 与地区跳转双层弹窗同时阻塞首屏，地区切换改为顶部非阻塞提示条。" }
+    ]
+  }
+}

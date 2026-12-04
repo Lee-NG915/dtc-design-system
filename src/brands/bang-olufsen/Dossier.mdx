@@ -1,0 +1,45 @@
+import { Meta, Unstyled } from "@storybook/blocks";
+import { BrandDossierView } from "../../shared/BrandDossierView";
+
+<Meta title="Bang & Olufsen/品牌档案" parameters={{ brand: "bang-olufsen" }} />
+
+<Unstyled>
+  <BrandDossierView
+    brandName="Bang & Olufsen"
+    url="www.bang-olufsen.com/en/us"
+    platform="自研 Next.js Pages Router + 边缘 CDN"
+    positioning="1925 年创立于丹麦的高端声学与家居影音奢华品牌，以极度克制的单字族暖象牙画廊视觉承接 $2,200+ 旗舰硬件决策。"
+    priceTier="Beoplay H100 From $2,200（2026-12-03 US 站实测样本）"
+    accentBg="#191817"
+    accentInk="#FCFAEE"
+    culture={{
+      archetype: "北欧百年声学静奢 · 工业材质画廊",
+      origin: "官网自述 Iconic quality since 1925，核心叙事围绕声学工程、阳极氧化铝/皮革材质工艺与长期可维修的模块化耐久设计。",
+      ethos: "彻底远离促销弹窗与折扣喧嚣，用单字族、暖象牙留白与 14px 宽字距微标题，把 90% 的首屏空间留给产品材质微距光影。",
+      targetFeeling: "沉静、笃定、博物馆展陈感，让 $2,200 的价格看起来顺理成章而非被推销。",
+    }}
+    expressions={[
+      { principle: "反向克制的 14px 旗舰 H1", mechanism: "Beoplay H100 PDP 的 H1 仅用 14px（移动端 12px）全大写 + 1.7px 字距轻置于顶部，48px 留给下方叙事 H2，拒绝用超大卖点字压住产品。", userFeeling: "像进入美术馆看展品铭牌，视觉重心完全落在耳机工艺细节上。" },
+      { principle: "单字族纪律 + 暖炭黑/暖象牙配色", mechanism: "全站主力字体统一为定制无衬线 BeoSupreme（开源回退 Lexend Deca），主色板锁定 #191817 与 #FCFAEE，无高饱和促销红黄污染。", userFeeling: "跨页切换高度统一，自带欧洲奢侈品目录的温润秩序感。" },
+      { principle: "40px 全圆胶囊 + 50% 材质色卡", mechanism: "所有主操作（Shop / Subscribe）采用 40px 全圆胶囊按钮，材质切换用 25px 50% 圆形色卡（配 #ACA69F 细边），底栏只保留价格与单一 Shop CTA。", userFeeling: "圆润克制的手感呼应铝材与羊皮触感，首屏零焦虑转化。" },
+    ]}
+    highlights={[
+      "边缘缓存与图片工程堪称教科书级：实测根文档 TTFB 仅 70ms，整页高清奢品视觉图片总计仅 230.7 KiB（24 张）。",
+      "完整输出 WebSite + Product JSON-LD 结构化数据，PDP 保持严格单 H1，移动端仅加载 1 个主力字体文件。",
+      "本目录基于公开页面 Tokens 抽象，同时在治理规则中重点补齐 JS Bundle 预算控制，避免重蹈原站大包覆辙。",
+    ]}
+    caveats={[
+      "2026-12-03 Chrome Lighthouse 13.6 移动端实测：Performance 仅 36、LCP 28.6s、TBT 880ms、总传输 6,339 KiB。",
+      "抓包定位核心瓶颈：Next.js 全局共享脚本 _app.js 单文件高达 2,072.8 KiB（总 JS 4,992 KiB 占全页 78.8%，其中 2,374 KiB 首屏未使用），叠加 Bambuser 视频客服与 3 组 GTM/Ads 脚本，直接毁掉 70ms 边缘速度。",
+      "Accessibility 87 分（存在缺少可访问名称的按钮、标题层级跳级与 tabindex > 0），SEO 92 分（存在不可抓取锚点链接）。",
+    ]}
+    coverage={[
+      { page: "Homepage", route: "/en/us", status: "verified", statusLabel: "已实测", findings: "暗黑全屏视频首屏、#FCFAEE 暖象牙文、40px 胶囊按钮、WebSite/Organization Schema。" },
+      { page: "PLP", route: "/en/us/headphones", status: "verified", statusLabel: "已实测", findings: "All headphones (14) 24px 标题、48px 叙事副标、BeoSupreme + BeoLogue。" },
+      { page: "PDP", route: "/en/us/headphones/beoplay-h100", status: "verified", statusLabel: "已实测", findings: "14px 大写 H1、50% 材质圆卡、FROM $2,200 + Shop 胶囊、完整 Product JSON-LD；单 _app.js 达 2.02MB。" },
+      { page: "Cart", route: "/en/us/cart", status: "verified", statusLabel: "已实测", findings: "#F6F6F6 浅底 + #191817 暖炭黑墨色 + #234923 森林绿状态字色。" },
+      { page: "Checkout", route: "/en/us/checkout", status: "partial", statusLabel: "空车返回 Error 壳页", findings: "空车直访返回站内 Error page 壳页，仅作壳层色彩与 40px 按钮口径校验。" },
+      { page: "Brand Story", route: "/en/us/story/about-bang-and-olufsen", status: "verified", statusLabel: "品牌叙事替代校验", findings: "ICONIC SINCE 1925（14px / 1.7px 字距），与 PDP 保持完全一致的铭牌式排版体系。" },
+    ]}
+  />
+</Unstyled>

@@ -1,0 +1,14 @@
+/* Away editorial-travel · governed public-page abstraction · 2026-12-04 */
+:root, [data-dtc-theme="away"], [data-dtc-theme="editorial-travel"] {
+  --dtc-bg-canvas: #fff; --dtc-bg-subtle: #f2f0ef; --dtc-bg-surface: #fff;
+  --dtc-bg-promo: #721d34; --dtc-bg-inverse: #111; --dtc-bg-accent: #111;
+  --dtc-text-primary: #111; --dtc-text-body: #111; --dtc-text-muted: #5c5c5c; --dtc-text-inverse: #fff;
+  --dtc-text-danger: #d31b3b; --dtc-border-subtle: #eceae8; --dtc-border-default: #d8d5d2; --dtc-border-strong: #111; --dtc-focus-ring: #111;
+  --dtc-font-display: Georgia, "Times New Roman", serif; --dtc-font-body: "Helvetica Neue", Arial, sans-serif; --dtc-font-mono: "SFMono-Regular", Consolas, monospace;
+  --dtc-text-h1-size: clamp(36px, 4.5vw, 56px); --dtc-text-h1-lh: 1.1; --dtc-text-h2-size: 32px; --dtc-text-h2-lh: 1.2; --dtc-text-h2-ls: -0.02em;
+  --dtc-text-body-size: 16px; --dtc-text-body-lh: 1.5; --dtc-text-cta-size: 16px; --dtc-text-cta-ls: .05em;
+  --dtc-radius-button: 80px; --dtc-radius-input: 80px; --dtc-radius-card: 4px; --dtc-radius-modal: 4px; --dtc-radius-badge: 0; --dtc-radius-swatch: 50%;
+  --dtc-container-max: 1440px; --dtc-section-gap: 64px; --dtc-card-gap: 20px; --dtc-header-height: 57px; --dtc-announcement-height: 50px;
+  --dtc-btn-height-sm: 40px; --dtc-btn-height-md: 50px; --dtc-btn-height-lg: 56px; --dtc-btn-weight: 500; --dtc-input-height: 56px; --dtc-accordion-row-height: 56px;
+  --dtc-input-border-top: 1px solid var(--dtc-border-default); --dtc-input-border-right: 1px solid var(--dtc-border-default); --dtc-input-border-left: 1px solid var(--dtc-border-default); --dtc-input-border-bottom: 1px solid var(--dtc-border-default);
+}

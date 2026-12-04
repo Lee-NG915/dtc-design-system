@@ -1,0 +1,45 @@
+import { Meta, Unstyled } from "@storybook/blocks";
+import { BrandDossierView } from "../../shared/BrandDossierView";
+
+<Meta title="Nothing/品牌档案" parameters={{ brand: "nothing" }} />
+
+<Unstyled>
+  <BrandDossierView
+    brandName="Nothing"
+    url="us.nothing.tech"
+    platform="Shopify Hydrogen / Oxygen"
+    positioning="伦敦消费电子设计品牌，以透明工业外壳、点阵视觉识别与硬核声学参数切入 $299–$399 极客旗舰硬件市场。"
+    priceTier="Headphone (1) Pro $399（2026-12-03 US 站实测样本）"
+    accentBg="#040404"
+    accentInk="#FFFFFF"
+    culture={{
+      archetype: "透明工业美学 · 极客硬件社区",
+      origin: "总部位于伦敦，与 Metropolis Studios 联合调音，用透明玻璃视窗、金属切削与实体滚轮建立高辨识度硬件符号。",
+      ethos: "把通常藏在说明书里的声学架构与交互机械感直接摆上舞台，用清晰定价与社区共创拉近硬核玩家距离。",
+      targetFeeling: "冷峻、精准、有机械把玩感，像打开一台专业录音室硬件而非普通消费耳机。",
+    }}
+    expressions={[
+      { principle: "浅灰货架 + 暗黑 PDP 双舞台", mechanism: "首页与列表页采用 #F4F4F4 浅灰底配 #FFFFFF 卡片，进入 Headphone (1) Pro 详情页整页切入 #181818 / #040404 暗黑点阵舞台。", userFeeling: "浏览期清爽高效，进入旗舰单品后瞬间聚焦透明耳机材质与工业细节。" },
+      { principle: "4px 硬朗微圆角与信号黄提示", mechanism: "全站按钮与输入框稳定使用 4px 圆角，顶部 UNIDAYS 促销条与激活态点缀 #FFC700 信号黄，视觉秩序接近工业仪器面板。", userFeeling: "信息边界清晰、不甜腻，符合极客音频硬件的产品气质。" },
+      { principle: "底部固定工业购买条", mechanism: "桌面端与移动端 PDP 底部常驻深灰/深黑悬浮栏，直接集成点阵型号、$399 价格、颜色切换与白色主购买按钮。", userFeeling: "长图滚动看参数时随时可加购，减少来回翻顶的决策阻力。" },
+    ]}
+    highlights={[
+      "基于 Shopify Hydrogen / Oxygen 构建，全站 CSS 传输体积仅 20.9 KiB（3 个文件），核心 Oxygen 主包仅 305.7 KiB。",
+      "2026-12-03 Chrome Lighthouse 13.6 移动端实测：Performance 50、Accessibility 100（满分）、SEO 100、CLS 0.02。",
+      "本目录为公开页面 Tokens 的治理抽象版，保留工业点阵几何骨架，同时收敛原站过多字体与弹窗干扰。",
+    ]}
+    caveats={[
+      "实测 PDP 完全缺失 application/ld+json（0 条 Product Schema），不利于 Google 购物富结果与 AI 搜索商品引用。",
+      "跨区首屏同时叠加 Cookie 同意窗与地区跳转双层遮罩；PDP 存在 3 个 H1，且桌面端 60 张图片中有 57 张缺失 alt。",
+      "主站加载 6 套字体（登录页再切 Inter），叠加反欺诈、隐私 SDK、Meta/TikTok 像素与 98 张图（1.38MB），拉长移动端 LCP 至 18.3s。",
+    ]}
+    coverage={[
+      { page: "Homepage", route: "/", status: "verified", statusLabel: "已实测", findings: "#F4F4F4 浅灰底、#FFC700 信号黄按钮、4px/6px 圆角、6 套 Webfont。" },
+      { page: "PLP", route: "/collections/headphones", status: "verified", statusLabel: "已实测", findings: "40px Ndot-Regular 大写分类标，筛选入口简洁。" },
+      { page: "PDP", route: "/products/headphone-1-pro", status: "verified", statusLabel: "已实测", findings: "#181818 暗黑舞台 + 底部固定购买条；检出 3 个 H1、0 条 JSON-LD、57/60 图缺 alt。" },
+      { page: "Cart", route: "/cart", status: "verified", statusLabel: "已实测", findings: "回到 #F4F4F4 浅灰画布，延续 4px/6px 几何组件规范。" },
+      { page: "Checkout", route: "/checkout", status: "partial", statusLabel: "空车返回 404 壳页", findings: "未登录空车直访返回站内 404 壳页，仅做壳层色彩/圆角校准。" },
+      { page: "Account", route: "account.nothing.tech", status: "verified", statusLabel: "已到达登录页", findings: "跳转独立账户域，字体切换为 Inter Variable + NType82，未提交账号信息。" },
+    ]}
+  />
+</Unstyled>

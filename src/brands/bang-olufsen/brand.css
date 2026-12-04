@@ -1,0 +1,59 @@
+/* Bang & Olufsen — extracted 2026-12-03 from www.bang-olufsen.com/en/us (6-page funnel CDP). */
+[data-brand="bang-olufsen"] {
+  /* Tier 1: Primitives */
+  --ds-p-white: #ffffff;
+  --ds-p-ivory: #fcfaee;
+  --ds-p-subtle: #f6f6f6;
+  --ds-p-charcoal: #191817;
+  --ds-p-ink: #000000;
+  --ds-p-muted: #555555;
+  --ds-p-stone: #aca69f;
+  --ds-p-border: #d8d4cb;
+  --ds-p-forest: #234923;
+  --ds-p-slate: #26333f;
+
+  /* Tier 2: Semantic */
+  --ds-font-display: "BeoSupreme", "Lexend Deca", "Helvetica Neue", Arial, sans-serif;
+  --ds-font-body: "BeoSupreme", "Lexend Deca", "Helvetica Neue", Arial, sans-serif;
+  --ds-font-mono: "SF Mono", ui-monospace, Menlo, monospace;
+  --ds-bg-canvas: var(--ds-p-ivory);
+  --ds-bg-subtle: var(--ds-p-subtle);
+  --ds-bg-surface: var(--ds-p-white);
+  --ds-bg-inverse: var(--ds-p-charcoal);
+  --ds-bg-accent: var(--ds-p-charcoal);
+  --ds-bg-promo: var(--ds-p-charcoal);
+  --ds-text-promo: #ffffff;
+  --ds-text-primary: var(--ds-p-charcoal);
+  --ds-text-body: var(--ds-p-charcoal);
+  --ds-text-muted: var(--ds-p-muted);
+  --ds-text-inverse: var(--ds-p-ivory);
+  --ds-text-danger: #8b2e2e;
+  --ds-border-subtle: #ebe7dc;
+  --ds-border-default: var(--ds-p-border);
+  --ds-border-strong: var(--ds-p-charcoal);
+  --ds-focus-ring: var(--ds-p-charcoal);
+
+  /* Tier 3: Components */
+  --ds-radius-none: 0px;
+  --ds-radius-button: 40px;
+  --ds-radius-input: 3px;
+  --ds-radius-card: 0px;
+  --ds-radius-badge: 40px;
+  --ds-radius-swatch: 50%;
+  --ds-btn-font-weight: 500;
+  --ds-btn-letter-spacing: 0.1px;
+  --ds-btn-outline-width: 1.5px;
+  --ds-btn-padding-md: 8px 32px;
+  --ds-btn-height-sm: 40px;
+  --ds-btn-height-md: 44px;
+  --ds-btn-height-lg: 48px;
+  --ds-input-border-top: 1px solid var(--ds-p-border);
+  --ds-input-border-right: 1px solid var(--ds-p-border);
+  --ds-input-border-left: 1px solid var(--ds-p-border);
+  --ds-input-border-bottom: 1px solid var(--ds-p-charcoal);
+  --ds-input-padding: 12px 14px;
+  --ds-input-height: 48px;
+  --ds-header-height: 76px;
+  --ds-announcement-height: 32px;
+  --ds-shadow-overlay: 0 18px 42px rgba(25, 24, 23, 0.14);
+}

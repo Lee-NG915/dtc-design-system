@@ -40,6 +40,7 @@ export interface BrandFunnelData {
     basePrices?: Record<"80\"" | "90\"" | "100\"", number>;
     variants?: Array<{ id: string; label: string; unitPrice: number }>;
     defaultVariantId?: string;
+    defaultSwatchId?: string;
     variantLabel?: string;
     swatchLabel?: string;
     secondaryCtaLabel?: string;
@@ -110,7 +111,7 @@ export const FunnelHomepageHeader: React.FC<{
           style={{
             height: "var(--ds-announcement-height)",
             background: "var(--ds-bg-promo)",
-            color: "var(--ds-text-primary)",
+            color: "var(--ds-text-promo, var(--ds-text-primary))",
             fontSize: 12,
             letterSpacing: "0.06em",
             display: "flex",
@@ -357,7 +358,7 @@ export const FunnelProductPDP: React.FC<{ data: BrandFunnelData }> = ({
     { id: '90"', label: '90"', unitPrice: pdpSpecs.basePrices!['90"'] },
     { id: '100"', label: '100"', unitPrice: pdpSpecs.basePrices!['100"'] },
   ];
-  const [swatch, setSwatch] = useState(pdpSpecs.swatches[0].id);
+  const [swatch, setSwatch] = useState(pdpSpecs.defaultSwatchId ?? pdpSpecs.swatches[0].id);
   const [variantId, setVariantId] = useState(
     pdpSpecs.defaultVariantId ?? variants[1]?.id ?? variants[0].id,
   );

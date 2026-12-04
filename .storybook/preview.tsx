@@ -6,6 +6,10 @@ import "../src/brands/maiden-home/brand.css";
 import "../src/brands/albany-park/brand.css";
 import "../src/brands/cowboy/brand.css";
 import "../src/brands/tenways/brand.css";
+import "../src/brands/nothing/brand.css";
+import "../src/brands/bang-olufsen/brand.css";
+import "../src/brands/away/brand.css";
+import "../src/brands/monos/brand.css";
 
 const docsTheme = create({
   base: "light",
@@ -97,6 +101,14 @@ const preview: Preview = {
           ["品牌档案", "基础规范", "基础组件", "电商漏斗页"],
           "TENWAYS",
           ["品牌档案", "基础规范", "基础组件", "电商漏斗页"],
+          "Nothing",
+          ["品牌档案", "基础规范", "基础组件", "电商漏斗页"],
+          "Bang & Olufsen",
+          ["品牌档案", "基础规范", "基础组件", "电商漏斗页"],
+          "Away",
+          ["品牌档案", "基础规范", "基础组件", "电商漏斗页"],
+          "Monos",
+          ["品牌档案", "基础规范", "基础组件", "电商漏斗页"],
         ],
       },
     },
@@ -113,6 +125,10 @@ const preview: Preview = {
           { value: "albany-park", title: "Albany Park" },
           { value: "cowboy", title: "Cowboy" },
           { value: "tenways", title: "TENWAYS" },
+          { value: "nothing", title: "Nothing" },
+          { value: "bang-olufsen", title: "Bang & Olufsen" },
+          { value: "away", title: "Away" },
+          { value: "monos", title: "Monos" },
         ],
         dynamicTitle: true,
       },

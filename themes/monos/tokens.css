@@ -1,0 +1,14 @@
+/* Monos considered-travel · governed public-page abstraction · 2026-12-04 */
+:root, [data-dtc-theme="monos"], [data-dtc-theme="considered-travel"] {
+  --dtc-bg-canvas: #fff; --dtc-bg-subtle: #f7f7f7; --dtc-bg-surface: #f9f5f0;
+  --dtc-bg-promo: #f9f5f0; --dtc-bg-inverse: #4d4d4d; --dtc-bg-accent: #4d4d4d;
+  --dtc-text-primary: #4d4d4d; --dtc-text-body: #4d4d4d; --dtc-text-muted: #646464; --dtc-text-inverse: #fff;
+  --dtc-text-danger: #8f352b; --dtc-border-subtle: #ededed; --dtc-border-default: #ddd; --dtc-border-strong: #4d4d4d; --dtc-focus-ring: #4d4d4d;
+  --dtc-font-display: Cabin, "Helvetica Neue", Arial, sans-serif; --dtc-font-body: Vollkorn, Georgia, serif; --dtc-font-mono: "SFMono-Regular", Consolas, monospace;
+  --dtc-text-h1-size: clamp(30px, 3.5vw, 36px); --dtc-text-h1-lh: 1.1; --dtc-text-h2-size: 24px; --dtc-text-h2-lh: 1.38; --dtc-text-h2-ls: .02em;
+  --dtc-text-body-size: 14px; --dtc-text-body-lh: 1.6; --dtc-text-cta-size: 12px; --dtc-text-cta-ls: .14em;
+  --dtc-radius-button: 0; --dtc-radius-input: 2px; --dtc-radius-card: 0; --dtc-radius-modal: 0; --dtc-radius-badge: 0; --dtc-radius-swatch: 50%;
+  --dtc-container-max: 1440px; --dtc-section-gap: 64px; --dtc-card-gap: 20px; --dtc-header-height: 61px; --dtc-announcement-height: 40px;
+  --dtc-btn-height-sm: 39px; --dtc-btn-height-md: 48px; --dtc-btn-height-lg: 62px; --dtc-btn-weight: 700; --dtc-input-height: 48px; --dtc-accordion-row-height: 61px;
+  --dtc-input-border-top: 1px solid var(--dtc-border-default); --dtc-input-border-right: 1px solid var(--dtc-border-default); --dtc-input-border-left: 1px solid var(--dtc-border-default); --dtc-input-border-bottom: 1px solid var(--dtc-border-default);
+}

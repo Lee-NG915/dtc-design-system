@@ -1,0 +1,31 @@
+import { Meta, Unstyled } from "@storybook/blocks";
+import { BrandDossierView } from "../../shared/BrandDossierView";
+
+<Meta title="Monos/品牌档案" parameters={{ brand: "monos" }} />
+<Unstyled>
+  <BrandDossierView
+    brandName="Monos"
+    url="monos.com"
+    platform="Shopify Theme"
+    positioning="以极简旅行器材、箱体系列与功能差异组织商品；本次对照标准 Classic Carry-On，不把 Pro 的前置口袋混入同款价格。"
+    priceTier="Carry-On $234 / 原价 $275；Carry-On Pro $251 / 原价 $295（2026-12-04 US 促销快照）"
+    accentBg="#4D4D4D"
+    accentInk="#FFFFFF"
+    culture={{ archetype: "克制、功能分层的旅行目录", origin: "公开 PLP 将 Classic、Hybrid、Expandable、Aluminum 分区，并提供 Compare Luggage 比较区块。", ethos: "Cabin 标题与 Vollkorn 正文形成理性目录和编辑说明的混排，颜色与型号直接围绕购买区展开。", targetFeeling: "能按功能和尺寸做选择，而不是只被箱体颜色吸引。" }}
+    expressions={[
+      { principle: "Cabin + Vollkorn 双字族", mechanism: "PLP H1 为 Cabin 36/39.6px、字重 500；卡片 H2 为 24/33.3px；正文使用 Vollkorn 14/22.4px。", userFeeling: "分类像产品目录，长说明更像杂志注释。" },
+      { principle: "直角控件 + 圆形颜色样本", mechanism: "主按钮以 #4D4D4D 灰黑底与 0px 圆角为主，色卡采用 50% 圆形；搜索输入框仅 2px 微圆角。", userFeeling: "视觉克制，功能差异比装饰更突出。" },
+      { principle: "把产品比较拉到 PLP", mechanism: "同页列出 Classic、Front pocket、Expandable、Zipperless、Aluminum 等产品分区，并出现 Compare Luggage。", userFeeling: "在打开多个 PDP 前就能建立型号差异的初步框架。" },
+    ]}
+    highlights={["PLP 快照检出 Carry-On 14 色、Carry-On Pro 14 色及 Compare Luggage；促销价与原价同时可见。", "PDP 快照 Lighthouse 13.7.0 移动端 Performance 18、Accessibility 89、SEO 92，LCP 5.5s、TBT 891ms、CLS 0.533。", "主题包使用 #F9F5F0 / #ECF5F7 / #4D4D4D；原站 #808080 弱正文不直接复制，治理为 #646464。"]}
+    caveats={["无 variant 的一次移动采集显示 SOLD OUT；带 variant 复核后为 Desert Taupe、ADD TO CART 与 10 left in stock。视频与报价必须写清颜色、变体与采样日期。", "Lighthouse 报告存在加载过慢警告；Performance 18 与 CLS 0.533 仅代表本次测试，不能外推所有访客。", "桌面账户采集遇到连接验证，未绕过；退换政策以 FAQ 真实锚点为准，不用猜测的 /pages/returns URL。", "100 天试用要求在家全新未使用、原包装与清晰照片；本次 FAQ 标准条款写明退货从退款中扣 $25。"]}
+    coverage={[
+      { page: "Homepage", route: "/", status: "verified", statusLabel: "已实测", findings: "Cabin 24px 卡片标题、白底、灰黑控件与促销入口。" },
+      { page: "PLP", route: "/collections/carry-on-luggage", status: "verified", statusLabel: "已实测", findings: "36px H1；系列分区、价格、颜色数与 Compare Luggage。" },
+      { page: "PDP", route: "/products/carry-on", status: "verified", statusLabel: "已实测", findings: "价格、型号、颜色、库存、保修/试用与官方 Lighthouse 报告。" },
+      { page: "Cart", route: "/cart", status: "verified", statusLabel: "空车已实测", findings: "白底与 #4D4D4D 控件；未将演示购物车当作真实订单。" },
+      { page: "Checkout", route: "/checkout", status: "partial", statusLabel: "空车壳层", findings: "桌面检出 Checkout 壳层，移动样本重定向首页；未提交资料。" },
+      { page: "Account", route: "/account/login", status: "partial", statusLabel: "分端结果不同", findings: "移动端邮箱登录；桌面出现连接验证，未绕过。" },
+    ]}
+  />
+</Unstyled>

@@ -1,0 +1,1 @@
+{"theme":"away","thresholds":{"maxH1":1,"minBodyFontSize":16,"minTouchTarget":44,"maxWebfontFamilies":3},"required":["Product JSON-LD","canonical","image alt","visible dimensions","trial and warranty conditions"],"forbid":["uncited price","session URL in public evidence","blank screenshot used as proof"]}

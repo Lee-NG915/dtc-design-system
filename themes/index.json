@@ -60,6 +60,54 @@
       "decisionPace": "balanced",
       "summary": "Plus Jakarta Sans、蓝黑高对比与 24px CTA，以参数对比、服务伙伴和主商品优先的赠品分组组织购买路径。",
       "path": "themes/tenways"
+    },
+    {
+      "id": "nothing",
+      "styleSlug": "industrial-dot",
+      "aliases": ["nothing", "industrial-dot", "工业点阵", "工业点阵极客风"],
+      "brand": "Nothing",
+      "displayName": "工业点阵极客风（Nothing · 治理洁净版）",
+      "sourceUrl": "https://us.nothing.tech/",
+      "priceTier": "$299 – $399（Headphone (1) Pro 样本）",
+      "decisionPace": "fast",
+      "summary": "浅灰货架 #F4F4F4 配暗黑 PDP 舞台 #181818、4px 工业微圆角与 #FFC700 信号黄；收敛原站 6 字族并补齐单 H1 与 Product Schema 规则。",
+      "path": "themes/nothing"
+    },
+    {
+      "id": "bang-olufsen",
+      "styleSlug": "nordic-acoustic",
+      "aliases": ["bang-olufsen", "bo", "nordic-acoustic", "北欧声学", "北欧声学静奢风"],
+      "brand": "Bang & Olufsen",
+      "displayName": "北欧声学静奢风（Bang & Olufsen · 性能治理版）",
+      "sourceUrl": "https://www.bang-olufsen.com/en/us",
+      "priceTier": "From $2,200（Beoplay H100 样本）",
+      "decisionPace": "slow",
+      "summary": "暖象牙 #FCFAEE 配暖炭黑 #191817、Lexend Deca 单字族与 40px 全圆胶囊，保留 70ms 边缘与 230KB 图片标准并约束全局 JS 拆包预算。",
+      "path": "themes/bang-olufsen"
+    },
+    {
+      "id": "away",
+      "styleSlug": "editorial-travel",
+      "aliases": ["away", "editorial-travel", "编辑旅行", "编辑旅行风"],
+      "brand": "Away",
+      "displayName": "编辑旅行风（Away · 对比度治理版）",
+      "sourceUrl": "https://www.awaytravel.com/",
+      "priceTier": "$275 – $325（Carry-On / Flex 2026-12-04 样本）",
+      "decisionPace": "balanced",
+      "summary": "Lyon Display 衬线主张、Graphik 商品控件与 80px 胶囊几何；把尺寸、试用与保修入口纳入购买区。",
+      "path": "themes/away"
+    },
+    {
+      "id": "monos",
+      "styleSlug": "considered-travel",
+      "aliases": ["monos", "considered-travel", "克制旅行", "克制旅行风"],
+      "brand": "Monos",
+      "displayName": "克制旅行风（Monos · 对比度治理版）",
+      "sourceUrl": "https://monos.com/",
+      "priceTier": "$234 – $251（Carry-On / Pro 2026-12-04 促销样本）",
+      "decisionPace": "balanced",
+      "summary": "Cabin 标题、Vollkorn 正文、浅沙灰阶与 0px 控件，以产品比较和库存状态支持型号选择。",
+      "path": "themes/monos"
     }
   ]
 }

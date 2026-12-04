@@ -1,0 +1,54 @@
+/* Nothing industrial-dot theme (governed edition) · 2026-12-03 */
+:root,
+[data-dtc-theme="nothing"],
+[data-dtc-theme="industrial-dot"] {
+  --dtc-bg-canvas: #f4f4f4;
+  --dtc-bg-subtle: #ededed;
+  --dtc-bg-surface: #ffffff;
+  --dtc-bg-promo: #040404;
+  --dtc-bg-inverse: #181818;
+  --dtc-bg-accent: #040404;
+  --dtc-bg-signal: #ffc700;
+  --dtc-text-primary: #040404;
+  --dtc-text-body: #040404;
+  --dtc-text-muted: #595a5a;
+  --dtc-text-inverse: #ffffff;
+  --dtc-text-danger: #d71921;
+  --dtc-border-subtle: #e5e5e5;
+  --dtc-border-default: #d8d9d9;
+  --dtc-border-strong: #040404;
+  --dtc-focus-ring: #040404;
+  --dtc-font-display: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --dtc-font-body: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --dtc-font-mono: "Space Mono", ui-monospace, Menlo, monospace;
+  --dtc-text-h1-size: clamp(32px, 4.5vw, 48px);
+  --dtc-text-h1-lh: 1.05;
+  --dtc-text-h2-size: 28px;
+  --dtc-text-h2-lh: 1.15;
+  --dtc-text-h2-ls: -0.01em;
+  --dtc-text-body-size: 16px;
+  --dtc-text-body-lh: 1.4;
+  --dtc-text-cta-size: 16px;
+  --dtc-text-cta-ls: 0.02em;
+  --dtc-radius-button: 4px;
+  --dtc-radius-input: 4px;
+  --dtc-radius-card: 6px;
+  --dtc-radius-modal: 6px;
+  --dtc-radius-badge: 4px;
+  --dtc-radius-swatch: 4px;
+  --dtc-container-max: 1440px;
+  --dtc-section-gap: 64px;
+  --dtc-card-gap: 16px;
+  --dtc-header-height: 64px;
+  --dtc-announcement-height: 34px;
+  --dtc-btn-height-sm: 36px;
+  --dtc-btn-height-md: 40px;
+  --dtc-btn-height-lg: 48px;
+  --dtc-btn-weight: 400;
+  --dtc-input-height: 48px;
+  --dtc-accordion-row-height: 52px;
+  --dtc-input-border-top: 1px solid var(--dtc-border-default);
+  --dtc-input-border-right: 1px solid var(--dtc-border-default);
+  --dtc-input-border-left: 1px solid var(--dtc-border-default);
+  --dtc-input-border-bottom: 1px solid var(--dtc-border-default);
+}

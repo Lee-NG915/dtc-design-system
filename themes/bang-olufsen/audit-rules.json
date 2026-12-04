@@ -1,0 +1,25 @@
+{
+  "themeId": "bang-olufsen",
+  "brand": "Bang & Olufsen",
+  "rules": {
+    "maxWebfonts": 1,
+    "maxFontWeights": 2,
+    "requireSingleH1": true,
+    "requireH1LargerThanH2": false,
+    "allowedButtonRadiiPx": [40],
+    "maxDistinctButtonRadii": 1,
+    "maxHeaderLinksVisible": 6,
+    "forbidZeroSecondPopup": true,
+    "forbidPromoRedInPrimaryCanvas": true,
+    "forbidHardcodedNeonColors": true,
+    "minButtonHeightPx": 44,
+    "maxMobilePayloadKiB": 2000
+  },
+  "businessFit": {
+    "idealFor": ["$1,000+ 高客单声学、影音、精密硬件与生活方式奢牌", "以工业材质微距影像和门店体验为核心的慢决策独立站"],
+    "cautionFor": [
+      { "profile": "自研 Next.js / React Headless 团队", "warning": "必须对共享 _app.js 设 300KB 硬预算并懒加载视频导购/三方聊天脚本，切忌像原站把 2.02MB JS 塞进首屏毁掉 70ms 边缘加速。" },
+      { "profile": "高促销频次平价铺货站", "warning": "本主题禁用促销红黄横幅与倒计时，频繁打折会直接破坏暖象牙静奢气质。" }
+    ]
+  }
+}

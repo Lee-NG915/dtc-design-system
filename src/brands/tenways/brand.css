@@ -21,6 +21,7 @@
   --ds-bg-inverse: var(--ds-p-navy);
   --ds-bg-accent: var(--ds-p-blue);
   --ds-bg-promo: var(--ds-p-navy);
+  --ds-text-promo: #ffffff;
   --ds-text-primary: var(--ds-p-black);
   --ds-text-body: var(--ds-p-black);
   --ds-text-muted: var(--ds-p-muted);

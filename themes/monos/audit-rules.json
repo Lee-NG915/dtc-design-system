@@ -1,0 +1,1 @@
+{"theme":"monos","thresholds":{"maxH1":1,"minBodyFontSize":14,"minTouchTarget":44,"maxWebfontFamilies":3,"maxCLS":0.1},"required":["Product JSON-LD","canonical","image alt","model and color state","trial exclusions","return fee disclosure"],"forbid":["#808080 body text on white","stale promotion without sample date","session URL in public evidence"]}

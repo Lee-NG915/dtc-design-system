@@ -1,0 +1,53 @@
+/* Bang & Olufsen nordic-acoustic theme (performance-governed edition) · 2026-12-03 */
+:root,
+[data-dtc-theme="bang-olufsen"],
+[data-dtc-theme="nordic-acoustic"] {
+  --dtc-bg-canvas: #fcfaee;
+  --dtc-bg-subtle: #f6f6f6;
+  --dtc-bg-surface: #ffffff;
+  --dtc-bg-promo: #191817;
+  --dtc-bg-inverse: #191817;
+  --dtc-bg-accent: #191817;
+  --dtc-text-primary: #191817;
+  --dtc-text-body: #191817;
+  --dtc-text-muted: #555555;
+  --dtc-text-inverse: #fcfaee;
+  --dtc-text-danger: #8b2e2e;
+  --dtc-border-subtle: #ebe7dc;
+  --dtc-border-default: #d8d4cb;
+  --dtc-border-strong: #191817;
+  --dtc-focus-ring: #191817;
+  --dtc-font-display: "Lexend Deca", "Helvetica Neue", Arial, sans-serif;
+  --dtc-font-body: "Lexend Deca", "Helvetica Neue", Arial, sans-serif;
+  --dtc-font-mono: "SF Mono", ui-monospace, Menlo, monospace;
+  --dtc-text-h1-size: clamp(24px, 3.8vw, 48px);
+  --dtc-text-h1-lh: 1.3;
+  --dtc-text-h2-size: 32px;
+  --dtc-text-h2-lh: 1.3;
+  --dtc-text-h2-ls: -0.01em;
+  --dtc-text-body-size: 16px;
+  --dtc-text-body-lh: 1.62;
+  --dtc-text-cta-size: 16px;
+  --dtc-text-cta-ls: 0.1px;
+  --dtc-radius-button: 40px;
+  --dtc-radius-input: 3px;
+  --dtc-radius-card: 0px;
+  --dtc-radius-modal: 3px;
+  --dtc-radius-badge: 40px;
+  --dtc-radius-swatch: 50%;
+  --dtc-container-max: 1440px;
+  --dtc-section-gap: 80px;
+  --dtc-card-gap: 24px;
+  --dtc-header-height: 76px;
+  --dtc-announcement-height: 32px;
+  --dtc-btn-height-sm: 40px;
+  --dtc-btn-height-md: 44px;
+  --dtc-btn-height-lg: 48px;
+  --dtc-btn-weight: 500;
+  --dtc-input-height: 48px;
+  --dtc-accordion-row-height: 56px;
+  --dtc-input-border-top: 1px solid var(--dtc-border-default);
+  --dtc-input-border-right: 1px solid var(--dtc-border-default);
+  --dtc-input-border-left: 1px solid var(--dtc-border-default);
+  --dtc-input-border-bottom: 1px solid var(--dtc-border-strong);
+}

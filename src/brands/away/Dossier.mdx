@@ -1,0 +1,31 @@
+import { Meta, Unstyled } from "@storybook/blocks";
+import { BrandDossierView } from "../../shared/BrandDossierView";
+
+<Meta title="Away/品牌档案" parameters={{ brand: "away" }} />
+<Unstyled>
+  <BrandDossierView
+    brandName="Away"
+    url="awaytravel.com"
+    platform="Shopify Theme"
+    positioning="以现代旅行生活方式叙事销售硬壳箱、软壳箱、旅行包与配件；本次对照标准硬壳 The Carry-On。"
+    priceTier="The Carry-On $275；The Carry-On Flex $325（2026-12-04 US 站快照）"
+    accentBg="#721D34"
+    accentInk="#FFFFFF"
+    culture={{ archetype: "编辑式现代旅行", origin: "公开首页将箱包、旅行包与配件组织成旅行场景和礼赠选择，而非只按箱体参数陈列。", ethos: "用大图与 Lyon 衬线标题建立情绪，再由 Graphik 商品卡和胶囊 CTA 承担选购。", targetFeeling: "轻松、有 editorial 节奏，同时能快速找到价格、颜色与售后承诺。" }}
+    expressions={[
+      { principle: "Lyon 56px 主张 + Graphik 56px 分类", mechanism: "首页 Hero 使用 Lyon Display 56/61.6px 与 -2.24px 字距；PLP 改用同字号 Graphik，把叙事与购物场景区分开。", userFeeling: "首页有杂志感，进入列表后文字更直接。" },
+      { principle: "80px 胶囊购物控件", mechanism: "SHOP NOW 实测 50px 高、80px 圆角；ADD TO CART 为黑底白字 40px 高，输入框也使用 80px 圆角。", userFeeling: "操作入口一致、易识别，不像传统器材规格表。" },
+      { principle: "售后承诺进入首页内容", mechanism: "首页公开显示行李免运费、100 天免费退换及 LifetimeCare™ 入口；政策细节仍需在帮助页核对。", userFeeling: "在付款前能看见试错与长期使用入口。" },
+    ]}
+    highlights={["首页实测 H1 为 Buy More, Save More；主色围绕 #111111、#FFFFFF、#F2F0EF，叠加少量酒红促销语义。", "PDP 快照 Lighthouse 13.7.0 移动端 Performance 54、Accessibility 90、SEO 100，LCP 8.2s、TBT 150ms、CLS 0.002。", "主题包保留 Lyon / Graphik 与 80px 胶囊语言；正文 muted 收敛为 #5C5C5C，商品与订单均为抽象演示。"]}
+    caveats={["Lighthouse 本次运行出现加载过慢警告，结果为单次实验快照，不代表真实用户平均值。", "首轮普通浏览器采集部分页面白屏，已将无效素材标为不可用于视频；有效 PDP 以修正 URL 后的截图与官方报告为准。", "空车结账只能观察到壳层或重定向，未添加真实订单、未提交账户或支付信息。", "100 天退换仅适用于未使用商品并需保留原包装；个性化商品不可退，美/加/英提供预付标签，原始运费不退。"]}
+    coverage={[
+      { page: "Homepage", route: "/", status: "verified", statusLabel: "已实测", findings: "Lyon / Graphik / Replica Mono；56px H1；80px 胶囊按钮；价格与售后承诺。" },
+      { page: "PLP", route: "/collections/carry-on-luggage", status: "verified", statusLabel: "双端已实测", findings: "Graphik 56px H1；双端正文与截图已重采，桌面样本显示 22 products、Filter 与分类胶囊。" },
+      { page: "PDP", route: "/products/carry-on-jet-black", status: "verified", statusLabel: "报告与结构已实测", findings: "$275 同类样本；Product JSON-LD；移动端官方 Lighthouse 报告。" },
+      { page: "Cart", route: "/cart", status: "partial", statusLabel: "仅空车", findings: "仅验证公开空车页，不声称已完成加购。" },
+      { page: "Checkout", route: "/checkout", status: "partial", statusLabel: "空车壳层", findings: "空车直访出现结账壳层或首页重定向；未提交任何资料。" },
+      { page: "Account", route: "/account/login", status: "verified", statusLabel: "登录入口", findings: "跳转品牌账户域，观察到邮箱登录；会话参数不进入档案。" },
+    ]}
+  />
+</Unstyled>
