@@ -1,0 +1,5 @@
+{
+  "themeId": "speediance", "brand": "Speediance",
+  "rules": { "maxWebfonts": 2, "maxFontWeights": 4, "requireSingleH1": true, "requireH1LargerThanH2": true, "allowedButtonRadiiPx": [20, 50, 999], "maxDistinctButtonRadii": 3, "maxHeaderLinksVisible": 7, "forbidZeroSecondPopup": true, "forbidPromoRedInPrimaryCanvas": false, "forbidHardcodedNeonColors": true, "minButtonHeightPx": 44, "maxMobilePayloadKiB": 2500 },
+  "businessFit": { "idealFor": ["套餐化智能硬件", "参数与配件生态较复杂的 DTC 站", "有赠品、试用和大件配送的品牌"], "cautionFor": [{ "profile": "低促销极简奢侈品牌", "warning": "高圆角 CTA 与多档促销需要降噪，避免所有服务标签争夺同一视觉层级。" }] }
+}

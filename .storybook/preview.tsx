@@ -10,6 +10,8 @@ import "../src/brands/nothing/brand.css";
 import "../src/brands/bang-olufsen/brand.css";
 import "../src/brands/away/brand.css";
 import "../src/brands/monos/brand.css";
+import "../src/brands/tonal/brand.css";
+import "../src/brands/speediance/brand.css";
 
 const docsTheme = create({
   base: "light",
@@ -109,6 +111,10 @@ const preview: Preview = {
           ["品牌档案", "基础规范", "基础组件", "电商漏斗页"],
           "Monos",
           ["品牌档案", "基础规范", "基础组件", "电商漏斗页"],
+          "Tonal",
+          ["品牌档案", "基础规范", "基础组件", "电商漏斗页"],
+          "Speediance",
+          ["品牌档案", "基础规范", "基础组件", "电商漏斗页"],
         ],
       },
     },
@@ -129,6 +135,8 @@ const preview: Preview = {
           { value: "bang-olufsen", title: "Bang & Olufsen" },
           { value: "away", title: "Away" },
           { value: "monos", title: "Monos" },
+          { value: "tonal", title: "Tonal" },
+          { value: "speediance", title: "Speediance" },
         ],
         dynamicTitle: true,
       },

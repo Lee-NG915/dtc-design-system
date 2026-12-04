@@ -31,6 +31,10 @@
     "./themes/away/tokens.json": "./themes/away/tokens.json",
     "./themes/monos/tokens.css": "./themes/monos/tokens.css",
     "./themes/monos/tokens.json": "./themes/monos/tokens.json",
+    "./themes/tonal/tokens.css": "./themes/tonal/tokens.css",
+    "./themes/tonal/tokens.json": "./themes/tonal/tokens.json",
+    "./themes/speediance/tokens.css": "./themes/speediance/tokens.css",
+    "./themes/speediance/tokens.json": "./themes/speediance/tokens.json",
     "./themes/epig/tokens.css": "./themes/epig/tokens.css",
     "./themes/epig/tokens.json": "./themes/epig/tokens.json",
     "./skills/dtc-theme-audit": "./skills/dtc-theme-audit/SKILL.md"

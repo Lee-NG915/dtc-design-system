@@ -1,0 +1,5 @@
+{
+  "themeId": "tonal", "brand": "Tonal",
+  "rules": { "maxWebfonts": 2, "maxFontWeights": 3, "requireSingleH1": true, "requireH1LargerThanH2": true, "allowedButtonRadiiPx": [10, 9999], "maxDistinctButtonRadii": 2, "maxHeaderLinksVisible": 7, "forbidZeroSecondPopup": true, "forbidPromoRedInPrimaryCanvas": true, "forbidHardcodedNeonColors": true, "minButtonHeightPx": 40, "maxMobilePayloadKiB": 2500 },
+  "businessFit": { "idealFor": ["服务化智能硬件", "需要配件/会员/安装报价的高客单耐用品", "精选 SKU 与预约演示"], "cautionFor": [{ "profile": "大量 SKU 促销卖场", "warning": "需要额外筛选与比较信息架构，不能直接照搬单一旗舰 PDP。" }] }
+}

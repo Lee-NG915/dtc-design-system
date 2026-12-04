@@ -369,8 +369,8 @@ export const FunnelProductPDP: React.FC<{ data: BrandFunnelData }> = ({
   const currencySymbol = data.currencySymbol ?? "$";
 
   return (
-    <div style={{ maxWidth: 460, display: "grid", gap: 18 }}>
-      <div style={{ display: "flex", gap: 8, alignItems: "center" }}>
+    <div style={{ width: "100%", minWidth: 0, maxWidth: 460, display: "grid", gap: 18 }}>
+      <div style={{ display: "flex", flexWrap: "wrap", gap: 8, alignItems: "center" }}>
         <Badge tone={pdpSpecs.badgePrimary.includes("折") || pdpSpecs.badgePrimary.includes("Off") ? "sale" : "neutral"}>
           {pdpSpecs.badgePrimary}
         </Badge>
@@ -392,6 +392,7 @@ export const FunnelProductPDP: React.FC<{ data: BrandFunnelData }> = ({
           style={{
             marginTop: 6,
             display: "flex",
+            flexWrap: "wrap",
             gap: 12,
             alignItems: "baseline",
           }}
@@ -423,7 +424,7 @@ export const FunnelProductPDP: React.FC<{ data: BrandFunnelData }> = ({
           {pdpSpecs.variantLabel ?? "尺寸宽度"}：
           {variants.find((variant) => variant.id === variantId)?.label}
         </span>
-        <div style={{ display: "flex", gap: 8 }}>
+        <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
           {variants.map((variant) => (
             <Button
               key={variant.id}
@@ -437,12 +438,13 @@ export const FunnelProductPDP: React.FC<{ data: BrandFunnelData }> = ({
         </div>
       </div>
 
-      <div style={{ display: "flex", gap: 12, alignItems: "center" }}>
+      <div style={{ display: "flex", flexWrap: "wrap", gap: 12, alignItems: "center" }}>
         <QuantityStepper value={qty} onChange={setQty} />
         <Button
           variant="solid"
           size="lg"
           fullWidth
+          style={{ flex: "1 1 220px", minWidth: 0 }}
           onClick={() => {
             setAdded(true);
             setTimeout(() => setAdded(false), 1800);

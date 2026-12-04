@@ -1,0 +1,53 @@
+/* Tonal strength-service theme · public-page extraction 2026-12-04 */
+:root,
+[data-dtc-theme="tonal"],
+[data-dtc-theme="strength-service"] {
+  --dtc-bg-canvas: #ffffff;
+  --dtc-bg-subtle: #f8f0e6;
+  --dtc-bg-surface: #f9f9e4;
+  --dtc-bg-promo: #80ffba;
+  --dtc-bg-inverse: #1c1c1a;
+  --dtc-bg-accent: #1c1c1a;
+  --dtc-text-primary: #1c1c1a;
+  --dtc-text-body: #1c1c1a;
+  --dtc-text-muted: #353534;
+  --dtc-text-inverse: #ffffff;
+  --dtc-text-danger: #1c1c1a;
+  --dtc-border-subtle: #e8e8e8;
+  --dtc-border-default: #dedede;
+  --dtc-border-strong: #1c1c1a;
+  --dtc-focus-ring: #1c1c1a;
+  --dtc-font-display: "GT Extended", "Helvetica Neue", Arial, sans-serif;
+  --dtc-font-body: "GT America", "Helvetica Neue", Arial, sans-serif;
+  --dtc-font-mono: "SF Mono", ui-monospace, Menlo, monospace;
+  --dtc-text-h1-size: clamp(36px, 5vw, 56px);
+  --dtc-text-h1-lh: 1.1;
+  --dtc-text-h2-size: 44px;
+  --dtc-text-h2-lh: 1.1;
+  --dtc-text-h2-ls: -0.04em;
+  --dtc-text-body-size: 16px;
+  --dtc-text-body-lh: 1.5;
+  --dtc-text-cta-size: 14px;
+  --dtc-text-cta-ls: normal;
+  --dtc-radius-button: 10px;
+  --dtc-radius-input: 12px;
+  --dtc-radius-card: 10px;
+  --dtc-radius-modal: 10px;
+  --dtc-radius-badge: 9999px;
+  --dtc-radius-swatch: 50%;
+  --dtc-container-max: 1440px;
+  --dtc-section-gap: 72px;
+  --dtc-card-gap: 20px;
+  --dtc-header-height: 76px;
+  --dtc-announcement-height: 36px;
+  --dtc-btn-height-sm: 40px;
+  --dtc-btn-height-md: 48px;
+  --dtc-btn-height-lg: 52px;
+  --dtc-btn-weight: 500;
+  --dtc-input-height: 47px;
+  --dtc-accordion-row-height: 56px;
+  --dtc-input-border-top: 1px solid var(--dtc-border-default);
+  --dtc-input-border-right: 1px solid var(--dtc-border-default);
+  --dtc-input-border-left: 1px solid var(--dtc-border-default);
+  --dtc-input-border-bottom: 1px solid var(--dtc-border-default);
+}

@@ -108,6 +108,30 @@
       "decisionPace": "balanced",
       "summary": "Cabin 标题、Vollkorn 正文、浅沙灰阶与 0px 控件，以产品比较和库存状态支持型号选择。",
       "path": "themes/monos"
+    },
+    {
+      "id": "tonal",
+      "styleSlug": "strength-service",
+      "aliases": ["tonal", "strength-service", "力量服务化", "力量服务化风"],
+      "brand": "Tonal",
+      "displayName": "力量服务化风（Tonal）",
+      "sourceUrl": "https://tonal.com/",
+      "priceTier": "Tonal 2 $3,095 + Essentials $495（2026-12-04 快照）",
+      "decisionPace": "slow",
+      "summary": "GT Extended 展示标题与 GT America 正文，以 10px/胶囊几何组织配件、会员、安装和墙面交付验收。",
+      "path": "themes/tonal"
+    },
+    {
+      "id": "speediance",
+      "styleSlug": "modular-strength",
+      "aliases": ["speediance", "modular-strength", "模块力量", "模块力量风"],
+      "brand": "Speediance",
+      "displayName": "模块力量风（Speediance US）",
+      "sourceUrl": "https://www.speediance.com/",
+      "priceTier": "GM3 Core $3,489（2026-12-04 US 快照）",
+      "decisionPace": "balanced",
+      "summary": "Helvetica Now Var 单字族、蓝橙行动色与 20px/50px 几何，以套餐、Care、赠品分组和大件配送边界组织购买路径。",
+      "path": "themes/speediance"
     }
   ]
 }
