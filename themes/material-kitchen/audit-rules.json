@@ -1,0 +1,27 @@
+{
+  "theme": "material-kitchen",
+  "evidenceTier": "C",
+  "thresholds": { "maxH1": 1, "minBodyFontSize": 16, "minTouchTarget": 44, "maxBrandWebfontFamilies": 2, "minTextContrast": 4.5 },
+  "required": [
+    "ProductGroup / Product and current Offer JSON-LD separated from visible claims",
+    "canonical and visible-heading semantics checked independently",
+    "current Cool Neutral price with capture date and market context",
+    "inventory copy explicitly unknown when absent",
+    "steel, 8-inch blade, 13.5-inch total length, full tang and hand-wash care attributed to official copy",
+    "single, add-on and PLP set prices labelled separately",
+    "full policy evidence before shipping, return or warranty conditions are claimed",
+    "three-run performance medians plus run-level spread and every slow-loading warning",
+    "accessible button names and governed 44px touch targets"
+  ],
+  "forbid": [
+    "cross-market currency conversion or price winner",
+    "performance winner, RUM, revenue or conversion inference",
+    "stock or transaction success inferred from an Add to cart button",
+    "untested sharpness, durability, rustproofing or safety promise",
+    "brand heat-treatment copy presented as independent testing",
+    "Misen ACUTO440, hardness or rust-test claims copied to Material",
+    "complete return, shipping or warranty terms invented from a link",
+    "session URL, credentials, reviewer identity or local username path",
+    "claims of shared registration, parent verification or publication"
+  ]
+}

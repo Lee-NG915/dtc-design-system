@@ -4,7 +4,13 @@
     {
       "id": "maiden-home",
       "styleSlug": "gallery-minimal",
-      "aliases": ["maiden-home", "maidenhome", "gallery-minimal", "画廊极简", "画廊极简风"],
+      "aliases": [
+        "maiden-home",
+        "maidenhome",
+        "gallery-minimal",
+        "画廊极简",
+        "画廊极简风"
+      ],
       "brand": "Maiden Home",
       "displayName": "画廊极简风（Maiden Home）",
       "sourceUrl": "https://maidenhome.com/",
@@ -16,7 +22,13 @@
     {
       "id": "albany-park",
       "styleSlug": "warm-modular",
-      "aliases": ["albany-park", "albanypark", "warm-modular", "暖调现代", "暖调现代风"],
+      "aliases": [
+        "albany-park",
+        "albanypark",
+        "warm-modular",
+        "暖调现代",
+        "暖调现代风"
+      ],
       "brand": "Albany Park",
       "displayName": "暖调现代风（Albany Park · 治理洁净版）",
       "sourceUrl": "https://www.albanypark.com/",
@@ -28,7 +40,13 @@
     {
       "id": "epig",
       "styleSlug": "epig-editorial",
-      "aliases": ["epig", "e-pig", "epig-editorial", "米白深苔", "米白深苔风"],
+      "aliases": [
+        "epig",
+        "e-pig",
+        "epig-editorial",
+        "米白深苔",
+        "米白深苔风"
+      ],
       "brand": "E-pig",
       "displayName": "米白深苔编辑风（E-pig 原创基准）",
       "sourceUrl": "https://e-pig-au-sandbox.netlify.app/au",
@@ -40,7 +58,12 @@
     {
       "id": "cowboy",
       "styleSlug": "connected-minimal",
-      "aliases": ["cowboy", "connected-minimal", "联网极简", "联网极简风"],
+      "aliases": [
+        "cowboy",
+        "connected-minimal",
+        "联网极简",
+        "联网极简风"
+      ],
       "brand": "Cowboy",
       "displayName": "联网极简风（Cowboy）",
       "sourceUrl": "https://cowboy.com/",
@@ -52,7 +75,13 @@
     {
       "id": "tenways",
       "styleSlug": "urban-value",
-      "aliases": ["tenways", "tenways-us", "urban-value", "城市参数", "城市参数风"],
+      "aliases": [
+        "tenways",
+        "tenways-us",
+        "urban-value",
+        "城市参数",
+        "城市参数风"
+      ],
       "brand": "TENWAYS",
       "displayName": "城市参数风（TENWAYS US）",
       "sourceUrl": "https://us.tenways.com/",
@@ -64,7 +93,12 @@
     {
       "id": "nothing",
       "styleSlug": "industrial-dot",
-      "aliases": ["nothing", "industrial-dot", "工业点阵", "工业点阵极客风"],
+      "aliases": [
+        "nothing",
+        "industrial-dot",
+        "工业点阵",
+        "工业点阵极客风"
+      ],
       "brand": "Nothing",
       "displayName": "工业点阵极客风（Nothing · 治理洁净版）",
       "sourceUrl": "https://us.nothing.tech/",
@@ -76,7 +110,13 @@
     {
       "id": "bang-olufsen",
       "styleSlug": "nordic-acoustic",
-      "aliases": ["bang-olufsen", "bo", "nordic-acoustic", "北欧声学", "北欧声学静奢风"],
+      "aliases": [
+        "bang-olufsen",
+        "bo",
+        "nordic-acoustic",
+        "北欧声学",
+        "北欧声学静奢风"
+      ],
       "brand": "Bang & Olufsen",
       "displayName": "北欧声学静奢风（Bang & Olufsen · 性能治理版）",
       "sourceUrl": "https://www.bang-olufsen.com/en/us",
@@ -88,7 +128,12 @@
     {
       "id": "away",
       "styleSlug": "editorial-travel",
-      "aliases": ["away", "editorial-travel", "编辑旅行", "编辑旅行风"],
+      "aliases": [
+        "away",
+        "editorial-travel",
+        "编辑旅行",
+        "编辑旅行风"
+      ],
       "brand": "Away",
       "displayName": "编辑旅行风（Away · 对比度治理版）",
       "sourceUrl": "https://www.awaytravel.com/",
@@ -100,7 +145,12 @@
     {
       "id": "monos",
       "styleSlug": "considered-travel",
-      "aliases": ["monos", "considered-travel", "克制旅行", "克制旅行风"],
+      "aliases": [
+        "monos",
+        "considered-travel",
+        "克制旅行",
+        "克制旅行风"
+      ],
       "brand": "Monos",
       "displayName": "克制旅行风（Monos · 对比度治理版）",
       "sourceUrl": "https://monos.com/",
@@ -112,7 +162,12 @@
     {
       "id": "tonal",
       "styleSlug": "strength-service",
-      "aliases": ["tonal", "strength-service", "力量服务化", "力量服务化风"],
+      "aliases": [
+        "tonal",
+        "strength-service",
+        "力量服务化",
+        "力量服务化风"
+      ],
       "brand": "Tonal",
       "displayName": "力量服务化风（Tonal）",
       "sourceUrl": "https://tonal.com/",
@@ -124,7 +179,12 @@
     {
       "id": "speediance",
       "styleSlug": "modular-strength",
-      "aliases": ["speediance", "modular-strength", "模块力量", "模块力量风"],
+      "aliases": [
+        "speediance",
+        "modular-strength",
+        "模块力量",
+        "模块力量风"
+      ],
       "brand": "Speediance",
       "displayName": "模块力量风（Speediance US）",
       "sourceUrl": "https://www.speediance.com/",
@@ -136,7 +196,12 @@
     {
       "id": "byredo",
       "styleSlug": "monochrome-fragrance",
-      "aliases": ["byredo", "monochrome-fragrance", "黑白香氛", "黑白极简香氛"],
+      "aliases": [
+        "byredo",
+        "monochrome-fragrance",
+        "黑白香氛",
+        "黑白极简香氛"
+      ],
       "brand": "Byredo",
       "displayName": "黑白极简香氛（Byredo · 可访问性治理版）",
       "sourceUrl": "https://www.byredo.com/us_en",
@@ -148,7 +213,12 @@
     {
       "id": "diptyque",
       "styleSlug": "editorial-fragrance",
-      "aliases": ["diptyque", "editorial-fragrance", "编辑香氛", "编辑式香氛"],
+      "aliases": [
+        "diptyque",
+        "editorial-fragrance",
+        "编辑香氛",
+        "编辑式香氛"
+      ],
       "brand": "Diptyque",
       "displayName": "编辑式香氛（Diptyque · 可访问性治理版）",
       "sourceUrl": "https://us.diptyqueparis.com/en-us",
@@ -160,7 +230,12 @@
     {
       "id": "brooklinen",
       "styleSlug": "crisp-bedding",
-      "aliases": ["brooklinen", "crisp-bedding", "清爽床品", "清爽床品风"],
+      "aliases": [
+        "brooklinen",
+        "crisp-bedding",
+        "清爽床品",
+        "清爽床品风"
+      ],
       "brand": "Brooklinen",
       "displayName": "清爽床品风（Brooklinen · 对比度治理版）",
       "sourceUrl": "https://www.brooklinen.com/",
@@ -172,7 +247,13 @@
     {
       "id": "parachute",
       "styleSlug": "quiet-home-editorial",
-      "aliases": ["parachute", "parachute-home", "quiet-home-editorial", "安静居家", "安静居家编辑风"],
+      "aliases": [
+        "parachute",
+        "parachute-home",
+        "quiet-home-editorial",
+        "安静居家",
+        "安静居家编辑风"
+      ],
       "brand": "Parachute",
       "displayName": "安静居家编辑风（Parachute · 对比度治理版）",
       "sourceUrl": "https://parachutehome.com/",
@@ -184,7 +265,12 @@
     {
       "id": "fellow",
       "styleSlug": "precision-coffee-ritual",
-      "aliases": ["fellow", "precision-coffee-ritual", "精密咖啡", "精密咖啡仪式"],
+      "aliases": [
+        "fellow",
+        "precision-coffee-ritual",
+        "精密咖啡",
+        "精密咖啡仪式"
+      ],
       "brand": "Fellow",
       "displayName": "精密咖啡仪式（Fellow · 对比度治理版）",
       "sourceUrl": "https://fellowproducts.com/",
@@ -196,7 +282,12 @@
     {
       "id": "baratza",
       "styleSlug": "serviceable-coffee-tools",
-      "aliases": ["baratza", "serviceable-coffee-tools", "可维修咖啡", "可维修咖啡工具"],
+      "aliases": [
+        "baratza",
+        "serviceable-coffee-tools",
+        "可维修咖啡",
+        "可维修咖啡工具"
+      ],
       "brand": "Baratza",
       "displayName": "可维修咖啡工具（Baratza · 对比度治理版）",
       "sourceUrl": "https://www.baratza.com/en-us",
@@ -208,7 +299,13 @@
     {
       "id": "wild-one",
       "styleSlug": "playful-pet-utility",
-      "aliases": ["wild-one", "wildone", "playful-pet-utility", "彩色宠物出行", "彩色宠物出行风"],
+      "aliases": [
+        "wild-one",
+        "wildone",
+        "playful-pet-utility",
+        "彩色宠物出行",
+        "彩色宠物出行风"
+      ],
       "brand": "Wild One",
       "displayName": "彩色宠物出行风（Wild One · 对比度治理版）",
       "sourceUrl": "https://wildone.com/",
@@ -220,7 +317,13 @@
     {
       "id": "fable-pets",
       "styleSlug": "considered-pet-function",
-      "aliases": ["fable-pets", "fable", "considered-pet-function", "温和功能宠物", "温和功能宠物风"],
+      "aliases": [
+        "fable-pets",
+        "fable",
+        "considered-pet-function",
+        "温和功能宠物",
+        "温和功能宠物风"
+      ],
       "brand": "Fable Pets",
       "displayName": "温和功能宠物风（Fable Pets · 可读性治理版）",
       "sourceUrl": "https://fablepets.com/",
@@ -232,7 +335,13 @@
     {
       "id": "warby-parker",
       "styleSlug": "blueprint-optical",
-      "aliases": ["warby-parker", "warby", "blueprint-optical", "蓝图光学", "蓝图光学风"],
+      "aliases": [
+        "warby-parker",
+        "warby",
+        "blueprint-optical",
+        "蓝图光学",
+        "蓝图光学风"
+      ],
       "brand": "Warby Parker",
       "displayName": "蓝图光学（Warby Parker · 静态证据治理版）",
       "sourceUrl": "https://www.warbyparker.com/",
@@ -244,7 +353,14 @@
     {
       "id": "ace-and-tate",
       "styleSlug": "kinetic-optical-retail",
-      "aliases": ["ace-and-tate", "ace and tate", "ace & tate", "kinetic-optical-retail", "电光配镜", "电光配镜零售"],
+      "aliases": [
+        "ace-and-tate",
+        "ace and tate",
+        "ace & tate",
+        "kinetic-optical-retail",
+        "电光配镜",
+        "电光配镜零售"
+      ],
       "brand": "Ace & Tate",
       "displayName": "电光配镜零售（Ace & Tate · 对比度治理版）",
       "sourceUrl": "https://www.aceandtate.com/nl-en",
@@ -252,6 +368,145 @@
       "decisionPace": "slow",
       "summary": "AmperSans、电光蓝 9999px 胶囊与 48px CTA；以尺寸、镜片分档和配置器连接镜框与处方。",
       "path": "themes/ace-and-tate"
+    },
+    {
+      "id": "owala",
+      "styleSlug": "playful-hydration-pills",
+      "aliases": [
+        "owala",
+        "owala life",
+        "playful-hydration-pills",
+        "彩色饮水胶囊风"
+      ],
+      "brand": "Owala",
+      "displayName": "Owala · 区域受限实测与触控治理版",
+      "sourceUrl": "https://owalalife.com/ja-jp/",
+      "priceTier": "FreeSip PLP $24–$39.99 样本；指定 PDP 区域不可用（2026-12-05）",
+      "decisionPace": "fast",
+      "summary": "Gilroy、彩色胶囊 CTA 与定制入口；PLP 有筛选与缺货通知，指定 Twist PDP 区域不可用，不做商品价格或性能赢家。",
+      "path": "themes/owala"
+    },
+    {
+      "id": "swell",
+      "styleSlug": "sharp-glass-essentials",
+      "aliases": [
+        "swell",
+        "s'well",
+        "sharp-glass-essentials",
+        "Sharp 玻璃极简风"
+      ],
+      "brand": "S'well",
+      "displayName": "S'well · 首页内联 token 与可读性治理版",
+      "sourceUrl": "https://www.swell.com/",
+      "priceTier": "Glass Original 18oz 价格未采集；PDP 429（2026-12-05）",
+      "decisionPace": "fast",
+      "summary": "Sharp 字体变量、黑色主按钮与 40px 胶囊；仅首页静态证据，不冒充 PDP 实测。",
+      "path": "themes/swell"
+    },
+    {
+      "id": "material-kitchen",
+      "styleSlug": "material-editorial-utility",
+      "aliases": [
+        "material-kitchen",
+        "material kitchen",
+        "material-editorial-utility",
+        "材料编辑感厨房工具"
+      ],
+      "brand": "Material Kitchen",
+      "displayName": "材料编辑感厨房工具（Material Kitchen · C 级治理版）",
+      "sourceUrl": "https://materialkitchen.com/products/the-8-knife",
+      "priceTier": "The 8\" Knife Cool Neutral $105（2026-12-05 快照；不换汇）",
+      "decisionPace": "slow",
+      "summary": "Rom / Teodor、暖米白与 0px 控件；单刀与套装分开，库存、配送、退换和质保边界明确。",
+      "path": "themes/material-kitchen"
+    },
+    {
+      "id": "misen",
+      "styleSlug": "direct-specification-commerce",
+      "aliases": [
+        "misen",
+        "direct-specification-commerce",
+        "直接规格驱动电商"
+      ],
+      "brand": "Misen",
+      "displayName": "直接规格驱动电商（Misen · C 级 JPY 治理版）",
+      "sourceUrl": "https://misen.com/products/chefs-knife-acuto-blue?variant=59267179642961",
+      "priceTier": "8\" ACUTO440 Blue ¥15,225 / 原 ¥20,300（2026-12-05 JPY 快照）",
+      "decisionPace": "slow",
+      "summary": "polymath、2px 控件与蓝色 CTA；固定 Blue 变体和 JPY 市场，保留性能波动、质保与访问限制。",
+      "path": "themes/misen"
+    },
+    {
+      "id": "grown-alchemist",
+      "styleSlug": "botanical-editorial-skincare",
+      "aliases": ["grown-alchemist", "grown alchemist", "botanical-editorial-skincare", "植物科技编辑护肤"],
+      "brand": "Grown Alchemist",
+      "displayName": "植物科技编辑护肤（Grown Alchemist · B 级容量治理版）",
+      "sourceUrl": "https://grownalchemist.com/products/gentle-gel-facial-cleanser-200ml-1",
+      "priceTier": "Gentle Gel Cleanser 200mL · $38 / 订阅 $32.30（2026-12-05）",
+      "decisionPace": "slow",
+      "summary": "EuropaGro / ArialNarrow、黑白编辑货架与 4px 规格控件；多 H1、容量差异和功效边界分层。",
+      "path": "themes/grown-alchemist"
+    },
+    {
+      "id": "dermalogica",
+      "styleSlug": "professional-skin-education",
+      "aliases": ["dermalogica", "professional-skin-education", "专业护肤教育零售"],
+      "brand": "Dermalogica",
+      "displayName": "专业护肤教育零售（Dermalogica · B 级容量治理版）",
+      "sourceUrl": "https://www.dermalogica.com/products/special-cleansing-gel?variant=36070283215000",
+      "priceTier": "Special Cleansing Gel 8.4oz/250mL · $49 / 订阅同价（2026-12-05）",
+      "decisionPace": "slow",
+      "summary": "helvetica-lt-pro、灰蓝层级、2px 按钮与 40px variant pills；同价订阅权益与移动遮挡透明记录。",
+      "path": "themes/dermalogica"
+    },
+    {
+      "id": "olaplex",
+      "styleSlug": "precision-repair-haircare",
+      "aliases": ["olaplex", "precision-repair-haircare", "专业修护科技护发"],
+      "brand": "OLAPLEX",
+      "displayName": "专业修护科技护发（OLAPLEX · B 级容量治理版）",
+      "sourceUrl": "https://olaplex.com/products/olaplex-n-3plus-complete-repair-treatment-100ml",
+      "priceTier": "N°.3PLUS 100mL · $34 / 订阅 $30.60（2026-12-05）",
+      "decisionPace": "fast",
+      "summary": "ABC Diatype / Semi-Mono、品牌红与规格 pill；固定 100mL 和订阅价，保留 51MB 级传输与性能波动。",
+      "path": "themes/olaplex"
+    },
+    {
+      "id": "k18",
+      "styleSlug": "molecular-hair-science",
+      "aliases": ["k18", "molecular-hair-science", "分子科技修护护发"],
+      "brand": "K18",
+      "displayName": "分子科技修护护发（K18 · B 级容量治理版）",
+      "sourceUrl": "https://www.k18hair.com/products/leave-in-molecular-repair-hair-mask-50-ml",
+      "priceTier": "Leave-In Mask 50mL · $75 / 订阅显示 $67.50（2026-12-05）",
+      "decisionPace": "fast",
+      "summary": "Helvetica Neue、直角购买控件与高饱和商品媒体；4 分钟免洗、品牌自述和三次加载 warning 分层。",
+      "path": "themes/k18"
+    },
+    {
+      "id": "leuchtturm1917",
+      "styleSlug": "archival-writing-tools",
+      "aliases": ["leuchtturm1917", "leuchtturm 1917", "archival-writing-tools", "手写归档工具"],
+      "brand": "LEUCHTTURM1917",
+      "displayName": "手写归档工具（LEUCHTTURM1917 · C 级跨市场版）",
+      "sourceUrl": "https://www.leuchtturm1917.com/notebook-medium-a5-hardcover-251-numbered-pages-gold-dotted-1.html",
+      "priceTier": "Medium A5 Gold Dotted · EUR 24.50 incl. VAT（2026-12-05）",
+      "decisionPace": "slow",
+      "summary": "Helvetica 体系、黑白高对比与 5px 控件；SKU 页数透明，业务退货与法定撤回分开。",
+      "path": "themes/leuchtturm1917"
+    },
+    {
+      "id": "moleskine",
+      "styleSlug": "editorial-creative-notebook",
+      "aliases": ["moleskine", "editorial-creative-notebook", "编辑创意笔记本"],
+      "brand": "Moleskine",
+      "displayName": "编辑创意笔记本（Moleskine · C 级跨市场与性能治理版）",
+      "sourceUrl": "https://www.moleskine.com/en-us/shop/notebooks/the-original-notebook/classic-notebook-sapphire-blue-8058341715437.html",
+      "priceTier": "Classic Large Dotted Sapphire · $26（2026-12-05）",
+      "decisionPace": "slow",
+      "summary": "Brandon Grotesque、暖白画布、深墨按钮与橙色会员；固定变体、line-height 0 治理和首次 CLS 异常保留。",
+      "path": "themes/moleskine"
     }
   ]
 }

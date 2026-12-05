@@ -1,0 +1,51 @@
+/* Owala · C-tier public Japan-session snapshot · 2026-12-05.
+   Observed computed values and local governance are deliberately separate in tokens.json. */
+[data-brand="owala"] {
+  --ds-p-canvas: #ffffff;
+  --ds-p-ink: #4b4c4e;
+  --ds-p-customize: #855763;
+  --ds-p-category: #293a8f;
+  --ds-p-filter: #e7e7e7;
+  --ds-p-modal: #171717;
+  --ds-p-muted: #3a3a3a;
+  --ds-font-display: "Radomir-Tinkov-Gilroy-Bold", "Gilroy", Arial, sans-serif;
+  --ds-font-body: "Radomir-Tinkov-Gilroy-Regular", "Gilroy", -apple-system, "Helvetica Neue", sans-serif;
+  --ds-font-mono: "SFMono-Regular", Consolas, monospace;
+  --ds-bg-canvas: var(--ds-p-canvas);
+  --ds-bg-surface: #ffffff;
+  --ds-bg-subtle: var(--ds-p-filter);
+  --ds-bg-inverse: var(--ds-p-ink);
+  --ds-bg-accent: var(--ds-p-customize);
+  --ds-bg-promo: var(--ds-p-category);
+  --ds-text-primary: var(--ds-p-ink);
+  --ds-text-body: var(--ds-p-ink);
+  --ds-text-muted: var(--ds-p-muted);
+  --ds-text-inverse: #ffffff;
+  --ds-text-promo: #ffffff;
+  --ds-text-danger: #a52222; /* local governance colour, not an observed Owala token */
+  --ds-border-subtle: #e7e7e7;
+  --ds-border-default: #4b4c4e;
+  --ds-border-strong: #171717;
+  --ds-focus-ring: #293a8f;
+  --ds-radius-none: 0px;
+  --ds-radius-button: 999px; /* governed pill equivalent of observed 47/50px radii */
+  --ds-radius-input: 0px;
+  --ds-radius-card: 6px;
+  --ds-radius-badge: 999px;
+  --ds-radius-swatch: 50%;
+  --ds-btn-font-weight: 500;
+  --ds-btn-letter-spacing: 0;
+  --ds-btn-outline-width: 1px;
+  --ds-btn-height-sm: 44px; /* governance: observed mobile filter was 34px */
+  --ds-btn-height-md: 50px; /* observed navigation pill */
+  --ds-btn-height-lg: 60px; /* observed Customize Now */
+  --ds-input-border-top: 1px solid var(--ds-border-default);
+  --ds-input-border-right: 1px solid var(--ds-border-default);
+  --ds-input-border-left: 1px solid var(--ds-border-default);
+  --ds-input-border-bottom: 1px solid var(--ds-border-default);
+  --ds-input-padding: 12px;
+  --ds-input-height: 64px;
+  --ds-header-height: 72px; /* local layout governance, not a measured header */
+  --ds-announcement-height: 44px;
+  --ds-shadow-overlay: 0 14px 34px rgba(23, 23, 23, 0.18);
+}

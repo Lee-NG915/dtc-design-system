@@ -1,0 +1,49 @@
+/* S'well · C-tier homepage inline-token abstraction · 2026-12-05.
+   These are not computed styles or a visually accepted homepage reproduction. */
+[data-brand="swell"] {
+  --ds-p-canvas: #ffffff;
+  --ds-p-ink: #000000;
+  --ds-p-button: #1a1a1a;
+  --ds-p-secondary: #0236ff;
+  --ds-p-muted-governance: #525252;
+  --ds-font-display: "SharpBold10", "Helvetica Neue", Arial, sans-serif;
+  --ds-font-body: "SharpBook23", "Helvetica Neue", Arial, sans-serif;
+  --ds-font-mono: "SFMono-Regular", Consolas, monospace;
+  --ds-bg-canvas: var(--ds-p-canvas);
+  --ds-bg-surface: #ffffff;
+  --ds-bg-subtle: #f5f5f5; /* local governance neutral, not a measured brand colour */
+  --ds-bg-inverse: var(--ds-p-button);
+  --ds-bg-accent: var(--ds-p-secondary);
+  --ds-bg-promo: var(--ds-p-button);
+  --ds-text-primary: var(--ds-p-ink);
+  --ds-text-body: var(--ds-p-ink);
+  --ds-text-muted: var(--ds-p-muted-governance);
+  --ds-text-inverse: #ffffff;
+  --ds-text-promo: #ffffff;
+  --ds-text-danger: #a52222; /* local governance */
+  --ds-border-subtle: rgba(0, 0, 0, 0.12);
+  --ds-border-default: rgba(0, 0, 0, 0.55);
+  --ds-border-strong: #000000;
+  --ds-focus-ring: #0236ff;
+  --ds-radius-none: 0px;
+  --ds-radius-button: 40px;
+  --ds-radius-input: 0px;
+  --ds-radius-card: 0px;
+  --ds-radius-badge: 40px;
+  --ds-radius-swatch: 50%;
+  --ds-btn-font-weight: 500;
+  --ds-btn-letter-spacing: 0.7px;
+  --ds-btn-outline-width: 1px;
+  --ds-btn-height-sm: 44px; /* governance; no computed control height was captured */
+  --ds-btn-height-md: 48px; /* governance */
+  --ds-btn-height-lg: 52px; /* governance */
+  --ds-input-border-top: 1px solid var(--ds-border-default);
+  --ds-input-border-right: 1px solid var(--ds-border-default);
+  --ds-input-border-left: 1px solid var(--ds-border-default);
+  --ds-input-border-bottom: 1px solid var(--ds-border-default);
+  --ds-input-padding: 16px 8px;
+  --ds-input-height: 3.125rem;
+  --ds-header-height: 72px; /* local governance, not measured */
+  --ds-announcement-height: 44px;
+  --ds-shadow-overlay: none;
+}

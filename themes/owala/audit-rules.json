@@ -1,0 +1,6 @@
+{
+  "theme": "owala",
+  "thresholds": {"maxH1": 1, "minBodyFontSize": 16, "minTouchTarget": 44, "maxWebfontFamilies": 4, "minTextContrast": 4.5},
+  "required": ["Japan region and ambiguous $/USD context beside every Owala price", "current PLP SKU capacity material and exact page state", "visible H1 for governed collection abstractions", "specific image alt where images are informative", "accessible button names and 44px governed touch targets", "visualReview accepted before screenshot publication", "performance explicitly not_collected and not_comparable for this group"],
+  "forbid": ["region switching or access-control bypass", "FreeSip Twist price mechanism or inventory inferred from recommendation cards", "cross-market currency conversion or price winner", "untested thermal leakproof durability safety or quality claim", "Add to cart presented as completed purchase or persistent stock", "warranty shipping or returns terms invented from footer labels", "session query credentials personal identity or local username path", "rejected or pending screenshot presented as accepted", "governance H1 touch target or fallback font presented as original computed CSS", "any Lighthouse score or performance winner for this not_collected group"]
+}

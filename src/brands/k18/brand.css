@@ -1,0 +1,48 @@
+/* K18 · public US-page computed CSS abstraction · 2026-12-05 */
+[data-brand="k18"] {
+  --ds-p-canvas: #ffffff;
+  --ds-p-ink: #000000;
+  --ds-p-media-lime: #d9ea00;
+  --ds-p-card-media: #f5f4f0;
+  --ds-p-review-star: #655dc6;
+  --ds-font-display: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --ds-font-body: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --ds-font-mono: "SFMono-Regular", Consolas, monospace;
+  --ds-bg-canvas: var(--ds-p-canvas);
+  --ds-bg-subtle: var(--ds-p-card-media);
+  --ds-bg-surface: #ffffff;
+  --ds-bg-inverse: var(--ds-p-ink);
+  --ds-bg-accent: #d9ea00;
+  --ds-bg-promo: #d9ea00;
+  --ds-text-primary: var(--ds-p-ink);
+  --ds-text-body: var(--ds-p-ink);
+  --ds-text-muted: #555555;
+  --ds-text-inverse: #ffffff;
+  --ds-text-promo: var(--ds-p-ink);
+  --ds-text-danger: #a52222;
+  --ds-border-subtle: #dedede;
+  --ds-border-default: #7a7a7a;
+  --ds-border-strong: var(--ds-p-ink);
+  --ds-focus-ring: #655dc6;
+  --ds-radius-none: 0px;
+  --ds-radius-button: 0px;
+  --ds-radius-input: 4px;
+  --ds-radius-card: 0px;
+  --ds-radius-badge: 0px;
+  --ds-radius-swatch: 50%;
+  --ds-btn-font-weight: 700;
+  --ds-btn-letter-spacing: 0;
+  --ds-btn-outline-width: 1px;
+  --ds-btn-padding-md: 0 24px;
+  --ds-btn-height-sm: 44px;
+  --ds-btn-height-md: 44px;
+  --ds-btn-height-lg: 48px;
+  --ds-input-border-top: 1px solid var(--ds-border-default);
+  --ds-input-border-right: 1px solid var(--ds-border-default);
+  --ds-input-border-left: 1px solid var(--ds-border-default);
+  --ds-input-border-bottom: 1px solid var(--ds-border-default);
+  --ds-input-padding: 12px;
+  --ds-input-height: 48px;
+  --ds-header-height: 84px;
+  --ds-announcement-height: 38px;
+}

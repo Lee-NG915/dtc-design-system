@@ -1,0 +1,33 @@
+import { Meta, Unstyled } from "@storybook/blocks";
+import { BrandDossierView } from "../../shared/BrandDossierView";
+import "./brand.css";
+
+<Meta title="Dermalogica/品牌档案" parameters={{ brand: "dermalogica" }} />
+<Unstyled>
+  <BrandDossierView
+    brandName="Dermalogica"
+    url="dermalogica.com"
+    platform="美国站 · Chrome CDP · B 级容量差异"
+    positioning="以专业护肤、肤质适配与教育内容建立信任；固定 Special Cleansing Gel 8.4oz / 250ml，与 Grown Alchemist 200ml 洁面做同任务、不同容量的 B 级比较。"
+    priceTier="8.4 oz / 250mL · USD 49.00 one-time；Subscribe 当前同为 $49 + gift / free shipping（2026-12-05）"
+    accentBg="#5B6670"
+    accentInk="#FFFFFF"
+    culture={{ archetype: "专业护肤教育零售", origin: "导航将 Shop、Discover、Clear Start、Offers、Rewards 与专业服务连接，PDP 用肤质、成分、FAQ 和 4.7 / 4891 reviews 建立信任。", ethos: "helvetica-lt-pro、灰蓝正文、2px 按钮和 0px 输入形成专业但不高冷的零售界面。", targetFeeling: "用户能被专业术语说服，也能看到尺寸、订阅和服务信息，但移动首访被欢迎礼弹窗遮挡。" }}
+    expressions={[
+      { principle: "专业信息密度", mechanism: "PDP body 16/24px #5B6670；H1 与导航多用 helvetica-lt-pro 300–700；折叠 HOW TO USE / INGREDIENTS / FAQ 入口分层。", userFeeling: "信息足够专业，首屏仍需处理促销、会员与 Cookie 干扰。" },
+      { principle: "尺寸与订阅并列但不伪造优惠", mechanism: "8.4 oz selected；订阅文案写 free shipping + gift ($20 value)，价格仍显示 $49.00，没有订阅减价。", userFeeling: "权益价值与现金折扣分开，避免把礼物价值当折扣。" },
+      { principle: "低圆角专业控件", mechanism: ":root buttons-radius 2px、inputs-radius 0px、variant pills 40px；PDP 尺寸选项约 36px 高，主题触控治理到 44px。", userFeeling: "控件严谨、层级密集，移动操作需要更大的触控保障。" },
+    ]}
+    highlights={["8.4 oz / 250mL、USD 49.00；一/订阅同价，订阅权益为免运 + $20 value gift、每 3 个月配送。", "固定协议三次：Performance 67/61/48，中位 61；LCP 3.68/4.21/4.74s；第一次有加载过慢警告。", "桌面 PDP、首页、PLP 与移动首访弹窗证据均逐项 accepted；桌面 PDP 有 Cookie 遮挡边界。"]}
+    caveats={["与 Grown 200ml 比较为 B 级；订阅同价不等于权益相同，不能做功效或价格赢家。", "Quillaja、Balm Mint、Lavender 与清洁/舒缓描述均为官网自述，未做独立临床测试。", "移动 PDP 首访被欢迎礼 + Cookie 遮挡，不能从截图读取商品名、价格或 CTA。", "免运横幅、PDP 30 天退货、账户/退货/配送入口可见；完整排除项和结账规则未验证。", "本主题是基于公开证据的本地抽象，不是原站页面；当前未表示 Chromatic 已发布。"]}
+    capturedAt="2026-12-05"
+    coverage={[
+      { page: "Homepage", route: "/", status: "verified", statusLabel: "双端已审图", findings: "桌面 promo hero；移动欢迎礼与 Cookie 遮挡。" },
+      { page: "PLP", route: "/collections/cleansers", status: "verified", statusLabel: "双端已审图", findings: "价格/肤质筛选与洁面媒体；移动首访被弹窗遮挡。" },
+      { page: "PDP", route: "/products/special-cleansing-gel?variant=36070283215000", status: "verified", statusLabel: "固定 8.4oz 变体", findings: "USD 49、250mL、尺寸与订阅选项、Add to Cart。" },
+      { page: "Cart", route: "/cart", status: "limited", statusLabel: "空车", findings: "Your cart is empty；未创建真实购物车。" },
+      { page: "Checkout", route: "/checkout → /", status: "limited", statusLabel: "空车回首页", findings: "没有真实结账表单。" },
+      { page: "Account", route: "/account/login", status: "verified", statusLabel: "双端入口", findings: "Email/Password 登录与 Create account；未提交凭据。" },
+    ]}
+  />
+</Unstyled>

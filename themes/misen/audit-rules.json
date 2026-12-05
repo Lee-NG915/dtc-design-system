@@ -1,0 +1,29 @@
+{
+  "theme": "misen",
+  "evidenceTier": "C",
+  "thresholds": { "maxH1": 1, "minBodyFontSize": 16, "minTouchTarget": 44, "maxBrandWebfontFamilies": 2, "minTextContrast": 4.5 },
+  "required": [
+    "Product / Offer / AggregateRating / UnitPriceSpecification distinguished from visible claims",
+    "Blue variant ID, JPY price, capture date and canonical checked together",
+    "mobile first viewport distinguished from mobile DOM text below the fold",
+    "inventory copy explicitly unknown when absent",
+    "AICHI ACUTO440, 8-inch blade, 13.6-inch diagram, 58±2 HRC and hybrid geometry attributed to official copy",
+    "Use & Care body verified before care instructions are published",
+    "full warranty, shipping and returns evidence before conditions are claimed",
+    "three-run performance medians plus TBT / LCP spread and per-run warning differences",
+    "observed CTA contrast 3.74:1 retained as a finding; governed black-on-blue 5.62:1 labelled as local",
+    "accessible button names and governed 44px touch targets"
+  ],
+  "forbid": [
+    "cross-market currency conversion or price winner",
+    "performance winner, RUM, revenue or conversion inference",
+    "stock or transaction success inferred from ADD TO CART or Schema",
+    "untested sharpness, edge retention, durability, rustproofing or safety promise",
+    "full-tang claim borrowed from Material",
+    "dishwasher-care advice inferred from the brand rust-resistance test",
+    "unconditional lifetime warranty inferred from the PDP short claim",
+    "Shop All cookware or storage-set prices used as knife-set evidence",
+    "session URL, credentials, reviewer identity or local username path",
+    "claims of shared registration, parent verification or publication"
+  ]
+}

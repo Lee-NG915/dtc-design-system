@@ -1,0 +1,9 @@
+:root, [data-dtc-theme="grown-alchemist"] {
+  --dtc-bg-canvas: #fff; --dtc-bg-subtle: #f9f9f9; --dtc-bg-surface: #fff; --dtc-bg-promo: #000; --dtc-bg-accent: #d3d4d6; --dtc-bg-inverse: #000;
+  --dtc-text-primary: #000; --dtc-text-body: #000; --dtc-text-muted: #606060; --dtc-text-inverse: #fff; --dtc-text-promo: #fff; --dtc-text-danger: #ff3333;
+  --dtc-border-subtle: #e7e7e7; --dtc-border-default: #d3d4d6; --dtc-border-strong: #000; --dtc-focus-ring: #1f5fbf;
+  --dtc-font-display: "EuropaGroSHOP-MedCon", Helvetica, Arial, sans-serif; --dtc-font-body: "ArialNarrow", Helvetica, Arial, sans-serif; --dtc-font-mono: "SFMono-Regular", Consolas, monospace;
+  --dtc-text-h1-size: clamp(30px, 4vw, 54px); --dtc-text-h1-lh: 1.08; --dtc-text-h2-size: 24px; --dtc-text-h2-lh: 1.2; --dtc-text-body-size: 18px; --dtc-text-body-lh: 1.5; --dtc-text-cta-size: 16px;
+  --dtc-radius-button: 4px; --dtc-radius-input: 8px; --dtc-radius-card: 4px; --dtc-radius-modal: 0; --dtc-radius-badge: 4px; --dtc-radius-swatch: 50%;
+  --dtc-container-max: 1440px; --dtc-section-gap: 64px; --dtc-card-gap: 20px; --dtc-btn-height-sm: 44px; --dtc-btn-height-md: 44px; --dtc-btn-height-lg: 48px; --dtc-btn-weight: 500; --dtc-input-height: 56px;
+}

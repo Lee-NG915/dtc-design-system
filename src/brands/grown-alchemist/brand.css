@@ -1,0 +1,48 @@
+/* Grown Alchemist · public US-page computed CSS abstraction · 2026-12-05 */
+[data-brand="grown-alchemist"] {
+  --ds-p-canvas: #ffffff;
+  --ds-p-ink: #000000;
+  --ds-p-grey-90: #606060;
+  --ds-p-grey-light: #d3d4d6;
+  --ds-p-gunmetal: #7e7b79;
+  --ds-font-display: "EuropaGroSHOP-MedCon", Helvetica, Arial, sans-serif;
+  --ds-font-body: "ArialNarrow", Helvetica, Arial, sans-serif;
+  --ds-font-mono: "SFMono-Regular", Consolas, monospace;
+  --ds-bg-canvas: var(--ds-p-canvas);
+  --ds-bg-subtle: #f9f9f9;
+  --ds-bg-surface: #ffffff;
+  --ds-bg-inverse: var(--ds-p-ink);
+  --ds-bg-accent: #d3d4d6;
+  --ds-bg-promo: #000000;
+  --ds-text-primary: var(--ds-p-ink);
+  --ds-text-body: var(--ds-p-ink);
+  --ds-text-muted: var(--ds-p-grey-90);
+  --ds-text-inverse: #ffffff;
+  --ds-text-promo: #ffffff;
+  --ds-text-danger: #ff3333;
+  --ds-border-subtle: #e7e7e7;
+  --ds-border-default: var(--ds-p-grey-light);
+  --ds-border-strong: var(--ds-p-ink);
+  --ds-focus-ring: #1f5fbf;
+  --ds-radius-none: 0px;
+  --ds-radius-button: 4px;
+  --ds-radius-input: 8px;
+  --ds-radius-card: 4px;
+  --ds-radius-badge: 4px;
+  --ds-radius-swatch: 50%;
+  --ds-btn-font-weight: 500;
+  --ds-btn-letter-spacing: 0;
+  --ds-btn-outline-width: 1px;
+  --ds-btn-padding-md: 0 24px;
+  --ds-btn-height-sm: 44px;
+  --ds-btn-height-md: 44px;
+  --ds-btn-height-lg: 48px;
+  --ds-input-border-top: 1px solid var(--ds-border-default);
+  --ds-input-border-right: 1px solid var(--ds-border-default);
+  --ds-input-border-left: 1px solid var(--ds-border-default);
+  --ds-input-border-bottom: 1px solid var(--ds-border-default);
+  --ds-input-padding: 12px;
+  --ds-input-height: 56px;
+  --ds-header-height: 80px;
+  --ds-announcement-height: 36px;
+}

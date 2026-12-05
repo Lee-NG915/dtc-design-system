@@ -22,6 +22,16 @@ import "../src/brands/wild-one/brand.css";
 import "../src/brands/fable-pets/brand.css";
 import "../src/brands/warby-parker/brand.css";
 import "../src/brands/ace-and-tate/brand.css";
+import "../src/brands/owala/brand.css";
+import "../src/brands/swell/brand.css";
+import "../src/brands/material-kitchen/brand.css";
+import "../src/brands/misen/brand.css";
+import "../src/brands/grown-alchemist/brand.css";
+import "../src/brands/dermalogica/brand.css";
+import "../src/brands/olaplex/brand.css";
+import "../src/brands/k18/brand.css";
+import "../src/brands/leuchtturm1917/brand.css";
+import "../src/brands/moleskine/brand.css";
 
 const docsTheme = create({
   base: "light",
@@ -145,6 +155,26 @@ const preview: Preview = {
           ["品牌档案", "基础规范", "基础组件", "电商漏斗页"],
           "Ace & Tate",
           ["品牌档案", "基础规范", "基础组件", "电商漏斗页"],
+          "Owala",
+          ["品牌档案", "基础规范", "基础组件", "电商漏斗页"],
+          "S'well",
+          ["品牌档案", "基础规范", "基础组件", "电商漏斗页"],
+          "Material Kitchen",
+          ["品牌档案", "基础规范", "基础组件", "电商漏斗页"],
+          "Misen",
+          ["品牌档案", "基础规范", "基础组件", "电商漏斗页"],
+          "Grown Alchemist",
+          ["品牌档案", "基础规范", "基础组件", "电商漏斗页"],
+          "Dermalogica",
+          ["品牌档案", "基础规范", "基础组件", "电商漏斗页"],
+          "OLAPLEX",
+          ["品牌档案", "基础规范", "基础组件", "电商漏斗页"],
+          "K18",
+          ["品牌档案", "基础规范", "基础组件", "电商漏斗页"],
+          "LEUCHTTURM1917",
+          ["品牌档案", "基础规范", "基础组件", "电商漏斗页"],
+          "Moleskine",
+          ["品牌档案", "基础规范", "基础组件", "电商漏斗页"],
         ],
       },
     },
@@ -177,6 +207,16 @@ const preview: Preview = {
           { value: "fable-pets", title: "Fable Pets" },
           { value: "warby-parker", title: "Warby Parker" },
           { value: "ace-and-tate", title: "Ace & Tate" },
+          { value: "owala", title: "Owala" },
+          { value: "swell", title: "S'well" },
+          { value: "material-kitchen", title: "Material Kitchen" },
+          { value: "misen", title: "Misen" },
+          { value: "grown-alchemist", title: "Grown Alchemist" },
+          { value: "dermalogica", title: "Dermalogica" },
+          { value: "olaplex", title: "OLAPLEX" },
+          { value: "k18", title: "K18" },
+          { value: "leuchtturm1917", title: "LEUCHTTURM1917" },
+          { value: "moleskine", title: "Moleskine" },
         ],
         dynamicTitle: true,
       },

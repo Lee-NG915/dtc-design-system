@@ -1,0 +1,33 @@
+import { Meta, Unstyled } from "@storybook/blocks";
+import { BrandDossierView } from "../../shared/BrandDossierView";
+import "./brand.css";
+
+<Meta title="LEUCHTTURM1917/品牌档案" parameters={{ brand: "leuchtturm1917" }} />
+<Unstyled>
+  <BrandDossierView
+    brandName="LEUCHTTURM1917"
+    url="leuchtturm1917.com"
+    platform="公开官网 · Chrome CDP · C 级跨市场"
+    positioning="以手写、思考与归档为核心，固定 SKU 直接展示页数、纸张、装订和个性化入口；本次与 Moleskine 美国 Large 本对照，尺寸与市场都不同。"
+    priceTier="Medium A5 · Gold · Dotted · EUR 24.50 incl. VAT（2026-12-05）"
+    accentBg="#000000"
+    accentInk="#FFFFFF"
+    culture={{ archetype: "德国手写归档工具", origin: "首页以 Denken mit der Hand 串联笔记本、规划本、书写工具和个性化。", ethos: "Helvetica 体系、黑白高对比与低圆角控件把规格放在购买动作之前。", targetFeeling: "用户可以按页码、纸张和格式做理性选择，而不是只靠封面氛围。" }}
+    expressions={[
+      { principle: "规格先于氛围", mechanism: "固定 PDP H1 桌面 28/30.8px、移动 22/24.2px；正文 16/24px。标题字体名为 Helvetica Neue Bold，但 computed weight 仍为 400，主题不擅自改成 700。", userFeeling: "规格可扫描，移动标题仍保留完整商品名。" },
+      { principle: "双动作、低圆角", mechanism: "Personalize 为 42px 高、5px 圆角；Add to Cart 为 50px 高，右侧 5px 圆角。主题把触控治理到至少 44px。", userFeeling: "个性化与直接购买并存，动作关系清楚。" },
+      { principle: "页码和退换条件一起讲", mechanism: "251 numbered pages、2 page markers、80 g/m²；30 天退货与 14 天撤回按不同条款分列。", userFeeling: "适合做长期使用决策，但必须读清运费、费用与定制品排除。" },
+    ]}
+    highlights={["SKU 400433；EUR 24.50 含 VAT、未含运费；PDP 可见 Item in stock 与 5–10 working days。", "固定协议三次：Performance 84/80/82，中位 82；LCP 中位 2,758.669ms；三次 CLS 均为 0。", "12 张双端与政策接受图；运输、撤回、退货与法定保障口径分别存底。"]}
+    caveats={["C 级：欧洲英文/EUR vs 美国 USD；Medium A5 145×210mm vs Moleskine Large 5×8.25in，不换汇、不判价格赢家。", "按钮、库存文案与 Schema 不等于真实下单成功；未加购、登录或支付。", "纸张手感、透墨、平摊与耐久均未实测；官网描述不升级为实验结论。", "本主题是基于公开证据的本地抽象，不是原站页面；当前未表示 Chromatic 已发布。"]}
+    capturedAt="2026-12-05"
+    coverage={[
+      { page: "Homepage", route: "/", status: "verified", statusLabel: "双端已审图", findings: "促销与 cookie 同现；手写文化和品类导航可见。" },
+      { page: "PLP", route: "/notebooks/", status: "verified", statusLabel: "双端已审图", findings: "Notebooks 标题与场景图；商品卡位于首屏下方。" },
+      { page: "PDP", route: "/notebook-medium-a5-hardcover-251-numbered-pages-gold-dotted-1.html", status: "verified", statusLabel: "固定 SKU", findings: "SKU 400433、A5、Gold Dotted、251 页、EUR 24.50。" },
+      { page: "Cart", route: "/checkout/cart/", status: "limited", statusLabel: "空车", findings: "空车与 EU 法定保障图；未创建真实购物车。" },
+      { page: "Checkout", route: "/checkout/cart/", status: "limited", statusLabel: "未进入支付", findings: "无真实地址、运费或支付字段。" },
+      { page: "Account", route: "/customers/login/", status: "verified", statusLabel: "双端入口", findings: "登录与注册入口；未提交凭据。" },
+    ]}
+  />
+</Unstyled>

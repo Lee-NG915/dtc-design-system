@@ -1,0 +1,45 @@
+import { Meta, Unstyled } from "@storybook/blocks";
+import { BrandDossierView } from "../../shared/BrandDossierView";
+import "./brand.css";
+
+<Meta title="Material Kitchen/品牌档案" parameters={{ brand: "material-kitchen" }} />
+<Unstyled>
+  <BrandDossierView
+    brandName="Material Kitchen"
+    url="materialkitchen.com/products/the-8-knife"
+    platform="Shopify / Okendo 信号 · Chrome CDP · C 级跨市场"
+    positioning="本次只核 The 8&quot; Knife / Cool Neutral 单刀与公开漏斗；PLP 套装名称和价格单列，不将套装或加购品混入 $105。"
+    priceTier="Cool Neutral：$105（2026-12-05 快照；可见 PDP 未给 ISO 币种；不换汇、不判价格赢家）"
+    accentBg="#1D322D"
+    accentInk="#CBCAC0"
+    culture={{ archetype: "材料与设计导向的厨房工具", origin: "首页以 Smart & Sustainable 和植物基产品叙事开场；PDP 将钢材、全龙骨、手柄、刃角和护理放在同一商品叙事中。", ethos: "Teodor 展示气质与 Rom 正文并存，米白底、深绿方形按钮和双色圆形色卡构成购物界面。", targetFeeling: "先理解材料和结构，再进入颜色、价格与加购；不把品牌文案当成实物性能验证。" }}
+    expressions={[
+      { principle: "Rom + Teodor 的双字体层级", mechanism: "PDP body computed 为 Rom 14px、#1D322D、#FDFCEE；:root 另给 Teodor accent 字体。主按钮 Rom 16/22px、400。", userFeeling: "编辑感与产品说明并存；Teodor 字重和标题字阶本次未采样，不补造。" },
+      { principle: "深色 0px 购物控件", mechanism: "Add to cart computed 为 #1D322D + #CBCAC0、60px 高、0px 圆角，对比度 8.24:1；Cool Neutral 与 Almost Black 色卡为 50%。", userFeeling: "购买动作明确；本地小按钮仍治理到至少 44px。" },
+      { principle: "规格先于性能外推", mechanism: "官网写 8 英寸刃长、13.5 英寸总长、full tang、13° 刃角与 Hand-wash recommended；套装和 add-ons 单独标价。", userFeeling: "能核对当前单品，不把全龙骨或低温处理文案改写为安全、锋利或耐久实测。" },
+    ]}
+    highlights={[
+      "六页双端均尝试：首页 / Knives PLP / PDP / 空车共 8 张 accepted；checkout 回首页 2 张 rejected；account 跳转 shopify.com 后 host rejected、无图。",
+      "固定协议三次中位数：Performance 55、Accessibility 76、Best Practices 73、SEO 85；LCP 17,562.424ms、TBT 390.500ms、CLS 0.000070、7,479,027 bytes。",
+      "Material 三次 LCP 为 17.56s / 22.54s / 5.64s，Performance 52 / 55 / 63；三次均有加载过慢、结果可能不完整警告。",
+      "真实 Token 包含 #FDFCEE、#1D322D、#F9E9C8、#CBCAC0、#A4ABA3；#A4ABA3 在米白底仅 2.28:1，不作为正常正文灰字。"
+    ]}
+    caveats={[
+      "C 级跨市场对照：Material 为 $ 标价与 US 地区重定向线索，Misen 为 JPY/JP；不换汇，不判价格或性能赢家。",
+      "Add to cart 可见不等于真实库存或交易成功；未加购、未输入地址、未测试折扣、登录或支付。空车 Checkout $0 也不是订单总价。",
+      "满 $100 免邮只是当次页面短句；适用地区、商品、时效、费用、退换窗口/状态/包装/费用和质保全文均未采集。",
+      "官网的高碳不锈钢、全龙骨、13°、热处理与低温处理都是品牌自述；本研究没有实物锋利度、耐久、安全或防锈测试。",
+      "正式性能证据见 research/2026-12-05-kitchen-knives-duel/evidence/performance-summary.json；必须同时保留逐次波动和全部警告，不外推 RUM、转化或收入。",
+      "本主题是基于公开证据的本地抽象，不是原站页面；当前未表示 Chromatic 已发布。"
+    ]}
+    capturedAt="2026-12-05"
+    coverage={[
+      { page: "Homepage", route: "/", status: "limited", statusLabel: "双端已审图 · C 级", findings: "Thought of you、MK Free Set、Shop MK Free Set；桌面分栏，移动图片先于文案。" },
+      { page: "PLP", route: "/collections/knives", status: "limited", statusLabel: "双端已审图", findings: "单刀与套装并列；DOM 另核 Trio $195/$225、Knives + Stand $295/$335、Luxury Bundle $395/$460；套装内容未核。" },
+      { page: "PDP", route: "/products/the-8-knife", status: "limited", statusLabel: "Cool Neutral 双端已审图", findings: "$105、Add to cart、全龙骨/钢材/尺寸/护理官网自述；无明确库存文案。" },
+      { page: "Cart", route: "/cart", status: "limited", statusLabel: "空车双端", findings: "Cart 0、$100 left for free shipping、Checkout $0；不是有商品购物车。" },
+      { page: "Checkout", route: "/checkout", status: "limited", statusLabel: "回首页 · 图片 rejected", findings: "双端无真实表单；不接受为结账证据。" },
+      { page: "Account", route: "/account/login", status: "limited", statusLabel: "host rejected · 无图", findings: "最终 shopify.com 不在白名单；登录机制未知，未提交凭据。" },
+    ]}
+  />
+</Unstyled>

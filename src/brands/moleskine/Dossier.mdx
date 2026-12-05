@@ -1,0 +1,33 @@
+import { Meta, Unstyled } from "@storybook/blocks";
+import { BrandDossierView } from "../../shared/BrandDossierView";
+import "./brand.css";
+
+<Meta title="Moleskine/品牌档案" parameters={{ brand: "moleskine" }} />
+<Unstyled>
+  <BrandDossierView
+    brandName="Moleskine"
+    url="moleskine.com/en-us/"
+    platform="美国英文站 · Chrome CDP · C 级跨市场"
+    positioning="以 The Original Notebook 和创意文化为核心，用颜色、尺寸、内页矩阵、会员和个性化连接经典本与礼赠场景；本次固定 Sapphire Blue / Large / Dotted 单品。"
+    priceTier="Classic Notebook Sapphire Blue · Large Dotted · USD 26.00（2026-12-05）"
+    accentBg="#FB663A"
+    accentInk="#211D1D"
+    culture={{ archetype: "文化型创意笔记本", origin: "首页把 Original Notebook、Smart、个性化、会员与礼赠并列。", ethos: "Brandon Grotesque、暖白画布、深墨按钮和橙色会员 CTA 组合出编辑零售感。", targetFeeling: "用户先进入创作与身份想象，再通过尺寸、内页和颜色完成选择。" }}
+    expressions={[
+      { principle: "矩阵化选款", mechanism: "固定 PDP 用颜色、Pocket/Medium/Large/XL 与 Dotted/Ruled/Squared/Plain 组织变体；价格 USD 26。不同尺寸或内页不可混成当前 SKU。", userFeeling: "选择维度清楚，但需要先锁定具体组合。" },
+      { principle: "Brandon + 大字号叙事", mechanism: "PDP H1 桌面 40px、移动 27.85px、weight 500；body 桌面 20px、移动 18px。部分元素 computed line-height 为 0px，主题不复用该缺陷。", userFeeling: "编辑感强，移动端以商品图和标题建立氛围。" },
+      { principle: "橙色会员与深墨购物控件", mechanism: "会员 CTA 为 #FB663A；商品主按钮 #211D1D、48px 高、4px 圆角。主题保留识别色，正文对比与触控按 WCAG 治理。", userFeeling: "会员促销和直接购买各有主色，避免互相抢焦点。" },
+    ]}
+    highlights={["固定 SKU 8058341715437：Sapphire Blue、Large 5×8.25in、Dotted、USD 26；黑色同规格另显示 Sold Out。" , "固定协议三次：Performance 42/55/58，中位 55；LCP 约 11.47–12.60s；首次 CLS 0.3086，后两次 0。", "配送、14 天退货、退货运费、个性化排除与 12/24 个月商业保修均有结构化政策证据。"]}
+    caveats={["C 级：美国 USD 与欧洲 EUR、Large 与 A5 不同；不使用系列起价，不换汇，不判价格赢家。", "Add to bag 与 Schema InStock 不代表真实库存或下单成功；未加购、登录或支付。", "页数与装订结构未在当前 PDP 明示；纸张手感、透墨与翻页寿命未实测。", "性能中位 CLS=0 会掩盖第一次 0.3086，公开比较必须显示逐次值。", "本主题是基于公开证据的本地抽象，不是原站页面；当前未表示 Chromatic 已发布。"]}
+    capturedAt="2026-12-05"
+    coverage={[
+      { page: "Homepage", route: "/en-us/", status: "verified", statusLabel: "双端已审图", findings: "美国英文地区；桌面会员弹窗，移动以 cookie 为主。" },
+      { page: "PLP", route: "/en-us/shop/notebooks/", status: "verified", statusLabel: "双端已审图", findings: "分类与商品列表；会员/cookie 影响可见范围。" },
+      { page: "PDP", route: "/en-us/shop/notebooks/the-original-notebook/classic-notebook-sapphire-blue-8058341715437.html", status: "verified", statusLabel: "固定 SKU", findings: "Sapphire Blue、Large、Dotted、USD 26、Add to bag。" },
+      { page: "Cart", route: "/en-us/cart/", status: "limited", statusLabel: "空袋", findings: "Your bag is empty；未创建真实购物车。" },
+      { page: "Checkout", route: "/en-us/checkout/", status: "limited", statusLabel: "回空袋", findings: "无商品会话最终回 cart；无支付表单。" },
+      { page: "Account", route: "/en-us/account/login/", status: "verified", statusLabel: "双端入口", findings: "登录、新客与无需注册订单查询；未提交字段。" },
+    ]}
+  />
+</Unstyled>

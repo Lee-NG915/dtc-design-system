@@ -1,0 +1,33 @@
+import { Meta, Unstyled } from "@storybook/blocks";
+import { BrandDossierView } from "../../shared/BrandDossierView";
+import "./brand.css";
+
+<Meta title="OLAPLEX/品牌档案" parameters={{ brand: "olaplex" }} />
+<Unstyled>
+  <BrandDossierView
+    brandName="OLAPLEX"
+    url="olaplex.com"
+    platform="美国站 · Chrome CDP · B 级容量差异"
+    positioning="以 bond-building / repair 技术、黑色编辑字体和红色品牌线建立专业护发识别；本次固定 N°.3PLUS 100mL，与 K18 50mL 免洗修护做同任务、不同容量和使用方式的 B 级比较。"
+    priceTier="N°.3PLUS Full Size 100mL · USD 34.00 / Subscribe & Save 10% USD 30.60（2026-12-05）"
+    accentBg="#000000"
+    accentInk="#FFFFFF"
+    culture={{ archetype: "专业修护科技护发", origin: "首页以 Holiday Gift Guide、Shop、Bestsellers、Hair Quizzes、Offers 与 Pro Site 组织零售和专业渠道。", ethos: "ABC Diatype 与 Semi-Mono、黑白高对比、红色品牌线和药丸规格按钮形成实验室式专业感。", targetFeeling: "用户先看到技术承诺和规格，再用订阅价与使用步骤判断是否进入日常护理。" }}
+    expressions={[
+      { principle: "技术名 + 等宽规格", mechanism: "ABC Diatype 标题与 ABC Diatype Semi-Mono 控件；规格 pill 30px 高、60px 圆角；主购买控件黑底白字。", userFeeling: "护理步骤与规格像专业说明书，产品名和成分更突出。" },
+      { principle: "一次性与订阅价同屏", mechanism: "One-time $34；Subscribe & Save 10% 明确显示 $30.60；与 250mL Jumbo $68 分开。", userFeeling: "用户能看到订阅现金优惠，但需自行核对频率、取消和资格。" },
+      { principle: "高饱和活动层与常态 PDP 分离", mechanism: "首页节日活动用红色与大幅 campaign；PDP 保持黑白与克制的购买区。主题不把活动 banner 变成常态 CTA。", userFeeling: "活动能被看见，商品页仍维持专业和规格优先。" },
+    ]}
+    highlights={["100mL / USD 34；订阅 10% 为 USD 30.60；Jumbo 250mL 为 USD 68，单独记录。" , "固定协议三次：Performance 47/54/44，中位 47；LCP 3.25–4.74s；TBT 1485–2371ms；CLS 0.0311/0.0314/0.1293。", "传输体积中位约 51.46MB；第三次 URL 带 market-selector-popup，逐次状态必须保留。"]}
+    caveats={["与 K18 50ml、免洗 4 分钟不同；B 级比较，不把每毫升差价或品牌技术名当效果赢家。", "3-minute pre-shampoo、repair、stronger hair、protein-free 等均为官网自述，未做发丝实验。", "Free Shipping on $50+ 可见；完整配送、退货、地区与订阅条款未在结账验证。", "空车 checkout 回首页、账户为公开登录页；没有真实加购或支付。", "本主题是基于公开证据的本地抽象，不是原站页面；当前未表示 Chromatic 已发布。"]}
+    capturedAt="2026-12-05"
+    coverage={[
+      { page: "Homepage", route: "/", status: "verified", statusLabel: "双端已审图", findings: "Holiday hero、最高 30% 套装活动、免运与赠礼码。" },
+      { page: "PLP", route: "/collections/treat", status: "verified", statusLabel: "双端已审图", findings: "19 results；No.3PLUS $34–$68 区间；移动 cookie 遮挡。" },
+      { page: "PDP", route: "/products/olaplex-n-3plus-complete-repair-treatment-100ml", status: "verified", statusLabel: "固定 100mL", findings: "USD 34、订阅 $30.60、3 分钟洗前步骤。" },
+      { page: "Cart", route: "/?showLlamaCart=1", status: "limited", statusLabel: "空车抽屉", findings: "Your Cart is Empty；推荐商品不属于购物车。" },
+      { page: "Checkout", route: "/checkout → /", status: "limited", statusLabel: "空车回首页", findings: "无真实地址、运费或支付。" },
+      { page: "Account", route: "/account/login", status: "verified", statusLabel: "双端入口", findings: "Email/Password、Create account、专业入口；未提交凭据。" },
+    ]}
+  />
+</Unstyled>

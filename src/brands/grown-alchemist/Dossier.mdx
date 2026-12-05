@@ -1,0 +1,33 @@
+import { Meta, Unstyled } from "@storybook/blocks";
+import { BrandDossierView } from "../../shared/BrandDossierView";
+import "./brand.css";
+
+<Meta title="Grown Alchemist/品牌档案" parameters={{ brand: "grown-alchemist" }} />
+<Unstyled>
+  <BrandDossierView
+    brandName="Grown Alchemist"
+    url="grownalchemist.com"
+    platform="美国站 · Chrome CDP · B 级容量差异"
+    positioning="以植物活性物、配方透明和黑色编辑式包装建立高端护肤感；本次固定 Gentle Gel Facial Cleanser 200ml，与 Dermalogica 250ml 洁面做同任务、不同容量的 B 级比较。"
+    priceTier="200ml · USD 38.00 one-time / USD 32.30 Subscribe & Save 15%（2026-12-05）"
+    accentBg="#000000"
+    accentInk="#FFFFFF"
+    culture={{ archetype: "植物科技编辑护肤", origin: "首页以 Skincare、Bodycare、Haircare 与礼赠组织产品，并用黑色瓶身和成分叙事建立专业感。", ethos: "EuropaGro 标题、Arial Narrow 正文、黑白高对比与 4px 控件让成分与购买动作同时存在。", targetFeeling: "用户感到配方有讲究、包装克制，同时看到明确单次购买和订阅价格。" }}
+    expressions={[
+      { principle: "黑白编辑式货架", mechanism: "body ArialNarrow 18px 黑字白底；heading EuropaGroSHOP-MedCon；PDP 规格按钮 48px 高、4px 圆角。", userFeeling: "视觉像杂志与实验室的混合，商品和成分信息清晰。" },
+      { principle: "同屏展示购买方式价差", mechanism: "One time purchase $38；Subscribe & Save 15% 显示原价 $38 与 $32.30；当前为 USD 美国站。", userFeeling: "用户不必自己计算订阅优惠，但需要理解条款和配送频率。" },
+      { principle: "成分叙事与多 H1", mechanism: "PDP DOM 同时检出商品名、94% NATURAL、WILLOW BARK 三个可见 H1；主题只保留一个语义标题，其他内容改为说明层级。", userFeeling: "原站强调成分卖点，抽象组件提高标题语义可读性。" },
+    ]}
+    highlights={["200ml / USD 38 one-time；Subscribe & Save 15% / USD 32.30；50ml 为另一规格。" , "固定协议三次：Performance 47/32/31，中位 32；LCP 5.38/15.47/6.49s；TBT 623/1598.5/2188ms。", "PDP 最终重定向到 `-1` canonical URL；六个桌面/移动关键图已接受，空车与账户边界单列。"]}
+    caveats={["与 Dermalogica 250ml 比较为 B 级；单位价只能算术展示，不判功效或性价比赢家。", "94% natural、rose、aloe、willow bark 与清洁效果均是官网自述，未做独立皮肤测试。", "订阅价格、免费配送门槛与退货入口可见；订阅条款、最终运费和退货完整排除项未在结账验证。", "账户跳转 shopify.com，未在白名单内采集；空车 checkout 回首页，无真实支付。", "本主题是基于公开证据的本地抽象，不是原站页面；当前未表示 Chromatic 已发布。"]}
+    capturedAt="2026-12-05"
+    coverage={[
+      { page: "Homepage", route: "/", status: "verified", statusLabel: "双端已审图", findings: "25% off 活动、礼赠、Skincare/Bodycare/Haircare 导航。" },
+      { page: "PLP", route: "/collections/skincare", status: "verified", statusLabel: "双端已审图", findings: "27 products；洁面卡 $38；cookie 遮挡部分内容。" },
+      { page: "PDP", route: "/products/gentle-gel-facial-cleanser-200ml-1", status: "verified", statusLabel: "固定规格", findings: "200ml、USD 38、订阅 $32.30、Add to Cart。" },
+      { page: "Cart", route: "/cart → /", status: "limited", statusLabel: "空车抽屉", findings: "Your cart is empty；总计 USD 0；未加购。" },
+      { page: "Checkout", route: "/checkout → /", status: "limited", statusLabel: "空车回首页", findings: "没有真实结账表单或支付。" },
+      { page: "Account", route: "/account/login → shopify.com", status: "limited", statusLabel: "跨 host 未采集", findings: "最终 host 不在白名单；无登录字段截图。" },
+    ]}
+  />
+</Unstyled>

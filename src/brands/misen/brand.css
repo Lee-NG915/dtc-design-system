@@ -1,0 +1,48 @@
+/* Misen — public JP-page computed CSS abstraction, sampled 2026-12-05. */
+[data-brand="misen"] {
+  --ds-p-canvas: #ffffff;
+  --ds-p-ink: #000000;
+  --ds-p-cta-blue: #1585ee;
+  --ds-p-muted: #515151;
+  --ds-p-blue-swatch: #2e5283;
+  --ds-p-red-swatch: #d82327;
+  --ds-font-display: "polymath-display", Arial, sans-serif;
+  --ds-font-body: "polymath", "Helvetica Neue", Arial, sans-serif;
+  --ds-font-mono: "SFMono-Regular", Consolas, monospace;
+  --ds-bg-canvas: var(--ds-p-canvas);
+  --ds-bg-subtle: #ffffff;
+  --ds-bg-surface: #ffffff;
+  --ds-bg-inverse: var(--ds-p-cta-blue);
+  --ds-bg-accent: var(--ds-p-cta-blue);
+  --ds-bg-promo: var(--ds-p-cta-blue);
+  --ds-text-promo: var(--ds-p-ink);
+  --ds-text-primary: var(--ds-p-ink);
+  --ds-text-body: var(--ds-p-ink);
+  --ds-text-muted: var(--ds-p-muted);
+  /* Governance: observed CTA used white on #1585EE (3.74:1); local abstract uses black (5.62:1). */
+  --ds-text-inverse: var(--ds-p-ink);
+  --ds-text-danger: var(--ds-p-red-swatch);
+  --ds-border-subtle: var(--ds-p-muted);
+  --ds-border-default: var(--ds-p-muted);
+  --ds-border-strong: var(--ds-p-ink);
+  --ds-focus-ring: var(--ds-p-ink);
+  --ds-radius-none: 0px;
+  --ds-radius-button: 2px;
+  --ds-radius-input: 2px;
+  --ds-radius-card: 0px;
+  --ds-radius-badge: 2px;
+  --ds-radius-swatch: 100px;
+  --ds-btn-font-weight: 800;
+  --ds-btn-letter-spacing: 0;
+  --ds-btn-outline-width: 1px;
+  --ds-btn-padding-md: 0 24px;
+  --ds-btn-height-sm: 44px;
+  --ds-btn-height-md: 44px;
+  --ds-btn-height-lg: 52px;
+  --ds-input-border-top: 1px solid var(--ds-border-default);
+  --ds-input-border-right: 1px solid var(--ds-border-default);
+  --ds-input-border-left: 1px solid var(--ds-border-default);
+  --ds-input-border-bottom: 1px solid var(--ds-border-default);
+  --ds-input-padding: 12px;
+  --ds-input-height: 52px;
+}

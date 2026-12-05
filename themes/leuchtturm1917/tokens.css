@@ -1,0 +1,9 @@
+:root, [data-dtc-theme="leuchtturm1917"] {
+  --dtc-bg-canvas: #fff; --dtc-bg-subtle: #f5f5f2; --dtc-bg-surface: #fff; --dtc-bg-promo: #eeeeea; --dtc-bg-accent: #c9a768; --dtc-bg-inverse: #393d3f;
+  --dtc-text-primary: #000; --dtc-text-body: #000; --dtc-text-muted: #4d4d4d; --dtc-text-inverse: #fff; --dtc-text-danger: #9d1f1f;
+  --dtc-border-subtle: #deded8; --dtc-border-default: #8a8d8b; --dtc-border-strong: #000; --dtc-focus-ring: #1f5fbf;
+  --dtc-font-display: "Helvetica Neue", Helvetica, Arial, sans-serif; --dtc-font-body: "Helvetica Regular", Helvetica, Arial, sans-serif; --dtc-font-mono: "SFMono-Regular", Consolas, monospace;
+  --dtc-text-h1-size: 28px; --dtc-text-h1-lh: 1.1; --dtc-text-h2-size: 22px; --dtc-text-h2-lh: 1.2; --dtc-text-body-size: 16px; --dtc-text-body-lh: 1.5; --dtc-text-cta-size: 14px;
+  --dtc-radius-button: 5px; --dtc-radius-input: 0; --dtc-radius-card: 0; --dtc-radius-modal: 0; --dtc-radius-badge: 5px; --dtc-radius-swatch: 50%;
+  --dtc-container-max: 1440px; --dtc-section-gap: 64px; --dtc-card-gap: 20px; --dtc-btn-height-sm: 44px; --dtc-btn-height-md: 44px; --dtc-btn-height-lg: 50px; --dtc-btn-weight: 400; --dtc-input-height: 48px;
+}

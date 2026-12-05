@@ -1,0 +1,14 @@
+/* Owala local governed abstraction. Source evidence: C-tier Japan session, 2026-12-05. */
+:root, [data-dtc-theme="owala"] {
+  --dtc-bg-canvas: #ffffff; --dtc-bg-subtle: #e7e7e7; --dtc-bg-surface: #ffffff;
+  --dtc-bg-promo: #293a8f; --dtc-bg-inverse: #4b4c4e; --dtc-bg-accent: #855763;
+  --dtc-text-primary: #4b4c4e; --dtc-text-body: #4b4c4e; --dtc-text-muted: #3a3a3a; --dtc-text-inverse: #ffffff;
+  --dtc-text-danger: #a52222; --dtc-border-subtle: #e7e7e7; --dtc-border-default: #4b4c4e; --dtc-border-strong: #171717; --dtc-focus-ring: #293a8f;
+  --dtc-font-display: "Radomir-Tinkov-Gilroy-Bold", "Gilroy", Arial, sans-serif; --dtc-font-body: "Radomir-Tinkov-Gilroy-Regular", "Gilroy", Arial, sans-serif; --dtc-font-mono: "SFMono-Regular", Consolas, monospace;
+  --dtc-text-h1-size: clamp(32px, 4.5vw, 56px); --dtc-text-h1-lh: 1.05; --dtc-text-h2-size: 24px; --dtc-text-h2-lh: 1.2;
+  --dtc-text-body-size: 16px; --dtc-text-body-lh: 1.5; --dtc-text-cta-size: 16px; --dtc-text-cta-ls: 0;
+  --dtc-radius-button: 999px; --dtc-radius-input: 0; --dtc-radius-card: 6px; --dtc-radius-modal: 6px; --dtc-radius-badge: 999px; --dtc-radius-swatch: 50%;
+  --dtc-container-max: 1440px; --dtc-section-gap: 64px; --dtc-card-gap: 20px; --dtc-header-height: 72px; --dtc-announcement-height: 44px;
+  --dtc-btn-height-sm: 44px; --dtc-btn-height-md: 50px; --dtc-btn-height-lg: 60px; --dtc-btn-weight: 500; --dtc-input-height: 64px; --dtc-accordion-row-height: 56px;
+  --dtc-input-border-top: 1px solid var(--dtc-border-default); --dtc-input-border-right: 1px solid var(--dtc-border-default); --dtc-input-border-left: 1px solid var(--dtc-border-default); --dtc-input-border-bottom: 1px solid var(--dtc-border-default);
+}

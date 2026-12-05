@@ -1,0 +1,33 @@
+import { Meta, Unstyled } from "@storybook/blocks";
+import { BrandDossierView } from "../../shared/BrandDossierView";
+import "./brand.css";
+
+<Meta title="S'well/品牌档案" parameters={{ brand: "swell" }} />
+<Unstyled>
+  <BrandDossierView
+    brandName="S'well"
+    url="swell.com"
+    platform="首页静态 HTML · C 级 · 无视觉验收"
+    positioning="首页标题从不锈钢水瓶延伸到食品容器，导航覆盖 Glass、Drinkware、Food Storage、Travel & Home 与企业/批发；本轮没有有效 PDP。"
+    priceTier="Glass Original 18oz 价格未采集 · PDP 429 · 不比价"
+    accentBg="#1A1A1A"
+    accentInk="#FFFFFF"
+    culture={{ archetype: "首页静态证据的饮水与生活方式用品", origin: "只使用 429 前取得的首页公开响应，不补写品牌历史或商品结构。", ethos: "Sharp 字体变量、黑色主按钮、蓝色次按钮和 40px pill 来自首页内联 token；不是 computed CSS。", targetFeeling: "本地故事展示事实与缺口，不把未采集页面画成真实商店。" }}
+    expressions={[
+      { principle: "Sharp 字体角色", mechanism: "首页源码定义 heading SharpBold10 / 400、heading-2 SharpMedium23、正文 SharpBook23 / 400。", userFeeling: "本地使用通用回退，不分发字体文件，不声称已验证实际渲染。" },
+      { principle: "黑色主按钮 + 蓝色次按钮", mechanism: "primary 为 26 26 26 + 白字，secondary 为 2 54 255 + 白字；按钮与 variant pill 源码半径 40px。", userFeeling: "对比明确的控件抽象；商品颜色仍未采集。" },
+      { principle: "直角输入与卡片", mechanism: "inputs、product card、media 和 popup 的源码半径为 0px；另一 legacy rounded-input 为 0.625rem，保留变量冲突说明。", userFeeling: "本地输入统一 0px 是治理选择，不是全站实测结论。" },
+    ]}
+    highlights={["首页可见 The 18oz Glass Original Bottle、Pure glass. Zero plastic. Crisp, clean sips every time. 与 SHOP NOW。", "候选 Glass Original Bottle 18oz PDP 返回 HTTP 429 / local_rate_limited；按规则停止，没有换 SKU 或浏览器重试。", "首页只有 $30 免运费横幅及 Shipping & Returns / Warranty 入口，具体政策正文未采集。", "evidence/performance-summary.json 记录 runCount=0、null 指标、not_collected / not_comparable；本组不运行 Lighthouse。"]}
+    caveats={["首页英文、$ 标价和 USD 脚本配置不等于已验证访问者市场或最终结算币种。", "Glass Original 18oz 的价格、变体、库存、杯盖、饮用机制、保温和防漏全部未知。", "首页 Glass+ Travel Tumbler 与 Food Jar 价格属于其他产品，不是 Original Bottle 价格。", "首页静态 token 不是 computed CSS；没有首屏、弹窗或双端视觉证据。", "PLP、cart、checkout、account 在 429 后均未请求，不描述其真实界面或行为。", "本目录为品牌源码组成；正式构建与公开发布状态不由该目录自身证明。"]}
+    capturedAt="2026-12-05"
+    coverage={[
+      { page: "Homepage", route: "/", status: "limited", statusLabel: "仅静态 HTML", findings: "200；文本与内联 token；无截图或 computed CSS。" },
+      { page: "PLP", route: "/collections/original-bottles", status: "limited", statusLabel: "未采集", findings: "429 停止条件触发后未请求。" },
+      { page: "PDP", route: "/products/glass-original-bottle-18oz", status: "limited", statusLabel: "HTTP 429", findings: "local_rate_limited；未换 SKU；商品字段未知。" },
+      { page: "Cart", route: "/cart", status: "limited", statusLabel: "未采集", findings: "没有购物车、库存或运费验证。" },
+      { page: "Checkout", route: "/checkout", status: "limited", statusLabel: "未采集", findings: "没有地址、税费、折扣或支付证据。" },
+      { page: "Account", route: "/account/login", status: "limited", statusLabel: "未采集", findings: "没有登录字段或账户行为证据。" },
+    ]}
+  />
+</Unstyled>

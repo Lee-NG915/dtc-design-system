@@ -1,0 +1,14 @@
+/* Misen · C-tier JP public-page abstraction · 2026-12-05 */
+:root, [data-dtc-theme="misen"] {
+  --dtc-bg-canvas: #fff; --dtc-bg-subtle: #fff; --dtc-bg-surface: #fff;
+  --dtc-bg-promo: #1585ee; --dtc-bg-inverse: #1585ee; --dtc-bg-accent: #1585ee;
+  --dtc-text-primary: #000; --dtc-text-body: #000; --dtc-text-muted: #515151; --dtc-text-inverse: #000;
+  --dtc-text-danger: #d82327; --dtc-border-subtle: #515151; --dtc-border-default: #515151; --dtc-border-strong: #000; --dtc-focus-ring: #000;
+  --dtc-font-display: "polymath-display", Arial, sans-serif; --dtc-font-body: "polymath", "Helvetica Neue", Arial, sans-serif; --dtc-font-mono: "SFMono-Regular", Consolas, monospace;
+  --dtc-text-h1-size: clamp(30px, 4vw, 54px); --dtc-text-h1-lh: 1.05; --dtc-text-h2-size: 24px; --dtc-text-h2-lh: 1.2;
+  --dtc-text-body-size: 16px; --dtc-text-body-lh: 1.5; --dtc-text-cta-size: 16px; --dtc-text-cta-ls: 0;
+  --dtc-radius-button: 2px; --dtc-radius-input: 2px; --dtc-radius-card: 0; --dtc-radius-modal: 2px; --dtc-radius-badge: 2px; --dtc-radius-swatch: 100px;
+  --dtc-container-max: 1440px; --dtc-section-gap: 64px; --dtc-card-gap: 20px;
+  --dtc-btn-height-sm: 44px; --dtc-btn-height-md: 44px; --dtc-btn-height-lg: 52px; --dtc-btn-weight: 800; --dtc-input-height: 52px; --dtc-accordion-row-height: 49px;
+  --dtc-input-border-top: 1px solid var(--dtc-border-default); --dtc-input-border-right: 1px solid var(--dtc-border-default); --dtc-input-border-left: 1px solid var(--dtc-border-default); --dtc-input-border-bottom: 1px solid var(--dtc-border-default);
+}

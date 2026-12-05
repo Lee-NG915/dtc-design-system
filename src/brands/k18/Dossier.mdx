@@ -1,0 +1,33 @@
+import { Meta, Unstyled } from "@storybook/blocks";
+import { BrandDossierView } from "../../shared/BrandDossierView";
+import "./brand.css";
+
+<Meta title="K18/品牌档案" parameters={{ brand: "k18" }} />
+<Unstyled>
+  <BrandDossierView
+    brandName="K18"
+    url="k18hair.com"
+    platform="美国站 · Chrome CDP · B 级容量与使用方式差异"
+    positioning="以 biomimetic peptide、分子修护和 4 分钟免洗步骤建立技术护发定位；本次固定 50mL Full Size，与 OLAPLEX 100mL 洗前护理做同任务、不同容量与使用方式的 B 级比较。"
+    priceTier="50mL · USD 75.00 one-time；Subscribe 当前显示 USD 67.50，角标 Save up to 15%（2026-12-05）"
+    accentBg="#D9EA00"
+    accentInk="#000000"
+    culture={{ archetype: "分子科技修护护发", origin: "首页以 FutureIQ、Shop Now、Gift Guide、Learn More、Pro Site 组织科学叙事、零售和礼赠。", ethos: "Helvetica Neue 大字、黑白直角控件与高饱和产品媒体形成科技实验室和社交内容混合的语言。", targetFeeling: "用户先看到技术和 4 分钟结果承诺，再进入容量、订阅、评论和科学解释。" }}
+    expressions={[
+      { principle: "技术主张以超大标题抢占首屏", mechanism: "PDP H1 使用大写感官的粗体 Helvetica Neue；商品媒体以高饱和底色突出白瓶。主题把产品媒体色标为 reference，不作为 UI token。", userFeeling: "视觉直接、强记忆，也让页面更像科学品牌而非传统沙龙护理。" },
+      { principle: "角标、当前价与订阅权益分层", mechanism: "50mL one-time $75；订阅当前显示 $67.50；角标写 Save up to 15%。主题分别记录 current price、badge 和计算边界。", userFeeling: "用户看到立即可省，但需要避免把 up to 15% 当所有订阅统一折扣。" },
+      { principle: "四步说明降低使用不确定性", mechanism: "PDP 明确 shampoo、do not condition、towel-dry、1–3 pumps、4 minutes、do not rinse、comb/style；手机首访则有 FutureIQ 10% 邮箱弹窗遮挡。", userFeeling: "使用步骤清楚，但首访获客弹窗会增加进入商品信息的摩擦。" },
+    ]}
+    highlights={["50mL / USD 75；订阅当前 $67.50；Jumbo 100mL $120、Mini 15mL $29，单独记录。" , "固定协议三次：Performance 65/63/63，中位 63；LCP 约 2.56–2.94s；TBT 612–877.5ms；CLS 三次均 0.0878；三次均有加载过慢警告。", "PDP、首页、PLP 与移动弹窗证据均 accepted；桌面账户验证页 rejected，未作为界面证据。"]}
+    caveats={["与 OLAPLEX 100mL、3 分钟洗前不同；B 级比较，不判修护效果或每毫升价格赢家。", "K18PEPTIDE、clinically proven、reverse damage、soft/strong results 均为品牌页面自述；未复现实验。", "顶部 free returns 是信任文案，完整 Shipping & Returns / Warranty 条款未展开核验。", "移动 PLP/PDP 有 FutureIQ 首购弹窗遮挡；不得使用邮箱或把遮挡图当干净 PDP。", "性能三次都有加载过慢警告，结果可能不完整；不外推真实用户或转化。", "本主题是基于公开证据的本地抽象，不是原站页面；当前未表示 Chromatic 已发布。"]}
+    capturedAt="2026-12-05"
+    coverage={[
+      { page: "Homepage", route: "/", status: "verified", statusLabel: "双端已审图", findings: "limited-edition mini sets、Holiday sets from $24、free returns。" },
+      { page: "PLP", route: "/collections/all", status: "verified", statusLabel: "双端已审图", findings: "All Products；候选 mask $75；FutureIQ 弹窗遮挡。" },
+      { page: "PDP", route: "/products/leave-in-molecular-repair-hair-mask-50-ml", status: "verified", statusLabel: "固定 50mL", findings: "USD 75、订阅 $67.50、4 分钟免洗步骤。" },
+      { page: "Cart", route: "/cart", status: "limited", statusLabel: "空袋结构", findings: "Shopping bag steps；没有真实商品合计。" },
+      { page: "Checkout", route: "/checkout → /", status: "limited", statusLabel: "空车回首页", findings: "无真实结账或支付。" },
+      { page: "Account", route: "/account/login → account.k18hair.com", status: "limited", statusLabel: "移动登录 / 桌面验证边界", findings: "移动 Sign in 可见；桌面验证页 rejected。" },
+    ]}
+  />
+</Unstyled>

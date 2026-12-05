@@ -1,0 +1,14 @@
+/* S'well local governed abstraction from homepage inline CSS only; not computed CSS. */
+:root, [data-dtc-theme="swell"] {
+  --dtc-bg-canvas: #ffffff; --dtc-bg-subtle: #f5f5f5; --dtc-bg-surface: #ffffff;
+  --dtc-bg-promo: #1a1a1a; --dtc-bg-inverse: #1a1a1a; --dtc-bg-accent: #0236ff;
+  --dtc-text-primary: #000000; --dtc-text-body: #000000; --dtc-text-muted: #525252; --dtc-text-inverse: #ffffff;
+  --dtc-text-danger: #a52222; --dtc-border-subtle: rgba(0,0,0,.12); --dtc-border-default: rgba(0,0,0,.55); --dtc-border-strong: #000000; --dtc-focus-ring: #0236ff;
+  --dtc-font-display: "SharpBold10", "Helvetica Neue", Arial, sans-serif; --dtc-font-body: "SharpBook23", "Helvetica Neue", Arial, sans-serif; --dtc-font-mono: "SFMono-Regular", Consolas, monospace;
+  --dtc-text-h1-size: 44px; --dtc-text-h1-lh: 1.15; --dtc-text-h2-size: 34px; --dtc-text-h2-lh: 1.2;
+  --dtc-text-body-size: 16px; --dtc-text-body-lh: 1.5; --dtc-text-cta-size: 14px; --dtc-text-cta-ls: .7px;
+  --dtc-radius-button: 40px; --dtc-radius-input: 0; --dtc-radius-card: 0; --dtc-radius-modal: 0; --dtc-radius-badge: 40px; --dtc-radius-swatch: 50%;
+  --dtc-container-max: 1440px; --dtc-section-gap: 64px; --dtc-card-gap: 20px; --dtc-header-height: 72px; --dtc-announcement-height: 44px;
+  --dtc-btn-height-sm: 44px; --dtc-btn-height-md: 48px; --dtc-btn-height-lg: 52px; --dtc-btn-weight: 500; --dtc-input-height: 3.125rem; --dtc-accordion-row-height: 56px;
+  --dtc-input-border-top: 1px solid var(--dtc-border-default); --dtc-input-border-right: 1px solid var(--dtc-border-default); --dtc-input-border-left: 1px solid var(--dtc-border-default); --dtc-input-border-bottom: 1px solid var(--dtc-border-default);
+}

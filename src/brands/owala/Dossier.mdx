@@ -1,0 +1,33 @@
+import { Meta, Unstyled } from "@storybook/blocks";
+import { BrandDossierView } from "../../shared/BrandDossierView";
+import "./brand.css";
+
+<Meta title="Owala/品牌档案" parameters={{ brand: "owala" }} />
+<Unstyled>
+  <BrandDossierView
+    brandName="Owala"
+    url="owalalife.com/ja-jp/"
+    platform="公开首页 / PLP · Chrome CDP · C 级"
+    positioning="首页覆盖饮水、咖啡茶、包袋与配件，并推广刻字和彩色印刷定制；指定 FreeSip Twist PDP 在本次 Japan 区域会话不可用。"
+    priceTier="PLP $ 页面标价 · 结算币种未核实 · 不做跨市场价差"
+    accentBg="#4B4C4E"
+    accentInk="#FFFFFF"
+    culture={{ archetype: "证据受限的饮水用品快照", origin: "本次只记录公开页面，不把品牌历史或产品常识补进实测。", ethos: "Gilroy 字体、石墨灰与多彩 pill CTA 构成可见界面；区域与 Cookie 弹窗先于商品路径。", targetFeeling: "视觉上轻快，但实际访问先面对地区和隐私选择；不推断转化率。" }}
+    expressions={[
+      { principle: "Gilroy + 高度圆角 CTA", mechanism: "导航 pill computed 为 16px / 500、#4B4C4E、50px 圆角、50px 高；Customize 为 #855763、20px、60px 高。", userFeeling: "本地抽象保留 pill 语言；字体文件不分发。" },
+      { principle: "移动筛选需要触控治理", mechanism: "Filter and Sort computed 为 12.8px、34px 高；本地最小触控治理为 44px。", userFeeling: "原值与治理值分开，不把修改后的组件称为原站。" },
+      { principle: "区域限制先于 PDP", mechanism: "FreeSip Twist 与空 checkout 双端显示 Not available in your region；account 重定向后未过白名单。", userFeeling: "没有完整购买闭环，故事使用状态页而不是虚构表单。" },
+    ]}
+    highlights={["Owala 6 页 × 2 视口共 12 条记录；10 captured、账户双端 2 error。10 张图全部审阅，8 accepted、2 rejected。", "PLP 可见 461 Results、FreeSip Stainless Steel 24oz/32oz、$ 标价及 Add to cart / Out of Stock - Notify Me 文案。", "computed 控件色包括 #4B4C4E、#855763、#293A8F、#E7E7E7；采集器未检出匹配的 :root token。", "本轮没有 Lighthouse；Performance / LCP / TBT / CLS not_collected · 本组不运行。"]}
+    caveats={["Japan 区域提示 + 英文正文 + $ 标价并存；脚本 USD 配置不等于已核实最终结算币种。", "FreeSip Twist PDP 为区域不可用；推荐卡价格不能归给 Twist，商品机制与库存均未知。", "PLP 的 Add to cart 不等于真实下单或长期库存；没有加购、支付或账户提交。", "首页 Limited Lifetime Warranty 只有信任文案；保修、配送和退换条款正文未取得。", "账户重定向到 my.owalalife.com 后不在白名单，无截图或登录字段证据。", "本目录为品牌源码组成；正式构建与公开发布状态不由该目录自身证明。"]}
+    capturedAt="2026-12-05"
+    coverage={[
+      { page: "Homepage", route: "/ja-jp/", status: "limited", statusLabel: "双端首访已审图", findings: "桌面地区弹窗、移动 Cookie 面板；定制 hero；未切换地区。" },
+      { page: "PLP", route: "/ja-jp/collections/all", status: "limited", statusLabel: "双端列表已审图", findings: "461 Results、筛选、样本价格与 CTA；双端均有遮挡。" },
+      { page: "PDP", route: "/ja-jp/products/freesip-twist", status: "limited", statusLabel: "区域不可用", findings: "没有有效商品购买区；截图仅接受为区域证据。" },
+      { page: "Cart", route: "/ja-jp/cart", status: "limited", statusLabel: "空车双端", findings: "Your cart is empty；四个购物入口；未加购。" },
+      { page: "Checkout", route: "/ja-jp/checkout", status: "limited", statusLabel: "区域不可用", findings: "无真实表单；重复截图 rejected。" },
+      { page: "Account", route: "/account/login", status: "limited", statusLabel: "重定向后 error", findings: "my.owalalife.com 未在白名单；无图，未提交凭据。" },
+    ]}
+  />
+</Unstyled>

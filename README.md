@@ -32,6 +32,16 @@
 | `fable-pets` | `considered-pet-function` / `温和功能宠物风` | **Fable Pets**（Signature Leash Blush / M $49 快照） | Gelica / Moderat 与 Raindrop 浅蓝；适合宠物属性筛选、尺寸问答与功能说明 |
 | `warby-parker` | `blueprint-optical` / `蓝图光学风` | **Warby Parker**（Percey 官方索引 $95 起） | Blueprint / Ink / Warby Blue 与 100px 胶囊；静态证据治理，不冒充当前 PDP 实测 |
 | `ace-and-tate` | `kinetic-optical-retail` / `电光配镜零售风` | **Ace & Tate**（Jude Medium €145 起含处方） | AmperSans 与电光蓝胶囊；适合尺寸、镜片分档和配置器购买路径 |
+| `owala` | `playful-hydration-pills` / `彩色饮水胶囊风` | **Owala**（PLP $24–$39.99 样本；指定 PDP 区域不可用） | Gilroy 与彩色胶囊；只作区域受限的列表、触控和访问边界研究 |
+| `swell` | `sharp-glass-essentials` / `Sharp 玻璃极简风` | **S'well**（Original 18oz 价格未采集；PDP 429） | Sharp 字体变量与 40px 胶囊；仅首页静态证据，不冒充当前 PDP 实测 |
+| `material-kitchen` | `material-editorial-utility` / `材料编辑感厨房工具` | **Material Kitchen**（The 8" Knife Cool Neutral $105 快照） | Rom / Teodor 与 0px 控件；单刀、套装、库存和政策边界分层 |
+| `misen` | `direct-specification-commerce` / `直接规格驱动电商` | **Misen**（8" ACUTO440 Blue ¥15,225 JPY 促销快照） | polymath 与 2px 控件；固定变体和市场，保留性能波动与质保限制 |
+| `grown-alchemist` | `botanical-editorial-skincare` / `植物科技编辑护肤` | **Grown Alchemist**（200mL \$38 / 订阅 \$32.30） | EuropaGro / ArialNarrow、4px 控件与多 H1 治理；B 级容量差异 |
+| `dermalogica` | `professional-skin-education` / `专业护肤教育零售` | **Dermalogica**（250mL \$49 / 订阅同价 + 礼物） | helvetica-lt-pro、2px 按钮与灰蓝层级；礼物权益不冒充现金折扣 |
+| `olaplex` | `precision-repair-haircare` / `专业修护科技护发` | **OLAPLEX**（100mL \$34 / 订阅 \$30.60） | ABC Diatype 与规格 pill；3 分钟洗前、容量与性能波动分层 |
+| `k18` | `molecular-hair-science` / `分子科技修护护发` | **K18**（50mL \$75 / 订阅显示 \$67.50） | Helvetica Neue 与直角控件；4 分钟免洗、品牌自述与加载警告 |
+| `leuchtturm1917` | `archival-writing-tools` / `手写归档工具` | **LEUCHTTURM1917**（Medium A5 EUR 24.50） | Helvetica、5px 控件与规格透明；30 天退货与 14 天撤回分开 |
+| `moleskine` | `editorial-creative-notebook` / `编辑创意笔记本` | **Moleskine**（Large Dotted Sapphire \$26） | Brandon Grotesque、暖白与橙色会员；变体矩阵与首次 CLS 异常 |
 
 ---
 
@@ -103,7 +113,17 @@ dtc-design-system/
 │   ├── wild-one/                 # 彩色宠物出行 + 尺码/变体/Final Sale
 │   ├── fable-pets/               # 温和功能宠物 + 属性筛选与尺寸问答
 │   ├── warby-parker/             # 蓝图光学 + 静态证据与访问限制
-│   └── ace-and-tate/             # 电光配镜 + 尺寸/镜片/配置器路径
+│   ├── ace-and-tate/             # 电光配镜 + 尺寸/镜片/配置器路径
+│   ├── owala/                    # 彩色饮水 + 区域受限列表与触控治理
+│   ├── swell/                    # Sharp 玻璃极简 + 首页静态证据边界
+│   ├── material-kitchen/         # 材料编辑感 + 单刀规格与政策边界
+│   ├── misen/                    # 规格驱动 + 指定变体/JPY/性能限制
+│   ├── grown-alchemist/          # 植物科技编辑 + 容量与订阅边界
+│   ├── dermalogica/              # 专业护肤教育 + 同价订阅权益
+│   ├── olaplex/                  # 专业修护科技 + 洗前步骤与容量
+│   ├── k18/                      # 分子修护 + 免洗步骤与加载警告
+│   ├── leuchtturm1917/           # 手写归档 + 规格与退换分层
+│   └── moleskine/                # 编辑创意 + 变体矩阵与 CLS 异常
 ├── skills/dtc-theme-audit/       # 随包分发的通用 Agent Skill + 0 依赖 audit-project.mjs
 ├── src/                          # Storybook 博物馆源码（overview / shared / components / brands）
 └── .storybook/                   # Storybook 与 Chromatic 配置（完全不受 themes/ 与 skills/ 影响）

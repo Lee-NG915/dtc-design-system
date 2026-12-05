@@ -1,0 +1,45 @@
+import { Meta, Unstyled } from "@storybook/blocks";
+import { BrandDossierView } from "../../shared/BrandDossierView";
+import "./brand.css";
+
+<Meta title="Misen/品牌档案" parameters={{ brand: "misen" }} />
+<Unstyled>
+  <BrandDossierView
+    brandName="Misen"
+    url="misen.com/products/chefs-knife-acuto-blue?variant=59267179642961"
+    platform="Shopify / Okendo 信号 · Chrome CDP · C 级 JPY 快照"
+    positioning="本次只核 8&quot; ACUTO440 Chef's Knife / Blue 指定变体；Shop All 是全品集合，锅具、收纳和餐具套装不混入厨刀价格对照。"
+    priceTier="Blue：促销 ¥15,225、原价 ¥20,300、页面标示 25% OFF / ¥5,075 savings（2026-12-05 JPY；不换汇）"
+    accentBg="#1585EE"
+    accentInk="#000000"
+    culture={{ archetype: "促销与规格密集的厨房用品", origin: "首页以 25% Off Sitewide 开场；PDP 用 ACUTO440、硬度、刃形、握持几何和品牌耐锈实验组织信息。", ethos: "polymath 正文搭配 polymath-display 重字重控件，白底黑字和蓝色加购形成直接购物路径。", targetFeeling: "桌面快速看到变体、价格与质保短句；移动则先经过大幅商品图，再进入购买信息。" }}
+    expressions={[
+      { principle: "polymath-display 重字重控件", mechanism: "ADD TO CART computed 为 16/22.4px、800、52px 高、2px 圆角；Features / Use & Care / Specifications / Warranty 行为 22/26.4px、700、49px 高。", userFeeling: "信息密度高且动作明确；折叠标题不能替代展开后的条款。" },
+      { principle: "蓝色 CTA 的对比度治理", mechanism: "原站 #1585EE + 16px 白字为 3.74:1；本地抽象保留蓝底、改黑字为 5.62:1。该黑字是治理选择，不是原站实测。", userFeeling: "保留识别色，同时避免把原站组合直接当作可访问性合格。" },
+      { principle: "指定变体与市场上下文先行", mechanism: "URL 固定 variant=59267179642961，桌面可见 Blue 和 JPY；canonical 指向无颜色 /products/chefs-knife。", userFeeling: "报价能回到具体颜色与地区，不把不同颜色、套装或另一币种混成同一事实。" },
+    ]}
+    highlights={[
+      "六页双端均尝试：首页 / Shop All PLP / PDP / 空车共 8 张 accepted；checkout 回首页 2 张 rejected；account 双端 expectedHost mismatch、无图。",
+      "固定协议三次中位数：Performance 31、Accessibility 81、Best Practices 73、SEO 100；LCP 7,932.954ms、TBT 11,931.323ms、CLS 0.000070、7,124,736 bytes。",
+      "Misen 三次 TBT 为 14.56s / 10.19s / 11.93s，LCP 为 7.93s / 9.54s / 5.29s；前两次有加载过慢警告，第三次无。",
+      "真实 computed 包括 polymath、#1585EE、2px 主按钮、52px 高度及 Blue #2E5283 / Red #D82327 色卡；第三方 atlas / Okendo 变量未冒充品牌 Token。"
+    ]}
+    caveats={[
+      "C 级跨市场对照：Misen 为 JPY/JP，Material 为 $ 标价与 US 地区线索；不换汇，不判价格或性能赢家。",
+      "ADD TO CART 与 Product / Offer Schema 不等于真实库存或交易成功；未加购、未输入地址、未登录或支付。移动首屏没有显示价格/CTA，但移动 DOM 文本包含它们。",
+      "Lifetime Warranty Against Defects 只是短句；保障范围、排除、证明、补救、费用和地区限制未知。配送与退换全文未采集。",
+      "ACUTO440、58±2 HRC、50 天浸水和 100 次洗碗机循环均为品牌自述；没有本研究实物测试，不把耐锈实验当作机洗建议，也不借用 Material 的 full-tang。",
+      "正式性能证据见 research/2026-12-05-kitchen-knives-duel/evidence/performance-summary.json；必须保留逐次波动与警告差异，不外推 RUM、转化或收入。",
+      "本主题是基于公开证据的本地抽象，不是原站页面；当前未表示 Chromatic 已发布。"
+    ]}
+    capturedAt="2026-12-05"
+    coverage={[
+      { page: "Homepage", route: "/", status: "limited", statusLabel: "双端已审图 · JPY", findings: "25% Off Sitewide、SHOP NOW；移动分类导航有横向可见范围限制。" },
+      { page: "PLP", route: "/collections/shop-all", status: "limited", statusLabel: "Shop All 双端已审图", findings: "405 items、筛选与双列移动卡；这是全品集合，不是刀具专属列表。" },
+      { page: "PDP", route: "/products/chefs-knife-acuto-blue?variant=59267179642961", status: "limited", statusLabel: "Blue 指定变体已审图", findings: "桌面 JPY 价格与 CTA；移动首屏只有商品图、评分和标题开头，价格/CTA 需滚动。" },
+      { page: "Cart", route: "/cart", status: "limited", statusLabel: "空车双端", findings: "Your cart is empty、Continue Shopping；未加购，政策链接不等于条款全文。" },
+      { page: "Checkout", route: "/checkout", status: "limited", statusLabel: "回首页 · 图片 rejected", findings: "双端无真实表单；不接受为结账证据。" },
+      { page: "Account", route: "/account/login", status: "limited", statusLabel: "expectedHost mismatch · 无图", findings: "最终 account.misen.com 与默认 misen.com 不同；不据此声称服务不可用。" },
+    ]}
+  />
+</Unstyled>

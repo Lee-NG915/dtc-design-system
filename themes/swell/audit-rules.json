@@ -1,0 +1,6 @@
+{
+  "theme": "swell",
+  "thresholds": {"maxH1": 1, "minBodyFontSize": 16, "minTouchTarget": 44, "maxWebfontFamilies": 3, "minTextContrast": 4.5},
+  "required": ["homepage static-text provenance beside S'well product copy", "HTTP 429 and local_rate_limited access boundary", "visual evidence status before any homepage screenshot use", "inline source tokens distinguished from computed CSS and governance", "accessible button names and 44px governed touch targets", "performance not_collected and comparison not_comparable with zero runs"],
+  "forbid": ["retry region change alternate SKU or browser switch used to evade 429", "Glass Original price variant inventory lid sipping thermal or leakproof inference", "Glass+ Travel Tumbler or Food Jar price assigned to Original Bottle", "shipping banner presented as universal final free-shipping terms", "warranty returns duration packaging fees region or exclusions invented from links", "inline source token presented as computed or visually accepted CSS", "session query credentials personal identity or local username path", "unitPrice zero placeholder presented as a free product", "any performance score or winner for this not_collected group"]
+}
